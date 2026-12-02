@@ -16,7 +16,7 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {},
-  "alerta": "Um único link para toda a semana do @marcosfiel: 11 posts, 9 para decidir e 2 já decididos no link anterior (cartões verdes). [GRAVAR] depende de gravação no evento, com Plano B no cartão. Colabs com a Liberty e a IAM aparecem como linha informativa. As capas mostram só o texto da capa: a arte começa depois do seu Aprovar."
+  "alerta": "Um único link para toda a semana do @marcosfiel: 11 posts, 9 para decidir e 2 já decididos no link anterior (cartões verdes). [GRAVAR] depende de gravação no evento, com Plano B no cartão. Colabs com a Liberty e a IAM aparecem como linha informativa. Cada capa é uma arte v1 nos 3 estilos da conta (foto, fundo claro, imagem do tema), com fontes e assinatura reais; capas marcadas como quadro provisório serão trocadas pelo quadro da gravação."
  },
  "feed": [],
  "items": [
@@ -69,17 +69,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/M3_v1_M3_v1.jpg",
+     "src": "m/M3_v1_M3_B_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/M3_v2_M3_v2.jpg",
+     "src": "m/M3_v2_M3_B_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/M3_v3_M3_v3.jpg",
+     "src": "m/M3_v3_M3_B_v3.jpg",
      "label": "Opção 3"
     }
    ],
@@ -99,18 +99,18 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/C1_v1_C1_v1.jpg",
-     "label": "Opção 1"
+     "src": "m/C1_v1_C1_A_v1.jpg",
+     "label": "Opção 1 (quadro provisório)"
     },
     {
      "v": "v2",
-     "src": "m/C1_v2_C1_v2.jpg",
-     "label": "Opção 2"
+     "src": "m/C1_v2_C1_A_v2.jpg",
+     "label": "Opção 2 (quadro provisório)"
     },
     {
      "v": "v3",
-     "src": "m/C1_v3_C1_v3.jpg",
-     "label": "Opção 3"
+     "src": "m/C1_v3_C1_A_v3.jpg",
+     "label": "Opção 3 (quadro provisório)"
     }
    ],
    "legenda": "Americana/SP, no P7 Eventos. Empresários e líderes aplicando vendas, financeiro, cultura, liderança e marketing na própria empresa. O Dia 2 começa amanhã às 9h.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -129,17 +129,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/M5_v1_M5_v1.jpg",
+     "src": "m/M5_v1_M5_C_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/M5_v2_M5_v2.jpg",
+     "src": "m/M5_v2_M5_C_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/M5_v3_M5_v3.jpg",
+     "src": "m/M5_v3_M5_C_v3.jpg",
      "label": "Opção 3"
     }
    ],
@@ -159,17 +159,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/C2_v1_C2_v1.jpg",
+     "src": "m/C2_v1_C2_B_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/C2_v2_C2_v2.jpg",
+     "src": "m/C2_v2_C2_B_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/C2_v3_C2_v3.jpg",
+     "src": "m/C2_v3_C2_B_v3.jpg",
      "label": "Opção 3"
     }
    ],
@@ -189,17 +189,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/M7_v1_M7_v1.jpg",
+     "src": "m/M7_v1_M7_C_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/M7_v2_M7_v2.jpg",
+     "src": "m/M7_v2_M7_C_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/M7_v3_M7_v3.jpg",
+     "src": "m/M7_v3_M7_C_v3.jpg",
      "label": "Opção 3"
     }
    ],
@@ -219,17 +219,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/C5_v1_C5_v1.jpg",
+     "src": "m/C5_v1_C5_A_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/C5_v2_C5_v2.jpg",
+     "src": "m/C5_v2_C5_A_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/C5_v3_C5_v3.jpg",
+     "src": "m/C5_v3_C5_A_v3.jpg",
      "label": "Opção 3"
     }
    ],
@@ -249,18 +249,18 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/C4_v1_C4_v1.jpg",
-     "label": "Opção 1"
+     "src": "m/C4_v1_C4_B_v1.jpg",
+     "label": "Opção 1 (quadro provisório)"
     },
     {
      "v": "v2",
-     "src": "m/C4_v2_C4_v2.jpg",
-     "label": "Opção 2"
+     "src": "m/C4_v2_C4_B_v2.jpg",
+     "label": "Opção 2 (quadro provisório)"
     },
     {
      "v": "v3",
-     "src": "m/C4_v3_C4_v3.jpg",
-     "label": "Opção 3"
+     "src": "m/C4_v3_C4_B_v3.jpg",
+     "label": "Opção 3 (quadro provisório)"
     }
    ],
    "legenda": "Encerramos a Imersão de Negócios com empresários e líderes [conferir após o evento: que decidiram o próximo passo da empresa]. A Liberty Mentoria existe para quem quer continuar nesse ambiente.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -279,17 +279,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/M9_v1_M9_v1.jpg",
+     "src": "m/M9_v1_M9_C_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/M9_v2_M9_v2.jpg",
+     "src": "m/M9_v2_M9_C_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/M9_v3_M9_v3.jpg",
+     "src": "m/M9_v3_M9_C_v3.jpg",
      "label": "Opção 3"
     }
    ],
@@ -309,17 +309,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/M10_v1_M10_v1.jpg",
+     "src": "m/M10_v1_M10_A_v1.jpg",
      "label": "Opção 1"
     },
     {
      "v": "v2",
-     "src": "m/M10_v2_M10_v2.jpg",
+     "src": "m/M10_v2_M10_A_v2.jpg",
      "label": "Opção 2"
     },
     {
      "v": "v3",
-     "src": "m/M10_v3_M10_v3.jpg",
+     "src": "m/M10_v3_M10_A_v3.jpg",
      "label": "Opção 3"
     }
    ],
