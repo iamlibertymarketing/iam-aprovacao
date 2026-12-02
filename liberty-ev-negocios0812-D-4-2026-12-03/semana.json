@@ -10,7 +10,8 @@
    "N/A": "Antecipação de evento"
   },
   "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
-  "legenda_capas": ""
+  "legenda_capas": "",
+  "alerta": "ATENÇÃO: a PROMESSA desta peça é uma SUGESTÃO da Social Media para a sua aprovação. Ela não consta na agenda; foi criada a partir das transcrições da Imersão de Negócios de 22/09/2026. Aprove, ajuste ou reprove a promessa junto com o texto. A peça leva só o nome, a data, o local (IAM, Americana/SP) e a promessa: sem horário, apresentador, foto ou depoimento."
  },
  "feed": [],
  "items": [
@@ -21,7 +22,7 @@
    "formato": "Estático",
    "estilo": "N/A",
    "corte": null,
-   "titulo": "Anúncio da Imersão de Negócios, 08 e 09 de dezembro, em Americana",
+   "titulo": "Anúncio da Imersão de Negócios, 08 e 09 de dezembro, no IAM, em Americana/SP",
    "capas": [
     {
      "v": "v1",
@@ -39,9 +40,9 @@
      "label": "Opção 3"
     }
    ],
-   "legenda": "Reserve na agenda os dias 08 e 09 de dezembro para a Imersão de Negócios, em Americana. A promessa da imersão: [PROMESSA: a confirmar com a Lider].\n\nInformações: [CAMPO_EVENTO: 08 e 09/12/2026 · horário a confirmar · P7 Eventos, R. São Gabriel, 1175, Vila Belvedere, Americana SP · link a confirmar · valor a confirmar]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
-   "motivo": "Regra da Lider (26/11 e 29/11): sempre uma arte de antecipação com palestrantes, data, logo, local e promessa. Dado de apoio, de outra conta: pôster do evento com o time e as datas em destaque foi o nº 1 da @iamtreinamentos na coleta de 30/11 (165 curtidas, 4 comentários; amostra de 6 posts). Oferta e teaser vago em arte não trouxeram seguidor (Analista), por isso a arte leva pessoa real e dado concreto. Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Este é o único feed possível antes do evento: sex 04/12 12:30 é a vaga livre (L01 ocupa 18:30).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-4 (D-14 e D-7 já passaram). Tipo: Arte com palestrantes e data. Pessoa: Marcos Fiel, foto real recente de edição do evento, rosto claro e sem alteração (a agenda mostra a foto dele na arte; confirmar se ele apresenta). Outros palestrantes: a confirmar. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento."
+   "legenda": "Imersão de Negócios, 08 e 09 de dezembro. Local: IAM, Americana/SP.\n\nDois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza.\n\nInformações: [CAMPO_EVENTO: 08 e 09/12/2026 · IAM, Americana/SP · link a confirmar]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
+   "motivo": "Regra da Lider (26/11 e 29/11): sempre uma arte de antecipação com palestrantes, data, logo, local e promessa. Dado de apoio, de outra conta: pôster do evento com o time e as datas em destaque foi o nº 1 da @iamtreinamentos na coleta de 30/11 (165 curtidas, 4 comentários; amostra de 6 posts). Oferta e teaser vago em arte não trouxeram seguidor (Analista), por isso a arte leva pessoa real e dado concreto. Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Este é o único feed possível antes do evento: sex 04/12 12:30 é a vaga livre (L01 ocupa 18:30). Nesta rodada a Lider decidiu comunicar só nome, data, local e promessa. Prova e ambiente do evento convertem na Liberty: #4 \"1º dia de Imersão de Negócios concluído\" (14,6% de taxa, +6 seguidores).",
+   "nota": "Promessa SUGERIDA (a aprovar): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fontes: (1) BASE-IMERSAO-NEGOCIOS.md (/home/box/tools/treinamentos-iam), edição IND09 de 22/09/2026: \"promessa aberta no palco\" de Marcos Fiel, entender se é o momento de expandir, abrir outra empresa ou mudar o modelo (IND09_D1_manha1 0:01:48 a 0:03:25), e tese \"estrutura antes de escala\" (síntese da BASE, não fala literal); (2) o mesmo arquivo, \"controle x governo\" (2:58:19 a 2:59:43) e \"dono = engrenagem x maestro\" (0:21:39 a 0:23:12) para a ideia de empresa que anda sem depender do dono; (3) /workspace/abordagens-imersao-de-negocios.md (roteiro da equipe comercial): \"fazer a empresa funcionar no dia em que você não está\". A edição de dezembro pode ter outro conteúdo: a Lider valida. Nenhum número ou resultado usado. Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-4 (D-14 e D-7 já passaram). Tipo: Arte de antecipação com data, logo, local e promessa. Pessoa: Sem pessoa, sem foto, sem apresentador e sem horário nesta peça (decisão da Lider, 02/12). Arte tipográfica em fundo escuro. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar."
   }
  ]
 }

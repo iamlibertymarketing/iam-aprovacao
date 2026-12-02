@@ -40,12 +40,11 @@
     }
    ],
    "legenda": "Stories não têm legenda.\n\n#libertymentoria #empresarios #imersaodenegocios",
-   "motivo": "Sem dado. Feed de ter 08/12 está ocupado pelo culto (IC02 e IC03), então o D0 é só stories.",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D0. Tipo: Stories de contagem (modelo único). Pessoa: Nenhuma foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "motivo": "Sem dado. Feed de ter 08/12 está ocupado pelo culto (IC02 e IC03), então o D0 é só stories. Sem horário do evento (decisão da Lider, 02/12), por isso não há aviso de 1 hora antes.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D0. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
    "slides": [
     "m/EV-NEG-S0_s2.jpg",
-    "m/EV-NEG-S0_s3.jpg",
-    "m/EV-NEG-S0_s4.jpg"
+    "m/EV-NEG-S0_s3.jpg"
    ]
   }
  ]

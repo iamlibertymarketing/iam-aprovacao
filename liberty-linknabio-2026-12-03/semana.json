@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "slug": "liberty-linknabio-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria",
+  "titulo": "Aprovação do link na bio",
+  "periodo": "Texto e estrutura · proposta",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "N/A": "Link na bio"
+  },
+  "aviso": "Aprovação de título, subtítulo, botões e regras do link na bio, antes de construir a página.",
+  "legenda_capas": "",
+  "alerta": "ATENÇÃO: esta é uma PROPOSTA de texto e estrutura. Os destinos marcados \"[a confirmar]\" ainda não existem e o botão correspondente só vai ao ar com link real. A página do link na bio só será construída depois do seu Aprovar."
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "LB-TIT",
+   "data": "2026-12-03",
+   "hora": "Texto",
+   "formato": "Link na bio",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "Título da página do link na bio",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/LB-TIT_v1_LB-TIT_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/LB-TIT_v2_LB-TIT_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/LB-TIT_v3_LB-TIT_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Título escolhido: opção 1 (recomendação da Social Media). Edite aqui se quiser outra redação.",
+   "motivo": "Repete o nome do perfil e responde \"quem é\" em 3 segundos. Fonte: vitrine de 02/12 (nome \"Liberty | Mentoria Empresarial\", 4.153 seguidores). Sem dado de cliques no link atual.",
+   "nota": "Recomendação: opção 1."
+  },
+  {
+   "id": "LB-SUB",
+   "data": "2026-12-03",
+   "hora": "Texto",
+   "formato": "Link na bio",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "Subtítulo da página do link na bio",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/LB-SUB_v1_LB-SUB_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/LB-SUB_v2_LB-SUB_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/LB-SUB_v3_LB-SUB_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Subtítulo escolhido: opção 2 (recomendação da Social Media). Edite aqui se quiser outra redação.",
+   "motivo": "Diz para quem serve (empresário) e o que a página reúne, sem prometer dado que a agenda não traz. A opção 1 é o lema da capa da agenda (página 1).",
+   "nota": "Recomendação: opção 2."
+  },
+  {
+   "id": "LB-BOT",
+   "data": "2026-12-03",
+   "hora": "Texto",
+   "formato": "Link na bio",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "Botões em ordem de prioridade (máximo 4)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/LB-BOT_v1_LB-BOT_v1.jpg",
+     "label": "Maquete de texto"
+    }
+   ],
+   "legenda": "BOTÃO 1 (evento da vez, hoje): \"Aula gratuita: Planejamento Estratégico 2027\". Apoio: \"07/12, às 9h, no YouTube. Inscrição gratuita.\" Destino: https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. CTA: \"Faça a sua inscrição gratuita\".\nBOTÃO 2 (próxima imersão, hoje): \"Imersão de Negócios, 08 e 09/12\". Apoio: \"IAM, Americana/SP.\" Destino: [a confirmar: página oficial do evento]. CTA: \"Conheça a Imersão de Negócios\".\nBOTÃO 3: \"Agenda Liberty 2027\" (eventos, imersões e mentorias online). Destino: [a confirmar: página da agenda]. CTA: \"Veja as datas\".\nBOTÃO 4: \"Conheça a Liberty\". Destino: [a confirmar: página institucional ou canal oficial]. CTA: \"Saiba mais sobre a Liberty\".\nBotão com destino [a confirmar] não vai ao ar; o texto \"a confirmar\" nunca aparece ao público.",
+   "motivo": "Reel é o formato que traz seguidor na Liberty: 252 dos 301 (4,8 por post), e o reel termina em \"link na bio\"; por isso o botão 1 acompanha o assunto do dia. Dos 4 posts da conta sobre a Imersão de Negócios, os 2 do dia do evento trouxeram +6 cada e os 2 de convite trouxeram 0 (amostra pequena, indício). Cliques no link, visitas ao perfil e stories: sem dado. Fonte: Insights de 100 posts, 24/06 a 19/11/2026.",
+   "nota": "Destinos [a confirmar] não existem ainda. Texto completo em copy.md da pasta do link na bio."
+  },
+  {
+   "id": "LB-REG",
+   "data": "2026-12-03",
+   "hora": "Texto",
+   "formato": "Link na bio",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "O que fica fora e regras de atualização",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/LB-REG_v1_LB-REG_v1.jpg",
+     "label": "Resumo"
+    }
+   ],
+   "legenda": "FICA FORA: Guerreiro (por sorteio, só para membros Liberty, vagas limitadas: nunca na bio pública); Gramado 2027 e demais eventos sem link (entram só na janela do evento e com link); ASM 04-06/12 (evento da IAM); mentorias de Marcos e Tiago uma a uma (só calendário interno; aparecem só na página da agenda); valores, descontos e \"últimas vagas\"; eventos passados; redes pessoais; WhatsApp; mais de 4 botões.\nATUALIZAÇÃO: toda segunda, antes das 09:00, a Social Media confere os botões 1 e 2 contra a agenda. Evento presencial entra 14 dias antes, imersão online 7 dias antes; sai no dia seguinte, às 12:00. Sequência: aula até 07/12 (12:00); Imersão de Negócios de 07/12 a 09/12; Inside Sales de 10/12 a 11/12; depois só os botões 3 e 4. Campo [a confirmar] mantém o botão fora do ar. Título e subtítulo só mudam com a sua aprovação.",
+   "motivo": "A bio é pública: o Guerreiro (por sorteio, só para membros) nunca aparece. Janela e troca semanal evitam botão de evento vencido. Sem dado de conversão por botão; medição por parâmetro de rastreio é proposta.",
+   "nota": "Texto completo em copy.md."
+  }
+ ]
+}

@@ -10,7 +10,8 @@
    "N/A": "Antecipação de evento"
   },
   "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
-  "legenda_capas": ""
+  "legenda_capas": "",
+  "alerta": "ATENÇÃO: a PROMESSA desta peça é uma SUGESTÃO da Social Media para a sua aprovação. Ela não consta na agenda; foi criada a partir das transcrições da Imersão de Negócios de 22/09/2026. Aprove, ajuste ou reprove a promessa junto com o texto. A peça leva só o nome, a data, o local (IAM, Americana/SP) e a promessa: sem horário, apresentador, foto ou depoimento."
  },
  "feed": [],
  "items": [
@@ -40,8 +41,8 @@
     }
    ],
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado.\n\n#libertymentoria #empresarios #imersaodenegocios",
-   "motivo": "Stories não contam no limite de 2 posts de feed (suposição do modelo, a confirmar com a Social Media). Sem dado (Insights de stories não exportados). Entra em stories porque o feed de sáb 05/12 já tem 2 posts (L02 e L04).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Nenhuma foto nova (foto recente do evento ao fundo, rosto claro, diferente da arte D-4). CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "motivo": "Stories não contam no limite de 2 posts de feed (resposta da Lider, 02/12, até nova resposta). Sem dado (Insights de stories não exportados). Entra em stories porque o feed de sáb 05/12 já tem 2 posts (L02 e L04).",
+   "nota": "Promessa SUGERIDA (a aprovar): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fontes: (1) BASE-IMERSAO-NEGOCIOS.md (/home/box/tools/treinamentos-iam), edição IND09 de 22/09/2026: \"promessa aberta no palco\" de Marcos Fiel, entender se é o momento de expandir, abrir outra empresa ou mudar o modelo (IND09_D1_manha1 0:01:48 a 0:03:25), e tese \"estrutura antes de escala\" (síntese da BASE, não fala literal); (2) o mesmo arquivo, \"controle x governo\" (2:58:19 a 2:59:43) e \"dono = engrenagem x maestro\" (0:21:39 a 0:23:12) para a ideia de empresa que anda sem depender do dono; (3) /workspace/abordagens-imersao-de-negocios.md (roteiro da equipe comercial): \"fazer a empresa funcionar no dia em que você não está\". A edição de dezembro pode ter outro conteúdo: a Lider valida. Nenhum número ou resultado usado. Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. Fundo escuro do modelo. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar.",
    "slides": [
     "m/EV-NEG-S3_s2.jpg",
     "m/EV-NEG-S3_s3.jpg",
