@@ -134,7 +134,7 @@ function resumo(p){const g={aprovado:[],ajustar:[],reprovado:[],pendente:[]};p.i
  let t=`Decisões · ${W.meta.titulo} (${W.meta.periodo})\n`;
  [['aprovado','Aprovados'],['ajustar','Ajustar'],['reprovado','Reprovados'],['pendente','Sem decisão']].forEach(([k,n])=>{if(g[k].length)t+=`\n${n} (${g[k].length}):\n`+g[k].map(ln).join('\n')+'\n'});return t}
 $('#send').onclick=async()=>{const p=payload(true);const t=resumo(p);$('#sumtxt').textContent=t;$('#okmsg').textContent='Enviando...';$('#modal').classList.add('on');
- const r=await post('api/decisoes',{...p,resumo:t,estado:state});$('#okmsg').textContent=r?'Recebido. Já estou com as suas decisões.':'Não consegui enviar daqui. Toque em Copiar resumo e cole no chat.'};
+ const r=await post('api/decisoes',{...p,resumo:t,estado:state});$('#okmsg').textContent=r?'Recebido. Já estou com as suas decisões.':'Toque em Copiar resumo e cole no nosso chat. Com isso eu agendo os aprovados e refaço o que pediu ajuste.'};
 $('#copy').onclick=async()=>{const t=$('#sumtxt').textContent;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}$('#copy').textContent='Copiado'};
 $('#close').onclick=()=>$('#modal').classList.remove('on');
 (async()=>{W=await (await fetch('semana.json',{cache:'no-store'})).json();KEY='aprov_'+W.meta.slug;
