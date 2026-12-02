@@ -115,7 +115,7 @@ function counts(){const c={aprovado:0,ajustar:0,reprovado:0};const P=W.items.fil
  $('#counts').innerHTML=`<span><b>${c.aprovado}</b> aprovados</span><span><b>${c.ajustar}</b> ajustar</span><span><b>${c.reprovado}</b> reprovados</span><span><b>${P.length-n}</b> pendentes</span>`}
 function render(){
  const m=W.meta;document.title='Aprovação · '+m.titulo;$('#h1').textContent=m.titulo+' · '+m.conta;$('#sub').textContent=m.periodo+' · '+m.fuso;if(m.alerta){const a=$('#alerta');a.hidden=false;a.textContent=m.alerta}
- if(m.estilos)$('#legend').innerHTML='Capas: '+Object.entries(m.estilos).map(([k,v])=>`<b style="color:var(--gold)">${k}</b> ${esc(v)}`).join(' · ')+((W.feed||[]).length?'<br>Últimos posts reais → plano da semana':'')+(m.legenda_capas?'<br>'+esc(m.legenda_capas):'');
+ if(m.estilos&&!m.estilos['N/A'])$('#legend').innerHTML='Capas: '+Object.entries(m.estilos).map(([k,v])=>`<b style="color:var(--gold)">${k}</b> ${esc(v)}`).join(' · ')+((W.feed||[]).length?'<br>Últimos posts reais → plano da semana':'')+(m.legenda_capas?'<br>'+esc(m.legenda_capas):'');
  let f='';(W.feed||[]).forEach(p=>{f+=`<a class="t" href="${p.link}" target="_blank" rel="noopener">${p.src?`<img src="${p.src}" loading="lazy">`:'<span class="ph"></span>'}<b>${p.estilo}</b>${p.data.slice(8,10)}/${p.data.slice(5,7)}</a>`});
  if(f)f+='<span class="sep"></span>';
  W.items.forEach(i=>{const cv=i.capas.find(c=>c.v===S(i.id).capa)||i.capas[0];f+=`<a class="t new" href="#${i.id}"><img src="${cv.src}" loading="lazy"><b>${i.estilo}</b>${i.data.slice(8,10)}/${i.data.slice(5,7)}</a>`});
