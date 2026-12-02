@@ -86,7 +86,7 @@
    "formato": "Reel",
    "estilo": "C",
    "corte": "L04_23",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "O urgente e o importante",
    "video": "m/p01.mp4",
    "capas": [
@@ -107,7 +107,7 @@
    "formato": "Reel",
    "estilo": "A",
    "corte": "L04_29",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "As escolhas comprovam",
    "video": "m/p02.mp4",
    "capas": [
@@ -161,7 +161,7 @@
    "formato": "Reel",
    "estilo": "B",
    "corte": "L03_10",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "Gestão emocional para sustentar",
    "video": "m/p03.mp4",
    "capas": [
@@ -183,7 +183,7 @@
    "formato": "Reel",
    "estilo": "C",
    "corte": "L05_12",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "O mais te leva para o melhor",
    "video": "m/p04.mp4",
    "capas": [
@@ -238,7 +238,7 @@
    "formato": "Reel",
    "estilo": "A",
    "corte": "L03_05",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "Excelência é rejeitar o bom",
    "video": "m/p05.mp4",
    "capas": [
@@ -259,7 +259,7 @@
    "formato": "Reel",
    "estilo": "B",
    "corte": "L02_17",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "Defina o inegociável",
    "video": "m/p06.mp4",
    "capas": [
@@ -314,7 +314,7 @@
    "formato": "Reel",
    "estilo": "A",
    "corte": "L03_12",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "A vida que você quer viver",
    "video": "m/p07.mp4",
    "capas": [
@@ -341,7 +341,7 @@
    "formato": "Estático",
    "estilo": "B",
    "corte": null,
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "Governe bem o que está nas suas mãos",
    "capas": [
     {
@@ -366,7 +366,7 @@
    "formato": "Reel",
    "estilo": "A",
    "corte": "L02_24",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "Use o dinheiro",
    "video": "m/p10.mp4",
    "capas": [
@@ -425,7 +425,7 @@
    "formato": "Reel",
    "estilo": "A",
    "corte": "L04_19",
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "A agenda mostra a prioridade",
    "video": "m/p11.mp4",
    "capas": [
