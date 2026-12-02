@@ -61,6 +61,11 @@ textarea:focus{outline:none;border-color:var(--gold)}
 .sheet .row{display:flex;gap:8px;margin-top:12px}.sheet .row button{flex:1;padding:12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--txt);font-weight:600}
 .sheet .row button.p{background:var(--gold);color:var(--navy);border:0}
 .ok-msg{font-size:14px;margin-bottom:10px}
+.lock{opacity:.85}.lock .media{max-height:40vh}.lockpill{font-size:12px;font-weight:700;color:var(--ok);border:1px solid var(--ok);border-radius:20px;padding:2px 9px;margin-left:auto}
+.why{font-size:13px;color:var(--txt);margin-top:10px;border-left:2px solid var(--gold);padding-left:8px}
+.slides{display:flex;gap:8px;overflow-x:auto;margin-top:8px;scroll-snap-type:x mandatory}.slides img{flex:0 0 78%;width:78%;border-radius:8px;scroll-snap-align:center}
+.media.feed45{aspect-ratio:4/5}
+.legro{white-space:pre-wrap;font-size:14px;color:var(--mut);margin-top:10px}
 </style>
 </head>
 <body>
@@ -92,12 +97,12 @@ function dlabel(d){const [y,m,dd]=d.split('-').map(Number);const dt=new Date(y,m
 function persist(){state._t=Date.now();localStorage.setItem(KEY,JSON.stringify(state));$('#save').textContent='Salvo neste aparelho';clearTimeout(persist.t);persist.t=setTimeout(()=>post('api/rascunho',{...payload(false),estado:state}).then(r=>{if(r)$('#save').textContent='Salvo e sincronizado'}),900)}
 async function post(u,b){try{const r=await fetch(u,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)});return r.ok?await r.json():null}catch(e){return null}}
 function S(id){return state[id]||(state[id]={})}
-function counts(){const c={aprovado:0,ajustar:0,reprovado:0};W.items.forEach(i=>{const s=S(i.id).status;if(s)c[s]++});const n=c.aprovado+c.ajustar+c.reprovado;
- $('#pbar').style.width=(100*n/W.items.length)+'%';
- $('#counts').innerHTML=`<span><b>${c.aprovado}</b> aprovados</span><span><b>${c.ajustar}</b> ajustar</span><span><b>${c.reprovado}</b> reprovados</span><span><b>${W.items.length-n}</b> pendentes</span>`}
+function counts(){const c={aprovado:0,ajustar:0,reprovado:0};const P=W.items.filter(i=>!i.lock);P.forEach(i=>{const s=S(i.id).status;if(s)c[s]++});const n=c.aprovado+c.ajustar+c.reprovado;
+ $('#pbar').style.width=(100*n/(P.length||1))+'%';
+ $('#counts').innerHTML=`<span><b>${c.aprovado}</b> aprovados</span><span><b>${c.ajustar}</b> ajustar</span><span><b>${c.reprovado}</b> reprovados</span><span><b>${P.length-n}</b> pendentes</span>`}
 function render(){
  const m=W.meta;document.title='Aprovação · '+m.titulo;$('#h1').textContent=m.titulo+' · '+m.conta;$('#sub').textContent=m.periodo+' · '+m.fuso;
- if(m.estilos)$('#legend').innerHTML='Capas: '+Object.entries(m.estilos).map(([k,v])=>`<b style="color:var(--gold)">${k}</b> ${esc(v)}`).join(' · ')+'<br>Últimos posts reais → plano da semana';
+ if(m.estilos)$('#legend').innerHTML='Capas: '+Object.entries(m.estilos).map(([k,v])=>`<b style="color:var(--gold)">${k}</b> ${esc(v)}`).join(' · ')+'<br>Últimos posts reais → plano da semana'+(m.legenda_capas?'<br>'+esc(m.legenda_capas):'');
  let f='';(W.feed||[]).forEach(p=>{f+=`<a class="t" href="${p.link}" target="_blank" rel="noopener">${p.src?`<img src="${p.src}" loading="lazy">`:'<span class="ph"></span>'}<b>${p.estilo}</b>${p.data.slice(8,10)}/${p.data.slice(5,7)}</a>`});
  if(f)f+='<span class="sep"></span>';
  W.items.forEach(i=>{const cv=i.capas.find(c=>c.v===S(i.id).capa)||i.capas[0];f+=`<a class="t new" href="#${i.id}"><img src="${cv.src}" loading="lazy"><b>${i.estilo}</b>${i.data.slice(8,10)}/${i.data.slice(5,7)}</a>`});
@@ -105,11 +110,14 @@ function render(){
  let h='',last='';
  W.items.forEach(i=>{const s=S(i.id);if(i.data!==last){h+=`<h2>${dlabel(i.data)}</h2>`;last=i.data}
   const cv=i.capas.find(c=>c.v===s.capa)||i.capas[0];const leg=s.legenda!=null?s.legenda:i.legenda;
+  if(i.lock){h+=`<section class="card lock" id="${i.id}"><div class="meta"><span class="h">${esc(i.hora)}</span><span class="pill">${esc(i.formato)}</span><span class="pill est">Capa ${esc(i.estilo)}</span><span class="lockpill">${esc(i.lock)}</span></div><div class="tit">${esc(i.titulo)}</div><div class="media"><img src="${i.capas[0].src}" alt="capa"></div>${i.motivo?`<div class="why">${esc(i.motivo)}</div>`:''}<div class="legro">${esc(i.legenda)}</div></section>`;return}
   h+=`<section class="card ${s.status||''}" id="${i.id}">
   <div class="meta"><span class="h">${esc(i.hora)}</span><span class="pill">${esc(i.formato)}</span><span class="pill est">Capa ${esc(i.estilo)} · ${esc((m.estilos||{})[i.estilo]||'')}</span><span class="st">${s.status?ST[s.status]:''}</span></div>
   <div class="tit">${esc(i.titulo)}</div>
-  <div class="media" data-id="${i.id}"><img src="${cv.src}" alt="capa">${i.video?`<button class="play" data-v="${i.video}">▶ Ver vídeo</button>`:''}</div>
+  <div class="media ${i.formato!=='Reel'?'feed45':''}" data-id="${i.id}"><img src="${cv.src}" alt="capa">${i.video?`<button class="play" data-v="${i.video}">▶ Ver vídeo</button>`:''}</div>
   ${i.capas.length>1?`<div class="vers">${i.capas.map(c=>`<button data-cap="${c.v}" class="${c.v===cv.v?'on':''}">${esc(c.v)} · ${esc(c.label)}</button>`).join('')}</div>`:''}
+  ${i.slides?`<div class="slides">${i.slides.map(x=>`<img src="${x}" loading="lazy">`).join('')}</div>`:''}
+  ${i.motivo?`<div class="why">${esc(i.motivo)}</div>`:''}
   ${i.nota?`<div class="nota">${esc(i.nota)}</div>`:''}
   <label class="l">Legenda${s.legenda!=null&&s.legenda!==i.legenda?'<span class="edited">editada</span>':''}</label>
   <textarea class="leg">${esc(leg)}</textarea>
@@ -128,7 +136,7 @@ document.addEventListener('click',e=>{
 document.addEventListener('input',e=>{const card=e.target.closest('.card');if(!card)return;const s=S(card.id);
  if(e.target.classList.contains('leg'))s.legenda=e.target.value;if(e.target.classList.contains('com'))s.comentario=e.target.value;persist()});
 function payload(final){return{semana:W.meta.slug,conta:W.meta.conta,enviado:final,quando:new Date().toISOString(),
- itens:W.items.map(i=>{const s=S(i.id);const cv=i.capas.find(c=>c.v===s.capa)||i.capas[0];return{id:i.id,data:i.data,hora:i.hora,formato:i.formato,estilo_capa:i.estilo,capa_versao:cv.v,titulo:i.titulo,corte:i.corte||null,status:s.status||'pendente',comentario:s.comentario||'',legenda_editada:s.legenda!=null&&s.legenda!==i.legenda,legenda:s.legenda!=null?s.legenda:i.legenda}})}}
+ itens:W.items.filter(i=>!i.lock).map(i=>{const s=S(i.id);const cv=i.capas.find(c=>c.v===s.capa)||i.capas[0];return{id:i.id,data:i.data,hora:i.hora,formato:i.formato,estilo_capa:i.estilo,capa_versao:cv.v,titulo:i.titulo,corte:i.corte||null,status:s.status||'pendente',comentario:s.comentario||'',legenda_editada:s.legenda!=null&&s.legenda!==i.legenda,legenda:s.legenda!=null?s.legenda:i.legenda}})}}
 function resumo(p){const g={aprovado:[],ajustar:[],reprovado:[],pendente:[]};p.itens.forEach(i=>g[i.status].push(i));
  const ln=i=>`- ${dlabel(i.data)} ${i.hora} · ${i.formato} · capa ${i.estilo_capa}${i.capa_versao!=='v1'||W.items.find(x=>x.id===i.id).capas.length>1?' '+i.capa_versao:''} · ${i.titulo}${i.legenda_editada?' (legenda editada)':''}${i.comentario?'\n  ↳ '+i.comentario:''}`;
  let t=`Decisões · ${W.meta.titulo} (${W.meta.periodo})\n`;
@@ -137,7 +145,7 @@ $('#send').onclick=async()=>{const p=payload(true);const t=resumo(p);$('#sumtxt'
  const r=await post('api/decisoes',{...p,resumo:t,estado:state});$('#okmsg').textContent=r?'Recebido. Já estou com as suas decisões.':'Toque em Copiar resumo e cole no nosso chat. Com isso eu agendo os aprovados e refaço o que pediu ajuste.'};
 $('#copy').onclick=async()=>{const t=$('#sumtxt').textContent;try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}$('#copy').textContent='Copiado'};
 $('#close').onclick=()=>$('#modal').classList.remove('on');
-(async()=>{W=await (await fetch('semana.json',{cache:'no-store'})).json();KEY='aprov_'+W.meta.slug;
+(async()=>{W=await (await fetch('semana.json',{cache:'no-store'})).json();KEY='aprov_'+W.meta.slug+(W.meta.rev?'_'+W.meta.rev:'');
  state=JSON.parse(localStorage.getItem(KEY)||'{}');
  try{const r=await fetch('api/estado',{cache:'no-store'});if(r.ok){const sv=await r.json();if(sv&&sv._t&&(!state._t||sv._t>state._t))state=sv}}catch(e){}
  render()})();
