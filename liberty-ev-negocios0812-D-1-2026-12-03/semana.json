@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "slug": "liberty-ev-negocios0812-D-1-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria",
+  "titulo": "Aprovação EV-NEG-D1",
+  "periodo": "Carrossel (6 lâminas) · seg 07/12 12:30",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "N/A": "Antecipação de evento"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "EV-NEG-D1",
+   "data": "2026-12-07",
+   "hora": "12:30",
+   "formato": "Carrossel (6 lâminas)",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "Como se preparar para a Imersão de Negócios (amanhã)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EV-NEG-D1_v1_EV-NEG-D1_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/EV-NEG-D1_v2_EV-NEG-D1_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/EV-NEG-D1_v3_EV-NEG-D1_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Amanhã, em Americana, começa a Imersão de Negócios. As informações do evento estão em um só lugar: [CAMPO_EVENTO: 08 e 09/12/2026 · horário a confirmar · P7 Eventos, R. São Gabriel, 1175, Vila Belvedere, Americana SP · link a confirmar · valor a confirmar].\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
+   "motivo": "Tipo \"como se preparar\" citado pela Lider (26/11). Prova e ambiente do evento convertem na Liberty: #4 \"1º dia de Imersão de Negócios concluído\" (14,6% de taxa, +6 seguidores). Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Seg 07/12 tem L06 às 07:00; este é o 2º e último feed do dia.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Como se preparar. Pessoa: Nenhuma pessoa nas lâminas internas; capa com foto real recente do evento (rosto claro, sem alteração), diferente das outras peças. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A lâmina 3 é sugestão editorial; \"o que levar\" não consta na agenda.",
+   "slides": [
+    "m/EV-NEG-D1_s2.jpg",
+    "m/EV-NEG-D1_s3.jpg",
+    "m/EV-NEG-D1_s4.jpg",
+    "m/EV-NEG-D1_s5.jpg",
+    "m/EV-NEG-D1_s6.jpg"
+   ]
+  }
+ ]
+}

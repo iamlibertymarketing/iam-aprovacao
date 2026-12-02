@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "slug": "liberty-ev-negocios0812-S-3-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria",
+  "titulo": "Aprovação EV-NEG-S3",
+  "periodo": "Stories · sáb 05/12 09:00 e 15:30",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "N/A": "Antecipação de evento"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "EV-NEG-S3",
+   "data": "2026-12-05",
+   "hora": "09:00 e 15:30",
+   "formato": "Stories",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "Faltam 3 dias para a Imersão de Negócios",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EV-NEG-S3_v1_EV-NEG-S3_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/EV-NEG-S3_v2_EV-NEG-S3_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/EV-NEG-S3_v3_EV-NEG-S3_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Stories não têm legenda. Texto dos quadros ao lado.\n\n#libertymentoria #empresarios #imersaodenegocios",
+   "motivo": "Stories não contam no limite de 2 posts de feed (suposição do modelo, a confirmar com a Social Media). Sem dado (Insights de stories não exportados). Entra em stories porque o feed de sáb 05/12 já tem 2 posts (L02 e L04).",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Nenhuma foto nova (foto recente do evento ao fundo, rosto claro, diferente da arte D-4). CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "slides": [
+    "m/EV-NEG-S3_s2.jpg",
+    "m/EV-NEG-S3_s3.jpg",
+    "m/EV-NEG-S3_s4.jpg"
+   ]
+  }
+ ]
+}

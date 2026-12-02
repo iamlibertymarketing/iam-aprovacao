@@ -1,0 +1,52 @@
+{
+ "meta": {
+  "slug": "liberty-ev-negocios0812-S-1-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria",
+  "titulo": "Aprovação EV-NEG-S1",
+  "periodo": "Stories · seg 07/12 16:00",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "N/A": "Antecipação de evento"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "EV-NEG-S1",
+   "data": "2026-12-07",
+   "hora": "16:00",
+   "formato": "Stories",
+   "estilo": "N/A",
+   "corte": null,
+   "titulo": "Amanhã, Imersão de Negócios",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EV-NEG-S1_v1_EV-NEG-S1_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/EV-NEG-S1_v2_EV-NEG-S1_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/EV-NEG-S1_v3_EV-NEG-S1_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Stories não têm legenda.\n\n#libertymentoria #empresarios #imersaodenegocios",
+   "motivo": "Sem dado (Insights de stories não exportados). Lembrete de D-1 do modelo de cadência (suposição).",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: Nenhuma foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "slides": [
+    "m/EV-NEG-S1_s2.jpg",
+    "m/EV-NEG-S1_s3.jpg",
+    "m/EV-NEG-S1_s4.jpg"
+   ]
+  }
+ ]
+}
