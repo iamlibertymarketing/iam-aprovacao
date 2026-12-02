@@ -16,11 +16,11 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {
-   "Substituição do estático agendado de sáb 05/12 12:30": "Troca só da arte de um post já agendado. Texto A aprovado pela Nicole em 02/12; a troca no Agendador está em andamento. Não conta na barra de progresso.",
+   "Substituição do estático agendado de sáb 05/12 12:30": "Troca só da arte de um post já agendado. Texto A aprovado pela Nicole em 02/12; a arte nova já está no Agendador. Não conta na barra de progresso.",
    "Versões novas propostas dos reels já agendados (M0 e M0b)": "O vídeo destes dois reels já está agendado na versão antiga. Aqui está a versão nova de cada um. O agendado só troca depois do seu Aprovar. Não contam na barra de progresso.",
    "Reserva": "Só entram se alguma peça do plano cair ou se a gravação existir. Não contam na barra de progresso."
   },
-  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12: 8 reels, 6 estáticos (3 devocionais: S1, S3 e S4; mais S2, M10 e S5) e 1 carrossel. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. O reel C4 [GRAVAR] está na Reserva porque não existe gravação. Estáticos v2 (arte refeita pelo Design a partir do TOP 15); os 3 devocionais (S1, S3, S4) estão na v3, com texto à esquerda, por decisão sua e carrossel novo da Layla; vídeos prontos em M3, M5, M9 e C5. M7 e C2 já têm vídeo, feito a partir da live completa (o C2 tem 79 s e você decide se quer a versão curta). Decidido pela Nicole em 02/12: versículos na versão ARA, capa B em branco, dourado #D1B062, S5 estilo C sem pessoa como teste, M10 com as cores do original e texto A na troca do estático de sábado. Falta só o Design refazer em branco as artes que estão em cinza ou creme (S1, S3, M3 e C2). Cartão verde de 06/12 (M0) e o M0b já foram decididos antes. M0 e M0b (reels já agendados) aparecem na seção de versões novas: o vídeo novo só troca o agendado depois do seu Aprovar. As capas de M3, M5, M7, M9, C2 e C5 usam a opção 3."
+  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12: 8 reels, 6 estáticos (3 devocionais: S1, S3 e S4; mais S2, M10 e S5) e 1 carrossel. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. O reel C4 [GRAVAR] está na Reserva porque não existe gravação. Estáticos v2 (arte refeita pelo Design a partir do TOP 15); os 3 devocionais (S1, S3, S4) estão na v3, com texto à esquerda, por decisão sua e carrossel novo da Layla; vídeos prontos em M3, M5, M9 e C5. M7 e C2 já têm vídeo, feito a partir da live completa (o C2 tem 79 s e você decide se quer a versão curta). Decidido pela Nicole em 02/12: versículos na versão ARA, capa B em branco, dourado #D1B062, S5 estilo C sem pessoa como teste, M10 com as cores do original e texto A na troca do estático de sábado. As artes em branco #FFFFFF (S1, S3, M3 e C2) já estão no link; no S4 falta você escolher branco ou creme. As capas novas de M0 e M0b (foto real do Marcos) são opção: só trocam o agendado com o seu Aprovar. Nada será agendado antes da sua aprovação dos quatro links. Cartão verde de 06/12 (M0) e o M0b já foram decididos antes. M0 e M0b (reels já agendados) aparecem na seção de versões novas: o vídeo novo só troca o agendado depois do seu Aprovar. As capas de M3, M5, M7, M9, C2 e C5 usam a opção 3."
  },
  "feed": [],
  "items": [
@@ -34,14 +34,14 @@
    "titulo": "Estático devocional: entregue a agenda da semana a Deus",
    "capas": [
     {
-     "v": "v3",
-     "src": "m/S1_v3_S1_v3.jpg",
-     "label": "Arte v3, texto à esquerda"
+     "v": "v4",
+     "src": "m/S1_v4_S1_v4.jpg",
+     "label": "Arte v4, fundo branco, texto à esquerda"
     }
    ],
    "legenda": "Antes da primeira reunião de hoje, reserve cinco minutos e escreva as três decisões mais importantes desta semana. Entregue cada uma a Deus em oração e volte a esta lista na sexta-feira.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 2 dos 2 anos, cartão de versículo \"A bênção do Senhor enriquece\" (dom 22/02/2026 08:15): +3.415 seguidores, 707.507 de alcance, 44.690 interações, taxa 6,3%. Mesma família: 7 das 11 fotos do top 15 são cartões de texto e versículo (nº 2, 8, 11, 12, 13, 14, 15) e somam +9.017 seguidores; 5 desses 7 saíram entre 07:30 e 10:39. Por isso segunda às 08:00. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo conferido para a ARA: Provérbios 3:6; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Provérbios 3:6), texto à esquerda (o travessão do original não foi copiado) e fundo em branco. A Nicole decidiu em 02/12 a capa B em BRANCO; a arte atual está em cinza claro #EDECE8 e o Design refaz em branco antes do seu Aprovar. Pendência: só a arte em branco.",
+   "nota": "DEVOCIONAL. Versículo conferido para a ARA: Provérbios 3:6; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Provérbios 3:6), texto à esquerda (o travessão do original não foi copiado) e fundo em branco. Fundo branco #FFFFFF, arte v4 pronta. Nada pendente neste cartão.",
    "ref": {
     "titulo": "Tem coisa que parece bênção",
     "follows": 3415,
@@ -50,7 +50,8 @@
     "data": "22/02/2026",
     "link": "https://www.instagram.com/p/DVDuPrLEelT/",
     "cover": "m/ref_S1.jpg"
-   }
+   },
+   "rev": "r7"
   },
   {
    "id": "M3",
@@ -62,17 +63,18 @@
    "titulo": "Reel de fé aplicada: o empresário que espera o vento",
    "capas": [
     {
-     "v": "v3",
-     "src": "m/M3_v3_marcosfiel_2026-12-08_eclesiastes-vento_v1_capa.jpg",
-     "label": "Capa opção 3"
+     "v": "v4",
+     "src": "m/M3_v4_M3_v4.jpg",
+     "label": "Capa v4, fundo branco"
     }
    ],
    "legenda": "O versículo fala com quem aguarda as condições perfeitas para começar. Escolha hoje uma semente da sua empresa para plantar até sexta: a conversa que você adia, a oferta que ainda não foi lançada, o processo que ficou no papel.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Fé aplicada tem mediana de 4 seguidores e p75 de 10,5 nos 2 anos, mas caiu para 6% dos posts. Reel de fé em história bíblica já entrou no top 15 (Gideão, 04/11, +7, 15s de retenção, taxa 13,2%). Às 7h o alcance mediano é 12,9 mil. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência mais próxima: nº 6, \"Não tenha medo de voar alto, Deus tem gr…\" (qua 11/06/2025 20:32, 27 s): +191 seguidores, 183.035 de alcance, taxa 21,4%. É fé aplicada e curto, como este reel (24 s).",
-   "alerta": "Corte da biblioteca L05_16 (86s): do versículo \"Eclesiastes 11:4\" até \"quem fica olhando o vento não planta, nada acontece\", de 30 a 40s. Conferir a versão ARA do versículo e a iluminação do vídeo (sem luz roxa). CAPA: a Nicole decidiu em 02/12 a capa B em BRANCO; a capa atual (opção 3) está em creme #FBF3E8 e o Design refaz em branco antes do seu Aprovar.",
+   "alerta": "Corte da biblioteca L05_16 (86s): do versículo \"Eclesiastes 11:4\" até \"quem fica olhando o vento não planta, nada acontece\", de 30 a 40s. Conferir a versão ARA do versículo e a iluminação do vídeo (sem luz roxa). Capa em branco #FFFFFF, como a Nicole decidiu em 02/12.",
    "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Pular a parte da infância no fim do corte. VÍDEO PRONTO (24 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
    "video": "m/M3.mp4",
-   "poster": "m/M3_v3_marcosfiel_2026-12-08_eclesiastes-vento_v1_capa.jpg"
+   "rev": "r7",
+   "poster": "m/M3_v4_M3_v4.jpg"
   },
   {
    "id": "C1",
@@ -137,18 +139,19 @@
    "titulo": "Colab IAM: reel de execução, os semáforos",
    "capas": [
     {
-     "v": "v3",
-     "src": "m/C2_v3_marcosfiel-iamtreinamentos_2026-12-09_semaforos_v1_capa.jpg",
-     "label": "Capa opção 3"
+     "v": "v4",
+     "src": "m/C2_v4_C2_v4.jpg",
+     "label": "Capa v4, fundo branco"
     }
    ],
    "legenda": "Você já decidiu, Deus conhece o seu coração, e o projeto continua parado esperando condição favorável. Contratempo faz parte do trajeto. Escolha o projeto da sua empresa que sai da fila e marque o primeiro passo para esta semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Na IAM, reel de ensino do Marcos é o motor da conta: 3,3 seguidores por post, o nº 1 deu +20 com 114 compartilhamentos, e colab com o Marcos dá 5,2 por post. A faixa das 11h às 14h tem 4,4 seguidores por post na IAM. Das 4 colabs do top 15 do Marcos, 3 saíram entre 10:30 e 13:00. O horário 12:30 é exceção justificada pela colab. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 3 (72 s, +1.795 seguidores, 507.060 de alcance) pela duração: este corte tem 75 s e abre com a imagem do semáforo.",
-   "alerta": "VÍDEO PRONTO, 79 s (1080x1920, com trilha, som a -13,9 LUFS), segue o roteiro literal do cartão. DECISÃO SUA: manter os 79 s ou pedir a versão curta (menos de 60 s), que tira o trecho \"Você imagina fazer um mapeamento de todos os semáforos...\" (cerca de 25 s). O plano previa 45 a 60 s. Mesmo vídeo para @marcosfiel e @iamtreinamentos. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. CAPA: a Nicole decidiu em 02/12 a capa B em BRANCO; a capa atual (opção 3) está em creme #FBF3E8 e o Design refaz em branco antes do seu Aprovar.",
+   "alerta": "VÍDEO PRONTO, 79 s (1080x1920, com trilha, som a -13,9 LUFS), segue o roteiro literal do cartão. DECISÃO SUA: manter os 79 s ou pedir a versão curta (menos de 60 s), que tira o trecho \"Você imagina fazer um mapeamento de todos os semáforos...\" (cerca de 25 s). O plano previa 45 a 60 s. Mesmo vídeo para @marcosfiel e @iamtreinamentos. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Capa em branco #FFFFFF, como a Nicole decidiu em 02/12.",
    "nota": "Colab com @iamtreinamentos (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Duração do vídeo: 79 s; versão curta opcional (menos de 60 s) sem o trecho \"mapeamento\".",
    "roteiro": "Corte L05_08 da live \"5ª decisão: Ação\" (transcrição automática, sujeita a revisão). Fala: \"A quinta decisão é a decisão de ser um executor, a decisão de colocar em prática tudo o que você tem em mente. Você imagina fazer um apiamento de todos os semáforos e tomar uma decisão assim: eu já tomei a decisão, eu vou, Marcos, Deus sabe que eu vou. Só preciso que todos os semáforos no trajeto estejam verdes. Se tiver algum vermelho, eu nem saio de casa. É exatamente o que você faz com os seus projetos. A vida não é assim: quando você sai de casa, vai encontrar semáforos vermelhos, que são contratempos. Se você ficar esperando que toda a condição esteja favorável, nunca vai fazer, porque as condições nunca estarão 100% favoráveis.\"",
    "video": "m/C2.mp4",
-   "poster": "m/C2_v3_marcosfiel-iamtreinamentos_2026-12-09_semaforos_v1_capa.jpg"
+   "rev": "r7",
+   "poster": "m/C2_v4_C2_v4.jpg"
   },
   {
    "id": "S2",
@@ -211,14 +214,14 @@
    "titulo": "Estático devocional: entregue os planos ao Senhor",
    "capas": [
     {
-     "v": "v3",
-     "src": "m/S3_v3_S3_v3.jpg",
-     "label": "Arte v3, texto à esquerda"
+     "v": "v4",
+     "src": "m/S3_v4_S3_v4.jpg",
+     "label": "Arte v4, fundo branco, texto à esquerda"
     }
    ],
    "legenda": "Escolha o plano mais importante da sua empresa para 2027, escreva o nome dele e o prazo em um papel e leve esse papel em oração hoje à noite. Se houver sócio ou líder de confiança, faça isso junto com ele.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 8 dos 2 anos, cartão claro de versículo com frases curtas e destaque (qua 28/01/2026 18:10): +1.922 seguidores, 451.964 de alcance, 19.888 interações, taxa 4,4%, 1.944 salvamentos. Cartões de versículo respondem por 7 das 11 fotos do top 15, e 4 das 11 saíram às 18:00 ou 18:10. Quinta tem 58 fotos e 1.786 seguidores nos 2 anos. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo para a ARA: Provérbios 16:3; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Provérbios 16:3), texto à esquerda e fundo em branco. A Nicole decidiu em 02/12 a capa B em BRANCO; a arte atual está em cinza claro #EDECE8 e o Design refaz em branco antes do seu Aprovar. Pendência: só a arte em branco.",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Provérbios 16:3; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Provérbios 16:3), texto à esquerda e fundo em branco. Fundo branco #FFFFFF, arte v4 pronta. Nada pendente neste cartão.",
    "ref": {
     "titulo": "Quando o foco é agradar pessoas",
     "follows": 1922,
@@ -227,7 +230,8 @@
     "data": "28/01/2026",
     "link": "https://www.instagram.com/p/DUEadGSgKzo/",
     "cover": "m/ref_S3.jpg"
-   }
+   },
+   "rev": "r7"
   },
   {
    "id": "C5",
@@ -310,19 +314,19 @@
    "titulo": "Estático devocional: a mente renovada decide diferente",
    "capas": [
     {
-     "v": "v3",
-     "src": "m/S4_v3_S4_v3.jpg",
-     "label": "Arte v3, serifa, texto à esquerda"
+     "v": "v4",
+     "src": "m/S4_v4_S4_v4_branco.jpg",
+     "label": "Branco #FFFFFF (principal)"
     },
     {
-     "v": "v4",
-     "src": "m/S4_v4_S4_v3_alt_neuehaas.jpg",
-     "label": "Arte v3, Neue Haas, texto à esquerda"
+     "v": "v5",
+     "src": "m/S4_v5_S4_v4_creme.jpg",
+     "label": "Creme #FBF3E8 (alternativa)"
     }
    ],
    "legenda": "Crença sobre dinheiro costuma ser herdada da família e repetida por anos. Escreva a sua em uma frase e, ao lado, a frase que a Palavra de Deus oferece para essa área. Revise o texto ao longo do fim de semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 11 dos 2 anos, cartão creme sobre pensamentos (qui 10/04/2025 10:00): +1.068 seguidores, 1.629.425 de alcance, 77.833 interações, 11.319 salvamentos, taxa 4,8%. Da mesma família, o nº 14 (sáb 29/03/2025 07:30) teve +824 e 2.205.740 de alcance. Horário: 18:00 para espaçar do reel das 08:15 no mesmo dia; as referências desta família saíram de manhã (07:30 a 10:39), então este horário é um teste. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo creme #FBF3E8 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Romanos 12:2) e texto à esquerda. DECISÕES PENDENTES (suas): (1) fonte do texto: serifa (opção 1, principal) ou Neue Haas (opção 2), porque o post original tem fonte diferente da Agatho; (2) o fundo deste devocional é creme #FBF3E8, definido por você em 27/11: a regra \"capa B em branco\" decidida em 02/12 vale também para ele?",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo creme #FBF3E8 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Romanos 12:2) e texto à esquerda. DECISÕES PENDENTES (suas): (1) branco ou creme? O branco segue a regra da capa B decidida em 02/12 (opção 1, principal); o creme #FBF3E8 é o da referência nº 11 e o que você definiu em 27/11 (opção 2). Escolha a opção no cartão; (2) fonte do texto: serifa Source Serif Pro (a mais próxima da referência; o post original tem fonte diferente da Agatho).",
    "ref": {
     "titulo": "Faça um bom dia!",
     "follows": 1068,
@@ -331,7 +335,9 @@
     "data": "10/04/2025",
     "link": "https://www.instagram.com/p/DIRFe9bRFVF/",
     "cover": "m/ref_S4.jpg"
-   }
+   },
+   "alerta": "DECISÃO SUA: branco ou creme? As duas versões estão no cartão (opção 1 branca, opção 2 creme); o texto é o mesmo e fica à esquerda.",
+   "rev": "r7"
   },
   {
    "id": "M10",
@@ -409,9 +415,10 @@
     }
    ],
    "legenda": "Servir a Deus dá propósito até à tarefa simples do dia. Esse é um bom critério para avaliar onde você está colocando a sua energia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
-   "motivo": "Texto A aprovado pela Nicole; troca no Agendador em andamento. O estático já agendado para sáb 05/12 às 12:30 tem a arte \"O trabalho ganha direção\" (\"Quando o coração está em Deus, o trabalho do dia ganha direção.\"). \"Trabalho\" não entra na fala do Marcos ao público: a regra é servir/serviço. Mesma imagem do tema, mesma caixa dourada com DIREÇÃO e mesma assinatura M.F.; só o texto muda. Texto A, aprovado pela Nicole em 02/12: \"Quando o coração está em Deus, servir ganha direção.\" A legenda agendada já não usa a palavra e continua a mesma.",
-   "nota": "Texto A aprovado pela Nicole (02/12); a troca no Agendador está em andamento. Nada para decidir neste cartão. Sem CTA de comentário.",
-   "lock": "Texto A aprovado pela Nicole; troca no Agendador em andamento"
+   "motivo": "Texto A aprovado pela Nicole; arte nova já no Agendador. O estático já agendado para sáb 05/12 às 12:30 tem a arte \"O trabalho ganha direção\" (\"Quando o coração está em Deus, o trabalho do dia ganha direção.\"). \"Trabalho\" não entra na fala do Marcos ao público: a regra é servir/serviço. Mesma imagem do tema, mesma caixa dourada com DIREÇÃO e mesma assinatura M.F.; só o texto muda. Texto A, aprovado pela Nicole em 02/12: \"Quando o coração está em Deus, servir ganha direção.\" A legenda agendada já não usa a palavra e continua a mesma.",
+   "nota": "Texto A aprovado pela Nicole (02/12); a arte nova já está no Agendador. Nada para decidir neste cartão. Sem CTA de comentário.",
+   "lock": "Texto A aprovado pela Nicole; arte nova já no Agendador",
+   "rev": "r7"
   },
   {
    "id": "M0",
@@ -426,6 +433,11 @@
      "v": "v1",
      "src": "m/M0_v1_p10_A_v1.jpg",
      "label": "Capa do agendado (foto)"
+    },
+    {
+     "v": "v4",
+     "src": "m/M0_v4_M0_v4.jpg",
+     "label": "Capa nova v4 (foto real do Marcos)"
     }
    ],
    "legenda": "Quem depende do dinheiro passa a depender também de cada novidade do mercado. Riqueza é ferramenta na mão de quem firma a vida em Deus.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -433,7 +445,8 @@
    "video": "m/M0.mp4",
    "secao": "Versões novas propostas dos reels já agendados (M0 e M0b)",
    "alerta": "VERSÃO NOVA PROPOSTA do vídeo (21,6 s, 1080x1920, com trilha, no estilo novo). O reel já está agendado com o vídeo antigo e o agendado só será trocado depois do seu Aprovar. Se você não aprovar, o antigo segue como está.",
-   "nota": "Legenda: a mesma já agendada. Capa: a mesma do agendado (foto do Marcos). A capa do Editor (fundo azul, sem foto) é provisória, falta a opção da Layla, e não entrou: repetiria o tipo B do estático S1 da segunda. Conferir a fala no áudio (a transcrição automática errou em alguns trechos).",
+   "nota": "Legenda: a mesma já agendada. Capa: duas opções, a do agendado (opção 1) e a nova v4 com foto real do Marcos (opção 2). A capa nova só troca a do agendado depois do seu Aprovar. A capa provisória do Editor (tipo B) foi retirada. Conferir a fala no áudio (a transcrição automática errou em alguns trechos).",
+   "rev": "r7",
    "poster": "m/M0_v1_p10_A_v1.jpg"
   },
   {
@@ -449,6 +462,11 @@
      "v": "v1",
      "src": "m/M0b_v1_capa.jpg",
      "label": "Capa do agendado (foto)"
+    },
+    {
+     "v": "v4",
+     "src": "m/M0b_v4_M0b_v4.jpg",
+     "label": "Capa nova v4 (foto real do Marcos)"
     }
    ],
    "legenda": "Saúde física, emocional e mental precisam de horário reservado, como qualquer reunião importante. Quando nada disso aparece na agenda, as escolhas da semana levam você para outro lugar.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -456,7 +474,8 @@
    "video": "m/M0b.mp4",
    "secao": "Versões novas propostas dos reels já agendados (M0 e M0b)",
    "alerta": "VERSÃO NOVA PROPOSTA do vídeo (22,4 s, 1080x1920, com trilha, no estilo novo). O reel já está agendado com o vídeo antigo e o agendado só será trocado depois do seu Aprovar. Se você não aprovar, o antigo segue como está.",
-   "nota": "Legenda: a mesma já agendada. Capa: a mesma do agendado (foto do Marcos). A capa do Editor (fundo azul, sem foto) é provisória, falta a opção da Layla, e não entrou: repetiria o tipo B do estático S1. Conferir a fala \"Se não tiver nada na tua agenda, tem alguma coisa errada\" no áudio.",
+   "nota": "Legenda: a mesma já agendada. Capa: duas opções, a do agendado (opção 1) e a nova v4 com foto real do Marcos (opção 2). A capa nova só troca a do agendado depois do seu Aprovar. A capa provisória do Editor (tipo B) foi retirada. Conferir a fala \"Se não tiver nada na tua agenda, tem alguma coisa errada\" no áudio.",
+   "rev": "r7",
    "poster": "m/M0b_v1_capa.jpg"
   },
   {

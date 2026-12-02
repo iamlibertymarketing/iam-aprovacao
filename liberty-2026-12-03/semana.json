@@ -1,6 +1,6 @@
 {
  "meta": {
-  "alerta": "Um único link para toda a @libertymentoria. A promessa da Imersão de Negócios foi aprovada pela Nicole em 02/12 (a imersão vai sem data até você confirmar o dia). A promessa de Inside Sales segue como SUGESTÃO para a sua aprovação (não consta na agenda). Onde aparece [a confirmar], o dado ainda não existe: horário, valor ou data. Onde aparece [LINK DO EVENTO, a definir pelo Web Designer], o link oficial ainda não existe e nenhuma URL foi inventada. Nada é agendado sem o seu Aprovar. Artes novas (títulos em Cormorant Garamond Itálico) no Lote 1 (v3) e no Lote 2 (v2); os vídeos dos 3 reels da aula (L01, L04, L05) estão prontos nos cartões. As artes da Imersão de Inside Sales ficaram na versão anterior (a nova reprovou na foto da Djeniffer). Decidido pela Nicole em 02/12: título dos reels da Liberty abaixo do rosto e centralizado na horizontal; local \"IAM, Americana/SP\"; link na bio \"Liberty Mentoria Empresarial\" com o subtítulo \"Eventos, imersões e mentorias online para empresários.\". As artes da Inside Sales ficam na v1 enquanto a melhor foto da Djeniffer é buscada no Drive. Link de inscrição só existe para a aula Planejamento Estratégico 2027 (https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027); para Imersão de Negócios, Inside Sales e Liderança ainda não há link, e o marcador fica no lugar. Masterclasses e Black 10 anos não aparecem nos cartões sem a sua confirmação.",
+  "alerta": "Um único link para toda a @libertymentoria. A promessa da Imersão de Negócios foi aprovada pela Nicole em 02/12 (a imersão vai sem data até você confirmar o dia). A promessa de Inside Sales segue como SUGESTÃO para a sua aprovação (não consta na agenda). Onde aparece [a confirmar], o dado ainda não existe: horário, valor ou data. Onde aparece [LINK DO EVENTO, a definir pelo Web Designer], o link oficial ainda não existe e nenhuma URL foi inventada. Nada é agendado sem o seu Aprovar, e nada será agendado antes da sua aprovação dos quatro links. Artes novas (títulos em Cormorant Garamond Itálico) no Lote 1 (v3) e no Lote 2 (v2); os vídeos dos 3 reels da aula (L01, L04, L05) estão prontos nos cartões. As artes da Imersão de Inside Sales estão na v3, com fotos novas da Djeniffer. Decidido pela Nicole em 02/12: título dos reels da Liberty abaixo do rosto e centralizado na horizontal; local \"IAM, Americana/SP\"; link na bio \"Liberty Mentoria Empresarial\" com o subtítulo \"Eventos, imersões e mentorias online para empresários.\". Pendência de cor: o ouro dos títulos da Liberty pode diferir do dourado #D1B062; confirme qual vale para a Liberty. Link de inscrição só existe para a aula Planejamento Estratégico 2027 (https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027); para Imersão de Negócios, Inside Sales e Liderança ainda não há link, e o marcador fica no lugar. Masterclasses e Black 10 anos não aparecem nos cartões sem a sua confirmação.",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
   "conta": "@libertymentoria",
   "estilos": {
@@ -389,9 +389,9 @@
    "alerta": "PROMESSA SUGERIDA (a aprovar): Estruturar a venda ativa do seu time, da prospecção ao fechamento. Fonte: fala do Tiago Fiel sobre venda ativa e prospecção (sessão da manhã) e o diagnóstico comercial da Imersão de Negócios de 22/09/2026 (funil, script, tempo de resposta). O conteúdo real desta imersão não consta na agenda nem em transcrição: a Lider ou a Djeniffer validam.",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/EV-INS-D2_v1_EV-INS-D2_capa.jpg",
-     "label": "Capa do reel"
+     "v": "v3",
+     "src": "m/EV-INS-D2_v3_EV-INS-D2_capa_v3.jpg",
+     "label": "Capa do reel v3"
     }
    ],
    "corte": null,
@@ -402,7 +402,7 @@
    "id": "EV-INS-D2",
    "legenda": "Imersão de Inside Sales com Djeniffer Wurmeister, online, em 11 de dezembro, às 8h. Na imersão: estruturar a venda ativa do seu time, da prospecção ao fechamento.\n\nLink de acesso: [CAMPO_EVENTO: 11/12/2026 · 8h · online · link de acesso: [LINK DO EVENTO, a definir; Nicole vai fornecer]]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Motion é um dos tipos citados pela Lider (26/11). Reel é o formato que mais traz seguidor na Liberty: 252 dos 301 seguidores (4,8 por post), contra foto 0,8 e carrossel 1,3. Top 15: 11 reels, retenção mediana de 14 s contra 7,5 s no bottom 15. Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). ",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-2 (D-7 sem vaga de feed). Tipo: Vídeo de motion. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty (página 8), rosto sem alteração. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. D-7 (04/12) sem vaga de feed: sex 04 tem NEG D-4 e L01. Link: [LINK DO EVENTO, a definir; Nicole vai fornecer]. A promessa é sugestão da Social Media, a aprovar. Arte: capa e 4 quadros do motion (quadros são frames de partida; o vídeo de motion é do Eddie). Último quadro sem figurinha de link; marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer]. Arte NÃO trocada: a versão nova (v2) reprovou no gate da Social Media (item EV3: existe uma única foto da Djeniffer, 831x995, de baixa resolução, repetida nas peças da Inside Sales). A versão exibida é a v1, que usa a mesma foto e tem o mesmo limite. EM ANDAMENTO: a melhor foto da Djeniffer está sendo buscada no Drive, e a arte fica na v1 até lá. Se não houver foto melhor, a decisão é sua: aprovar com esta foto.",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-2 (D-7 sem vaga de feed). Tipo: Vídeo de motion. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty (página 8), rosto sem alteração. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. D-7 (04/12) sem vaga de feed: sex 04 tem NEG D-4 e L01. Link: [LINK DO EVENTO, a definir; Nicole vai fornecer]. A promessa é sugestão da Social Media, a aprovar. Arte: capa e 4 quadros do motion (quadros são frames de partida; o vídeo de motion é do Eddie). Último quadro sem figurinha de link; marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer]. Arte v3 com fotos novas da Djeniffer (Missão Governar 14, 2048 px, uma foto diferente em cada peça). DECISÕES PENDENTES (suas): (1) confirmar que a mulher das fotos novas é a Djeniffer (a comparação com a foto antiga foi só visual); (2) dourado: a arte usa o ouro Liberty nos títulos (degradê de #9B8767 a #E6CBA2) e #D1B062 só nas linhas de apoio e filetes; confirmar se #D1B062 vale para a Liberty.",
    "slides": [
     "m/EV-INS-D2_s2.jpg",
     "m/EV-INS-D2_s3.jpg",
@@ -410,15 +410,16 @@
     "m/EV-INS-D2_s5.jpg"
    ],
    "titulo": "Imersão de Inside Sales online com Djeniffer Wurmeister, 11 de dezembro às 8h",
-   "video_em": "Vídeo de motion ainda não existe: depende de novas fotos da Djeniffer (sem hora definida)."
+   "video_em": "Vídeo de motion ainda não existe (é do Eddie); sem hora definida.",
+   "rev": "r5"
   },
   {
    "alerta": "PROMESSA SUGERIDA (a aprovar): Estruturar a venda ativa do seu time, da prospecção ao fechamento. Fonte: fala do Tiago Fiel sobre venda ativa e prospecção (sessão da manhã) e o diagnóstico comercial da Imersão de Negócios de 22/09/2026 (funil, script, tempo de resposta). O conteúdo real desta imersão não consta na agenda nem em transcrição: a Lider ou a Djeniffer validam.",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/EV-INS-D1_v1_EV-INS-D1_estatico.jpg",
-     "label": "Arte"
+     "v": "v3",
+     "src": "m/EV-INS-D1_v3_EV-INS-D1_estatico_v3.jpg",
+     "label": "Arte v3"
     }
    ],
    "corte": null,
@@ -429,15 +430,16 @@
    "id": "EV-INS-D1",
    "legenda": "Amanhã, às 8h, acontece online a Imersão de Inside Sales com Djeniffer Wurmeister. Na imersão: estruturar a venda ativa do seu time, da prospecção ao fechamento.\n\nLink de acesso: [CAMPO_EVENTO: 11/12/2026 · 8h · online · [LINK DO EVENTO, a definir; Nicole vai fornecer]]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Lembrete de D-1 do modelo (proposta). Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Qui 10/12 tem 1 feed da Liberty (esta) e a vaga de 18:30 fica para a cobertura da Imersão de Negócios.",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Arte com palestrante e data. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty, rosto sem alteração; usar um enquadramento diferente da peça D-2. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar. Link: [LINK DO EVENTO, a definir; Nicole vai fornecer]. Arte NÃO trocada: a versão nova (v2) reprovou no gate da Social Media (item EV3: existe uma única foto da Djeniffer, 831x995, de baixa resolução, repetida nas peças da Inside Sales). A versão exibida é a v1, que usa a mesma foto e tem o mesmo limite. EM ANDAMENTO: a melhor foto da Djeniffer está sendo buscada no Drive, e a arte fica na v1 até lá. Se não houver foto melhor, a decisão é sua: aprovar com esta foto.",
-   "titulo": "Amanhã, às 8h, online: Imersão de Inside Sales"
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Arte com palestrante e data. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty, rosto sem alteração; usar um enquadramento diferente da peça D-2. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar. Link: [LINK DO EVENTO, a definir; Nicole vai fornecer]. Arte v3 com fotos novas da Djeniffer (Missão Governar 14, 2048 px, uma foto diferente em cada peça). DECISÕES PENDENTES (suas): (1) confirmar que a mulher das fotos novas é a Djeniffer (a comparação com a foto antiga foi só visual); (2) dourado: a arte usa o ouro Liberty nos títulos (degradê de #9B8767 a #E6CBA2) e #D1B062 só nas linhas de apoio e filetes; confirmar se #D1B062 vale para a Liberty.",
+   "titulo": "Amanhã, às 8h, online: Imersão de Inside Sales",
+   "rev": "r5"
   },
   {
    "capas": [
     {
-     "v": "v1",
-     "src": "m/EV-INS-S1_v1_EV-INS-S1_Q1.jpg",
-     "label": "Quadro 1"
+     "v": "v3",
+     "src": "m/EV-INS-S1_v3_EV-INS-S1_Q1_v3.jpg",
+     "label": "Quadro 1 v3"
     }
    ],
    "corte": null,
@@ -448,19 +450,20 @@
    "id": "EV-INS-S1",
    "legenda": "Stories não têm legenda.\n\nLink do último quadro: [LINK DO EVENTO, a definir; Nicole vai fornecer].\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Sem dado.",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  Arte NÃO trocada: a versão nova (v2) reprovou no gate da Social Media (item EV3: existe uma única foto da Djeniffer, 831x995, de baixa resolução, repetida nas peças da Inside Sales). A versão exibida é a v1, que usa a mesma foto e tem o mesmo limite. EM ANDAMENTO: a melhor foto da Djeniffer está sendo buscada no Drive, e a arte fica na v1 até lá. Se não houver foto melhor, a decisão é sua: aprovar com esta foto. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada).",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  Arte v3 com fotos novas da Djeniffer (Missão Governar 14, 2048 px, uma foto diferente em cada peça). DECISÕES PENDENTES (suas): (1) confirmar que a mulher das fotos novas é a Djeniffer (a comparação com a foto antiga foi só visual); (2) dourado: a arte usa o ouro Liberty nos títulos (degradê de #9B8767 a #E6CBA2) e #D1B062 só nas linhas de apoio e filetes; confirmar se #D1B062 vale para a Liberty. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada).",
    "slides": [
     "m/EV-INS-S1_s2.jpg",
     "m/EV-INS-S1_s3.jpg"
    ],
-   "titulo": "Amanhã, às 8h, online: Inside Sales"
+   "titulo": "Amanhã, às 8h, online: Inside Sales",
+   "rev": "r5"
   },
   {
    "capas": [
     {
-     "v": "v1",
-     "src": "m/EV-INS-S0_v1_EV-INS-S0_Q1.jpg",
-     "label": "Quadro 1"
+     "v": "v3",
+     "src": "m/EV-INS-S0_v3_EV-INS-S0_Q1_v3.jpg",
+     "label": "Quadro 1 v3"
     }
    ],
    "corte": null,
@@ -471,11 +474,12 @@
    "id": "EV-INS-S0",
    "legenda": "Stories não têm legenda.\n\nLink do último quadro: [LINK DO EVENTO, a definir; Nicole vai fornecer].\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Sem dado. Imersão online: um único aviso, 30 minutos antes (07:30). O aviso de 1 hora antes (07:00) foi removido por decisão da Lider, 02/12.",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D0 (30 min antes, online). Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  Arte NÃO trocada: a versão nova (v2) reprovou no gate da Social Media (item EV3: existe uma única foto da Djeniffer, 831x995, de baixa resolução, repetida nas peças da Inside Sales). A versão exibida é a v1, que usa a mesma foto e tem o mesmo limite. EM ANDAMENTO: a melhor foto da Djeniffer está sendo buscada no Drive, e a arte fica na v1 até lá. Se não houver foto melhor, a decisão é sua: aprovar com esta foto. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada).",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D0 (30 min antes, online). Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  Arte v3 com fotos novas da Djeniffer (Missão Governar 14, 2048 px, uma foto diferente em cada peça). DECISÕES PENDENTES (suas): (1) confirmar que a mulher das fotos novas é a Djeniffer (a comparação com a foto antiga foi só visual); (2) dourado: a arte usa o ouro Liberty nos títulos (degradê de #9B8767 a #E6CBA2) e #D1B062 só nas linhas de apoio e filetes; confirmar se #D1B062 vale para a Liberty. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada).",
    "slides": [
     "m/EV-INS-S0_s2.jpg"
    ],
-   "titulo": "Começa em 30 minutos, Inside Sales online"
+   "titulo": "Começa em 30 minutos, Inside Sales online",
+   "rev": "r5"
   },
   {
    "capas": [
