@@ -128,7 +128,7 @@
    "formato": "Estático",
    "estilo": "C",
    "corte": null,
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "Cada decisão cobra um preço",
    "capas": [
     {
@@ -244,7 +244,7 @@
    "formato": "Estático",
    "estilo": "B",
    "corte": null,
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "O que vem de Deus traz paz",
    "capas": [
     {
@@ -316,7 +316,7 @@
    "formato": "Estático",
    "estilo": "C",
    "corte": null,
-   "lock": "Aprovado · aguardando agendamento",
+   "lock": "Agendado",
    "titulo": "O trabalho ganha direção",
    "capas": [
     {
