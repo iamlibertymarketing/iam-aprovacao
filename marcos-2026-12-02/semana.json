@@ -1,0 +1,311 @@
+{
+ "meta": {
+  "slug": "marcos-2026-12-02",
+  "conta": "@marcosfiel",
+  "titulo": "Semana do Marcos",
+  "periodo": "Qua 02/12 a Seg 07/12/2026",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "A": "Foto do Marcos",
+   "B": "Fundo branco ou azul",
+   "C": "Fundo com imagem do tema"
+  },
+  "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim."
+ },
+ "feed": [
+  {
+   "data": "2026-11-29 09:01",
+   "estilo": "A",
+   "src": "m/feed_DgUx6pPqNYm.jpg",
+   "link": "https://www.instagram.com/p/DgUx6pPqNYm/"
+  },
+  {
+   "data": "2026-11-29 13:00",
+   "estilo": "A",
+   "src": "m/feed_DgVNbyKkXWZ.jpg",
+   "link": "https://www.instagram.com/p/DgVNbyKkXWZ/"
+  },
+  {
+   "data": "2026-11-29 19:30",
+   "estilo": "B",
+   "src": "m/feed_DgV5_kphth8.jpg",
+   "link": "https://www.instagram.com/p/DgV5_kphth8/"
+  },
+  {
+   "data": "2026-11-30 11:00",
+   "estilo": "B",
+   "src": "m/feed_DgXkbYgTkhj.jpg",
+   "link": "https://www.instagram.com/p/DgXkbYgTkhj/"
+  },
+  {
+   "data": "2026-11-30 12:30",
+   "estilo": "A",
+   "src": "m/feed_DgXuyDykevo.jpg",
+   "link": "https://www.instagram.com/p/DgXuyDykevo/"
+  },
+  {
+   "data": "2026-12-01 11:44",
+   "estilo": "A",
+   "src": "m/feed_DgaN6PmM8nk.jpg",
+   "link": "https://www.instagram.com/p/DgaN6PmM8nk/"
+  }
+ ],
+ "items": [
+  {
+   "id": "p01",
+   "data": "2026-12-02",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": "L04_23",
+   "origem": "manifest #12 (01/12, não publicado)",
+   "titulo": "O urgente e o importante",
+   "video": "m/p01.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p01_v1.jpg",
+     "label": "Relógio"
+    },
+    {
+     "v": "v2",
+     "src": "m/p01_v2.jpg",
+     "label": "Agenda com lembretes"
+    }
+   ],
+   "legenda": "Quem não escolhe as próprias prioridades passa o dia respondendo às demandas dos outros. O empresário que governa a agenda decide primeiro o que é importante e depois abre espaço para o restante.\n\n\"Buscai primeiro o Reino de Deus, e todas essas coisas vos serão acrescentadas.\" (Mateus 6:33)\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa nova (fundo com imagem criada para o tema, sem pessoas). Vídeo pronto, 39s.",
+   "poster": "m/p01_v1.jpg"
+  },
+  {
+   "id": "p02",
+   "data": "2026-12-03",
+   "hora": "07:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": "L04_29",
+   "origem": "manifest #20",
+   "titulo": "As escolhas comprovam",
+   "video": "m/p02.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p02_v1.jpg",
+     "label": "Foto do Marcos"
+    }
+   ],
+   "legenda": "Todo fim de ano chega com declarações sobre o próximo. Quem confirma cada uma delas são as decisões da agenda, do caixa e da equipe, dia após dia.\n\nAmanhã começa a Imersão Acorde Sua Mente, em Americana/SP.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa e vídeo prontos (25s). Horário 07:30 em vez de 08:00.",
+   "poster": "m/p02_v1.jpg"
+  },
+  {
+   "id": "p03",
+   "data": "2026-12-03",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": "L03_10",
+   "origem": "manifest #18 (02/12)",
+   "titulo": "Gestão emocional para sustentar",
+   "video": "m/p03.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p03_v1.jpg",
+     "label": "Fundo azul"
+    }
+   ],
+   "legenda": "Crescimento sem base emocional cobra o preço na empresa e em casa. A base é a sabedoria: quando você define com clareza o que quer, as decisões ficam mais firmes e a equipe percebe a diferença.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa e vídeo prontos (37s).",
+   "poster": "m/p03_v1.jpg"
+  },
+  {
+   "id": "p04",
+   "data": "2026-12-04",
+   "hora": "07:30",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": "L05_12",
+   "origem": "manifest #38 (06/12)",
+   "titulo": "O mais te leva para o melhor",
+   "video": "m/p04.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p04_v1.jpg",
+     "label": "Martelo e alicate"
+    },
+    {
+     "v": "v2",
+     "src": "m/p04_v2.jpg",
+     "label": "Martelo e prego"
+    }
+   ],
+   "legenda": "Repertório é ferramenta. Com o alicate você até prega o prego; com o martelo você executa melhor. Quanto mais você executa, mais ferramentas acumula, e a qualidade vem com a prática.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa nova. Tirei a pergunta final da legenda antiga (\"O que você vai executar esta semana?\"). Vídeo pronto, 43s.",
+   "poster": "m/p04_v1.jpg"
+  },
+  {
+   "id": "p05",
+   "data": "2026-12-04",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": "L03_05",
+   "origem": "manifest #31 (05/12)",
+   "titulo": "Excelência é rejeitar o bom",
+   "video": "m/p05.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p05_v1.jpg",
+     "label": "Foto do Marcos"
+    }
+   ],
+   "legenda": "Defina o projeto do próximo ano: expandir a empresa, abrir a empresa ou crescer dentro da empresa em que você está. Com o projeto definido, tudo o que não pertence a ele recebe um não, por melhor que pareça.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa e vídeo prontos (78s, o mais longo da semana).",
+   "poster": "m/p05_v1.jpg"
+  },
+  {
+   "id": "p06",
+   "data": "2026-12-05",
+   "hora": "08:00",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": "L02_17",
+   "origem": "manifest #26 (04/12)",
+   "titulo": "Defina o inegociável",
+   "video": "m/p06.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p06_v1.jpg",
+     "label": "Fundo azul"
+    }
+   ],
+   "legenda": "Daniel assentou no coração antes de chegar à mesa do rei (Daniel 1:8). A decisão veio antes da pressão. Na empresa vale o mesmo princípio: o que está definido antes do dia difícil protege você da emoção do momento.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Fé aplicada. Capa e vídeo prontos (43s).",
+   "poster": "m/p06_v1.jpg"
+  },
+  {
+   "id": "p07",
+   "data": "2026-12-05",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": "L03_12",
+   "origem": "manifest #24 (03/12)",
+   "titulo": "A vida que você quer viver",
+   "video": "m/p07.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p07_v1.jpg",
+     "label": "Casa iluminada"
+    },
+    {
+     "v": "v2",
+     "src": "m/p07_v2.jpg",
+     "label": "Mesa da família"
+    }
+   ],
+   "legenda": "A empresa que você escolhe abrir, ou na qual escolhe servir, desenha a sua rotina, a sua família e o seu descanso. Quem deseja empreender precisa conhecer a vivência real de quem tem uma empresa antes de decidir.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa nova. Vídeo pronto, 40s.",
+   "poster": "m/p07_v1.jpg"
+  },
+  {
+   "id": "p08",
+   "data": "2026-12-06",
+   "hora": "08:00",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": "L05_25",
+   "origem": "manifest #30 (04/12)",
+   "titulo": "Construa a sua história",
+   "video": "m/p08.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p08_v1.jpg",
+     "label": "Foto do Marcos (P&B)"
+    }
+   ],
+   "legenda": "Muitas pessoas foram treinadas para assistir e aplaudir a história dos outros. Celebre também cada passo da sua e construa aquilo que Deus colocou no seu coração.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa e vídeo prontos (18s).",
+   "poster": "m/p08_v1.jpg"
+  },
+  {
+   "id": "p09",
+   "data": "2026-12-06",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": "L03_07",
+   "origem": "manifest #7 (01/12, não publicado)",
+   "titulo": "Eu dou conta de sustentar?",
+   "video": "m/p09.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p09_v1.jpg",
+     "label": "Fundo branco"
+    },
+    {
+     "v": "v2",
+     "src": "m/p09_v2.jpg",
+     "label": "Fundo azul"
+    }
+   ],
+   "legenda": "Até qual faturamento? Até quantos colaboradores? Com todos os desafios de ser empresário? Sabedoria é reconhecer o nível em que você está hoje e investir em repertório e inteligência emocional para consolidar o que já construiu.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa nova (a antiga era foto). Vídeo pronto, 82s.",
+   "poster": "m/p09_v1.jpg"
+  },
+  {
+   "id": "p10",
+   "data": "2026-12-07",
+   "hora": "08:00",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": "L02_24",
+   "origem": "manifest #42",
+   "titulo": "Use o dinheiro",
+   "video": "m/p10.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p10_v1.jpg",
+     "label": "Notas e moedas"
+    },
+    {
+     "v": "v2",
+     "src": "m/p10_v2.jpg",
+     "label": "Carteira, chave e relógio"
+    }
+   ],
+   "legenda": "Quem depende do dinheiro passa a depender também de cada novidade do mercado. Riqueza é ferramenta na mão de quem firma a vida em Deus.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Capa nova: a de foto que você já viu ficaria colada no #48 (também foto). Vídeo pronto, 61s.",
+   "poster": "m/p10_v1.jpg"
+  },
+  {
+   "id": "p11",
+   "data": "2026-12-07",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": "L04_19",
+   "origem": "manifest #48",
+   "titulo": "A agenda mostra a prioridade",
+   "video": "m/p11.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p11_v1.jpg",
+     "label": "Foto do Marcos"
+    }
+   ],
+   "legenda": "Saúde física, emocional e mental precisam de horário reservado, como qualquer reunião importante. Quando nada disso aparece na agenda, as escolhas da semana levam você para outro lugar.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "nota": "Movido de 19:30 para 20:30. Tirei a pergunta final (\"O que você vai colocar na agenda desta semana?\"). Vídeo pronto, 21s.",
+   "poster": "m/p11_v1.jpg"
+  }
+ ]
+}
