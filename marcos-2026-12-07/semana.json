@@ -1,0 +1,332 @@
+{
+ "meta": {
+  "slug": "marcos-2026-12-07",
+  "rev": "r1",
+  "conta": "@marcosfiel",
+  "titulo": "Semana do Marcos",
+  "periodo": "Seg 07/12 a Dom 13/12/2026",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "A": "Foto do Marcos",
+   "B": "Fundo claro, texto centralizado",
+   "C": "Imagem do tema, sem rosto"
+  },
+  "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
+  "legenda_capas": "Rotação de capas sem repetir o mesmo estilo em posts seguidos.",
+  "sem_faixa": true,
+  "rotulo": "Aguardando decisão",
+  "secoes": {},
+  "alerta": "Um único link para toda a semana do @marcosfiel: 11 posts, 9 para decidir e 2 já decididos no link anterior (cartões verdes). [GRAVAR] depende de gravação no evento, com Plano B no cartão. Colabs com a Liberty e a IAM aparecem como linha informativa. As capas mostram só o texto da capa: a arte começa depois do seu Aprovar."
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "M0",
+   "data": "2026-12-06",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": "L02_24",
+   "lock": "Já decidido (peça p10): Agendado",
+   "titulo": "#42 Use o dinheiro, não deixe ele usar você",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M0_v1_p10_A_v1.jpg",
+     "label": "Foto"
+    }
+   ],
+   "legenda": "Quem depende do dinheiro passa a depender também de cada novidade do mercado. Riqueza é ferramenta na mão de quem firma a vida em Deus.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Reel de fé aplicada: mediana de 4 seguidores nos 2 anos. O plano lista esta peça em seg 07/12 08:00; ela já foi decidida no link anterior para dom 06/12 20:30, e fica assim. Não precisa de nova decisão."
+  },
+  {
+   "id": "M0b",
+   "data": "2026-12-07",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": "L04_19",
+   "lock": "Já decidido (peça p11): Agendado",
+   "titulo": "#48 A sua agenda mostra a sua prioridade",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M0b_v1_capa.jpg",
+     "label": "Foto"
+    }
+   ],
+   "legenda": "Saúde física, emocional e mental precisam de horário reservado, como qualquer reunião importante. Quando nada disso aparece na agenda, as escolhas da semana levam você para outro lugar.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Reel: 20h às 22h tem p75 de 9 a 9,5 seguidores nos 2 anos. Já decidido no link anterior, às 20:30, sem a pergunta final. Não precisa de nova decisão."
+  },
+  {
+   "id": "M3",
+   "data": "2026-12-08",
+   "hora": "07:30",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Reel de fé aplicada: o empresário que espera o vento",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M3_v1_M3_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/M3_v2_M3_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/M3_v3_M3_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Eclesiastes 11:4 fala com quem aguarda as condições perfeitas para começar. Escolha hoje uma semente da sua empresa para plantar até sexta: a conversa que você adia, a oferta que ainda não foi lançada, o processo que ficou no papel.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Fé aplicada tem mediana de 4 seguidores e p75 de 10,5 nos 2 anos, mas caiu para 6% dos posts. Reel de fé em história bíblica já entrou no top 15 (Gideão, 04/11, +7, 15s de retenção, taxa 13,2%). Às 7h o alcance mediano é 12,9 mil. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "Corte da biblioteca L05_16 (86s): do versículo \"Eclesiastes 11:4\" até \"quem fica olhando o vento não planta, nada acontece\", de 30 a 40s. Conferir a versão ARA do versículo e a iluminação do vídeo (sem luz roxa).",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Pular a parte da infância no fim do corte."
+  },
+  {
+   "id": "C1",
+   "data": "2026-12-08",
+   "hora": "21:00",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "[GRAVAR] Reel Dia 1 da Imersão de Negócios",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/C1_v1_C1_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/C1_v2_C1_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/C1_v3_C1_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Americana/SP, no P7 Eventos. Empresários e líderes aplicando vendas, financeiro, cultura, liderança e marketing na própria empresa. O Dia 2 começa amanhã às 9h.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Prova do evento no mesmo dia funciona nas contas: Liberty \"1º dia de Imersão de Negócios concluído\" teve 14,6% de taxa e IAM \"DIA 2 Confronto\" deu +10. Em colab com a Liberty, \"Segredo do crescimento\" deu +18 e \"Cenário econômico\" +24. Reel de negócio em colab tem 8 seguidores por post no plano do Marcos. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "[GRAVAR] no evento, vertical, o Marcos ensinando por 45 a 60s contínuos com áudio limpo, mais 5 a 8s da sala cheia; arquivos até 20:30 do Dia 1. PLANO B publicável: se não der, sai na quarta às 08:00, ou fica no lugar o reel M5.",
+   "nota": "Colab com @libertymentoria (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Evitar enquadramento com luz roxa."
+  },
+  {
+   "id": "M5",
+   "data": "2026-12-09",
+   "hora": "07:30",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": null,
+   "titulo": "Reel de tese direta: \"2027 não vai mudar nada\"",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M5_v1_M5_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/M5_v2_M5_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/M5_v3_M5_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Os dias terão a mesma duração em janeiro. O que você constrói depende da decisão que você toma antes do calendário virar. Defina agora a pessoa que vai ocupar a sua agenda na primeira segunda-feira do ano.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Abertura com tese direta é a assinatura do Marcos nos 3 primeiros segundos; reels de 60 a 90s com abertura forte estão no top dos 2 anos (um de 89s deu +4.408 seguidores). O reel \"Você tem medo de quê?\" deu +32 nos últimos 100. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "Corte L02_25 (146s), da abertura \"2027 vai ser um ano igual todos os anos\" até \"você vai precisar ser alguém\", encurtado para 45 a 60s. Conferir áudio e luz do vídeo-fonte.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
+  },
+  {
+   "id": "C2",
+   "data": "2026-12-09",
+   "hora": "12:30",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Colab IAM: reel de execução, os semáforos",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/C2_v1_C2_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/C2_v2_C2_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/C2_v3_C2_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Você já decidiu, Deus conhece o seu coração, e o projeto continua parado esperando condição favorável. Contratempo faz parte do trajeto. Escolha o projeto da sua empresa que sai da fila e marque o primeiro passo para esta semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Na IAM, reel de ensino do Marcos é o motor da conta: 3,3 seguidores por post, o nº 1 deu +20 com 114 compartilhamentos, e colab com o Marcos dá 5,2 por post. A faixa das 11h às 14h tem 4,4 seguidores por post na IAM. Das 4 colabs do top 15 do Marcos, 3 saíram entre 10:30 e 13:00. O horário 12:30 é exceção justificada pela colab. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "Corte L05_08 (75s), de \"a decisão de ser um executor\" até \"as condições nunca estarão 100% favoráveis\". Abrir com a imagem concreta do semáforo.",
+   "nota": "Colab com @iamtreinamentos (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
+  },
+  {
+   "id": "M7",
+   "data": "2026-12-10",
+   "hora": "07:30",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": null,
+   "titulo": "Reel de história: a mesma fase do jogo",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M7_v1_M7_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/M7_v2_M7_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/M7_v3_M7_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Crescer exige encerrar uma fase. Olhe para a empresa, para as finanças e para a família e responda: qual fase eu já completei e continuo repetindo? Dê a ela uma data final.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Reels com pergunta sobre a vida que o empresário constrói foram bem: \"Qual é a lógica de construir uma vida da…\" deu +13 (7.037 de alcance) e \"Você está construindo uma vida ou apenas…\" deu +8. Quinta tem a maior média de seguidores por post (5,0), com amostra pequena (n=7). Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "Corte L05_06 (52s): a história do filho no jogo que enjoa da mesma fase, até \"passa ano, vira ano e ele está na mesma fase\". Conferir áudio e luz.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Fato de família citado vem da fala do próprio Marcos no corte."
+  },
+  {
+   "id": "C5",
+   "data": "2026-12-11",
+   "hora": "12:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "Colab IAM: reel de identidade, \"sou assim mesmo\"",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/C5_v1_C5_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/C5_v2_C5_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/C5_v3_C5_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "A declaração vira identidade, e a identidade vira comportamento. Declare o que há de bom em você e aja de acordo, a começar por esta semana. Defina hoje a frase que sai do seu vocabulário.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Identidade converte nas duas contas: \"Ser empresário precisa de estômago\" deu +39 na Liberty e \"Você não muda os resultados da sua vida\" deu +20 na IAM. Reel curto de 30 a 45s. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "Corte L01_20 (39s). Conferir o final: a transcrição automática está truncada (\"tudo que polui a sua identidade…\") e pode precisar de 3 a 5s a mais.",
+   "nota": "Colab com @iamtreinamentos (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
+  },
+  {
+   "id": "C4",
+   "data": "2026-12-11",
+   "hora": "21:30",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "[GRAVAR] Reel Dia 2 da Imersão de Negócios",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/C4_v1_C4_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/C4_v2_C4_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/C4_v3_C4_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Encerramos a Imersão de Negócios com empresários e líderes [conferir após o evento: que decidiram o próximo passo da empresa]. A Liberty Mentoria existe para quem quer continuar nesse ambiente.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Sexta às 21:30 foi o horário do maior post da Liberty (+75, 12,4 mil de alcance, \"O foco nunca é o milagre\", 14/08). Marcos falando de negócio na Liberty: 3 reels somam 117 seguidores. Aviso: o +75 pesa na média de sexta da Liberty (7,0 por post); tratar como teste de horário, não como regra. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "[GRAVAR] no Dia 2, o Marcos ensinando por 45 a 60s contínuos com áudio limpo; arquivos até 20:30. PLANO B publicável: se o Dia 2 render mais de uma boa fala, a outra vai para a semana seguinte; sem gravação, a peça sai em reserva e este horário fica livre.",
+   "nota": "Colab com @libertymentoria (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Abrir com frase de identidade do empresário."
+  },
+  {
+   "id": "M9",
+   "data": "2026-12-12",
+   "hora": "08:15",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": null,
+   "titulo": "Reel de fé aplicada: corpo, alma e espírito",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M9_v1_M9_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/M9_v2_M9_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/M9_v3_M9_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Empresário cuida da empresa, da equipe e da família. A pergunta inclui você: qual plano de ação com data e horário você tem para o corpo (treino e sono), para a alma (emoções e relacionamentos) e para o espírito (a sua conexão com Deus)?\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Fé aplicada é o tema com melhor mediana (4 seguidores, alcance mediano 9,3 mil). Sábado tem o maior alcance mediano dos dias nos últimos 100 posts (4.211, n=13). Reel de fé com plano prático (\"Você está construindo uma vida ou apenas…\") entrou no top 15. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "Corte L05_11 (130s), a partir de \"Eu quero confrontar você a ter plano de ação, nas três esferas\" até \"o seu resultado vai ser de excelência\", de 35 a 45s. Não incluir a frase anterior do corte, que é uma comparação.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
+  },
+  {
+   "id": "M10",
+   "data": "2026-12-13",
+   "hora": "08:00",
+   "formato": "Foto",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "Foto com arte nova: \"Toda decisão tem um preço\"",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/M10_v1_M10_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/M10_v2_M10_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/M10_v3_M10_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Deus acompanha quem decide. Pense na decisão que você adiou esta semana e no que continuar no mesmo lugar já está custando para a sua empresa e para a sua família.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "É o nº 1 dos 2 anos (+16.559 seguidores, 1,3 milhão de alcance, 01/03/2026). O plano prevê republicar 1 vencedor a cada 2 meses com arte nova. Aviso: nos últimos 100 posts a foto deu só 0,6 seguidor por post, e o alcance de 1,3 milhão pode ter tido impulsionamento (o export não separa pago de orgânico). É a única foto da semana, um teste. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
+   "alerta": "DECISÃO DA LIDER: republicar o mesmo texto vencedor ou só a ideia. As 3 opções são curtas e sem a construção de contraste do original.",
+   "nota": "Foto real do Marcos no palco, do acervo (sem luz roxa; tratamento navy), texto central sem cobrir o rosto. CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
+  }
+ ]
+}
