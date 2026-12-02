@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "iam-2026-12-03",
-  "rev": "r1",
+  "rev": "r2",
   "conta": "@iamtreinamentos",
   "titulo": "Ciclo da IAM: culto de agradecimento (IAM CONTROL)",
   "periodo": "Seg 07/12 a Ter 08/12/2026",
@@ -14,7 +14,7 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {},
-  "alerta": "Um único link para toda a @iamtreinamentos neste ciclo. Culto de 07/12 postado no @iamtreinamentos (decidido). Cada cartão traz a arte v1 no padrão da Imersão Prosperar (azul, Gobold, logo IAM). Fotos marcadas como provisórias são de arquivo; as do culto chegam em 07/12 à noite. Os campos entre colchetes, como [FOTO_02], são do modelo."
+  "alerta": "Um único link para toda a @iamtreinamentos neste ciclo. Culto de 07/12 postado no @iamtreinamentos (decidido). Cada cartão traz a arte v1 no padrão da Imersão Prosperar (azul, Gobold, logo IAM). Fotos marcadas como provisórias são de arquivo; as do culto chegam em 07/12 à noite. Os campos entre colchetes, como [FOTO_02], são do modelo. As peças com foto do culto usam imagens provisórias até o material de 07/12 chegar."
  },
  "feed": [],
  "items": [
@@ -40,7 +40,7 @@
    ],
    "legenda": "Pauta de gravação, não é post. Tema: empresários agradecendo o ano. Perguntas: \"Pelo que você agradece este ano na sua empresa e na sua vida?\" e \"O que você leva de 2026 para 2027?\". Enquadramento: vertical, cintura para cima, luz de frente, lapela, 1 a 1,5 m. 12 planos (entrada, palco, mãos, oração, abraço, 3 a 5 depoimentos, Libertys dizendo \"Gratidão\", letra projetada, retratos, grupo, sala cheia). Só rostos autorizados. Arquivos até seg 07/12 22:00.",
    "motivo": "Bastidor e prova do evento no mesmo dia aparecem entre as melhores da Liberty (#4 \"1º dia de Imersão de Negócios concluído\", 14,6% de taxa, +6; #14, 16,5% de taxa, +2). Culto de fim de ano como tema: sem dado. Radar da Analista (02/12): @dr.josesilvaoficial, 3,4x a mediana, só música, planos cinematográficos; @amandabrossmann_, 6,4x; são de outras contas e só parentes do formato.",
-   "nota": "Pessoa: só quem autorizar a imagem; Libertys presentes; Marcos e Tiago só com foto ou fala original. CTA: nenhum nos vídeos de captação. Quem grava: [a confirmar]. Conta de publicação: @iamtreinamentos (decidido pela Lider).",
+   "nota": "Pessoa: só quem autorizar a imagem; Libertys presentes; Marcos e Tiago só com foto ou fala original. CTA: nenhum nos vídeos de captação. Quem grava: [a confirmar]. Conta de publicação: @iamtreinamentos (decidido pela Lider). Culto de 07/12: não haverá fotos até 07/12, então ficam as imagens provisórias (foto de arquivo ou frame provisório), que entram no lugar das fotos reais quando o material chegar.",
    "alerta": "ARTE DA PAUTA v1 (4 lâminas). Não é post: é o roteiro de quem grava. Foto de arquivo provisória."
   },
   {
@@ -60,7 +60,7 @@
    ],
    "legenda": "Stories de 3 a 5 quadros durante o culto: ambiente, depoimento curto autorizado, frase em cartão, Libertys presentes e fechamento \"Faça um excelente dia.\". Sem enquete nem pedido de engajamento.",
    "motivo": "Sem dado (Insights de stories não exportados).",
-   "nota": "Pessoa: só rostos autorizados. Quem publica: pessoa indicada pela Lider (sem login novo); a Social Media confirma se o Agendador aceita Story. Conta: @iamtreinamentos.",
+   "nota": "Pessoa: só rostos autorizados. Quem publica: pessoa indicada pela Lider (sem login novo); a Social Media confirma se o Agendador aceita Story. Conta: @iamtreinamentos. Culto de 07/12: não haverá fotos até 07/12, então ficam as imagens provisórias (foto de arquivo ou frame provisório), que entram no lugar das fotos reais quando o material chegar.",
    "slides": [
     "m/IC04_s2.jpg",
     "m/IC04_s3.jpg",
@@ -96,7 +96,7 @@
    ],
    "legenda": "Modelo de 9 lâminas: capa, 7 de foto com marcadores [FOTO_01] a [FOTO_08] e lâmina final, com textos prontos para completar com [campos]. Legenda pronta: \"Empresários se reuniram no culto de agradecimento de fim de ano para agradecer a Deus por 2026. [CAMPO_FRASE_DA_ORGANIZACAO_SOBRE_O_ANO]. Cada pessoa que aparece autorizou o uso da imagem.\n\nFaça um excelente dia.\"",
    "motivo": "Prova do evento no mesmo dia aparece entre as melhores da Liberty (#4 e #14, taxas de 14,6% e 16,5%, Insights de 100 posts). Culto de fim de ano: sem dado. Carrossel conceitual sem pessoa vai mal (7 do bottom 15, 0 seguidores); este usa só fotos reais de pessoas autorizadas.",
-   "nota": "Pessoa: depoentes e Libertys autorizados; fotos do dia 07 (chegam até 22:00). CTA: nenhum (se a Lider quiser: link na bio). Conta: @iamtreinamentos (decidido pela Lider, 02/12 16:37). Ilustração: nenhuma. Modelo pronto até qui 03/12 19:00.",
+   "nota": "Pessoa: depoentes e Libertys autorizados; fotos do dia 07 (chegam até 22:00). CTA: nenhum (se a Lider quiser: link na bio). Conta: @iamtreinamentos (decidido pela Lider, 02/12 16:37). Ilustração: nenhuma. Modelo pronto até qui 03/12 19:00. Culto de 07/12: não haverá fotos até 07/12, então ficam as imagens provisórias (foto de arquivo ou frame provisório), que entram no lugar das fotos reais quando o material chegar.",
    "slides": [
     "m/IC02_s2.jpg",
     "m/IC02_s3.jpg",
@@ -136,7 +136,7 @@
    ],
    "legenda": "Montagem de 6 a 8 planos curtos (2 a 3 s), música da biblioteca do Instagram, pouca locução, 25 a 35 s, texto de gratidão na tela. Legenda: \"Empresários se reuniram no culto de agradecimento de fim de ano para agradecer a Deus por 2026. [CAMPO_FRASE_DA_ORGANIZACAO_SOBRE_O_ANO]. Cada pessoa que aparece autorizou o uso da imagem.\n\nFaça um excelente dia.\"",
    "motivo": "Radar da Analista (02/12): @dr.josesilvaoficial, 2,4 mi views, 3,4x a mediana, círculo de oração de empresários, só música; @amandabrossmann_, 802,3 mil views, 6,4x; são de outras contas, de set/2026, e só parentes do formato. Reel de pessoa real é o formato que mais traz seguidor na Liberty (252 de 301). Culto de fim de ano: sem dado.",
-   "nota": "Pessoa: só rostos autorizados; Libertys presentes. CTA: nenhum (valor sem convite). Conta: @iamtreinamentos. Se os arquivos chegarem depois de seg 07/12 22:00, publicar qua 09/12 12:30.",
+   "nota": "Pessoa: só rostos autorizados; Libertys presentes. CTA: nenhum (valor sem convite). Conta: @iamtreinamentos. Se os arquivos chegarem depois de seg 07/12 22:00, publicar qua 09/12 12:30. Culto de 07/12: não haverá fotos até 07/12, então ficam as imagens provisórias (foto de arquivo ou frame provisório), que entram no lugar das fotos reais quando o material chegar.",
    "slides": [
     "m/IC03_s2.jpg"
    ],
