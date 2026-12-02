@@ -14,7 +14,7 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {},
-  "alerta": "Um único link para toda a semana do @tiagofiel: 7 posts, um por dia, modelados no top 15 da conta (vida real e fé, reel e carrossel, nada de foto de frase). Hoje e amanhã são sem gravação. [GRAVAR] depende de o Tiago gravar; [Tiago confirma] depende de fato, foto ou texto dele; cada cartão traz um Plano B publicável. As capas são só a foto real do ensaio ou o texto da capa: a arte começa depois do seu Aprovar."
+  "alerta": "Um único link para toda a semana do @tiagofiel: 7 posts, um por dia, modelados no top 15 da conta (vida real e fé, reel e carrossel, nada de foto de frase). Hoje e amanhã são sem gravação. [GRAVAR] depende de o Tiago gravar; [Tiago confirma] depende de fato, foto ou texto dele; cada cartão traz um Plano B publicável. Cada capa é uma arte v1 com foto real (só recorte), fontes e logo da conta; capas marcadas como quadro provisório mostram a arte da conta e serão trocadas pelo quadro da gravação."
  },
  "feed": [],
  "items": [
@@ -59,12 +59,12 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/T2_v1_foto30.jpg",
+     "src": "m/T2_v1_T2_v1.jpg",
      "label": "Opção 1: blazer azul, sorriso"
     },
     {
      "v": "v2",
-     "src": "m/T2_v2_foto36.jpg",
+     "src": "m/T2_v2_T2_v2.jpg",
      "label": "Opção 2: blazer azul, camisa branca"
     }
    ],
@@ -85,17 +85,17 @@
     {
      "v": "v1",
      "src": "m/T3_v1_T3_v1.jpg",
-     "label": "Opção 1"
+     "label": "Opção 1 (provisória)"
     },
     {
      "v": "v2",
      "src": "m/T3_v2_T3_v2.jpg",
-     "label": "Opção 2"
+     "label": "Opção 2 (provisória)"
     },
     {
      "v": "v3",
      "src": "m/T3_v3_T3_v3.jpg",
-     "label": "Opção 3"
+     "label": "Opção 3 (provisória)"
     },
     {
      "v": "v4",
@@ -120,17 +120,17 @@
     {
      "v": "v1",
      "src": "m/T4_v1_T4_v1.jpg",
-     "label": "Opção 1"
+     "label": "Opção 1 (provisória)"
     },
     {
      "v": "v2",
      "src": "m/T4_v2_T4_v2.jpg",
-     "label": "Opção 2"
+     "label": "Opção 2 (provisória)"
     },
     {
      "v": "v3",
      "src": "m/T4_v3_T4_v3.jpg",
-     "label": "Opção 3"
+     "label": "Opção 3 (provisória)"
     },
     {
      "v": "v4",
@@ -155,17 +155,17 @@
     {
      "v": "v1",
      "src": "m/T5_v1_T5_v1.jpg",
-     "label": "Opção 1"
+     "label": "Opção 1 (provisória)"
     },
     {
      "v": "v2",
      "src": "m/T5_v2_T5_v2.jpg",
-     "label": "Opção 2"
+     "label": "Opção 2 (provisória)"
     },
     {
      "v": "v3",
      "src": "m/T5_v3_T5_v3.jpg",
-     "label": "Opção 3"
+     "label": "Opção 3 (provisória)"
     },
     {
      "v": "v4",
@@ -190,17 +190,17 @@
     {
      "v": "v1",
      "src": "m/T6_v1_T6_v1.jpg",
-     "label": "Opção 1"
+     "label": "Opção 1 (provisória)"
     },
     {
      "v": "v2",
      "src": "m/T6_v2_T6_v2.jpg",
-     "label": "Opção 2"
+     "label": "Opção 2 (provisória)"
     },
     {
      "v": "v3",
      "src": "m/T6_v3_T6_v3.jpg",
-     "label": "Opção 3"
+     "label": "Opção 3 (provisória)"
     },
     {
      "v": "v4",
@@ -225,17 +225,17 @@
     {
      "v": "v1",
      "src": "m/T7_v1_T7_v1.jpg",
-     "label": "Opção 1"
+     "label": "Opção 1 (provisória)"
     },
     {
      "v": "v2",
      "src": "m/T7_v2_T7_v2.jpg",
-     "label": "Opção 2"
+     "label": "Opção 2 (provisória)"
     },
     {
      "v": "v3",
      "src": "m/T7_v3_T7_v3.jpg",
-     "label": "Opção 3"
+     "label": "Opção 3 (provisória)"
     },
     {
      "v": "v4",
