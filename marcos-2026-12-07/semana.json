@@ -16,7 +16,7 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {},
-  "alerta": "Um único link para toda a semana do @marcosfiel: 11 posts, 9 para decidir e 2 já decididos no link anterior (cartões verdes). [GRAVAR] depende de gravação no evento, com Plano B no cartão. Colabs com a Liberty e a IAM aparecem como linha informativa. Cada capa é uma arte v1 nos 3 estilos da conta (foto, fundo claro, imagem do tema), com fontes e assinatura reais; capas marcadas como quadro provisório serão trocadas pelo quadro da gravação."
+  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12 (9 reels e 6 estáticos, 3 deles devocionais), mais o cartão verde de 06/12. 13 cartões para decidir e 2 já decididos no link anterior (M0 e M0b). Estáticos S1 a S5 e M10 copiam os estáticos que mais deram seguidores nos 2 anos (nº 1, 2, 5, 8, 9 e 11 do top 15), com copy nova. [GRAVAR] depende de gravação no evento, com Plano B no cartão. Colabs com a Liberty e a IAM aparecem como linha informativa."
  },
  "feed": [],
  "items": [
@@ -38,6 +38,34 @@
    ],
    "legenda": "Quem depende do dinheiro passa a depender também de cada novidade do mercado. Riqueza é ferramenta na mão de quem firma a vida em Deus.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Reel de fé aplicada: mediana de 4 seguidores nos 2 anos. O plano lista esta peça em seg 07/12 08:00; ela já foi decidida no link anterior para dom 06/12 20:30, e fica assim. Não precisa de nova decisão."
+  },
+  {
+   "id": "S1",
+   "data": "2026-12-07",
+   "hora": "08:00",
+   "formato": "Estático",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Estático devocional: entregue a agenda da semana a Deus",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/S1_v1_S1_B_v1.jpg",
+     "label": "Arte v1"
+    }
+   ],
+   "legenda": "Antes da primeira reunião de hoje, reserve cinco minutos e escreva as três decisões mais importantes desta semana. Entregue cada uma a Deus em oração e volte a esta lista na sexta-feira.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Base: nº 2 dos 2 anos, cartão de versículo \"A bênção do Senhor enriquece\" (dom 22/02/2026 08:15): +3.415 seguidores, 707.507 de alcance, 44.690 interações, taxa 6,3%. Mesma família: 7 das 11 fotos do top 15 são cartões de texto e versículo (nº 2, 8, 11, 12, 13, 14, 15) e somam +9.017 seguidores; 5 desses 7 saíram entre 07:30 e 10:39. Por isso segunda às 08:00. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "DEVOCIONAL. Versículo conferido para a ARA: Provérbios 3:6; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico).",
+   "ref": {
+    "titulo": "Tem coisa que parece bênção",
+    "follows": 3415,
+    "alcance": 707507,
+    "saves": 3516,
+    "data": "22/02/2026",
+    "link": "https://www.instagram.com/p/DVDuPrLEelT/",
+    "cover": "m/ref_S1.jpg"
+   }
   },
   {
    "id": "M0b",
@@ -179,6 +207,35 @@
    "nota": "Colab com @iamtreinamentos (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
   },
   {
+   "id": "S2",
+   "data": "2026-12-09",
+   "hora": "18:00",
+   "formato": "Estático",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "Estático com foto do Marcos: Deus entrega a empresa a quem governa a si mesmo",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/S2_v1_S2_A_v1.jpg",
+     "label": "Arte v1"
+    }
+   ],
+   "legenda": "Governar a si mesmo vem antes de governar uma equipe: o horário que você cumpre, a palavra que você sustenta, a emoção que você conduz. Escolha hoje um desses três pontos e defina o que muda a partir de amanhã.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Base: nº 9 dos 2 anos, foto do Marcos no palco com frase de 2 linhas e a segunda em dourado (dom 18/01/2026 09:00): +6.999 seguidores, 1.705.135 de alcance, 34.230 interações. Esse padrão (foto dele + frase curta) aparece em 4 das 11 fotos do top 15 (nº 1, 5, 7, 9) e soma +24.012 seguidores. Quarta é o 2º dia em seguidores nas fotos (2.764 em 46 posts, atrás do domingo com 28.116 em 56) e 4 das 11 fotos do top saíram às 18:00 (nº 1, 7, 8, 13). Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "Foto real do acervo (Confronto 60, dia 2, IMG_6283), rosto original, sem luz roxa. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico).",
+   "ref": {
+    "titulo": "Sobrevivendo na bagunça? Deus não prospera...",
+    "follows": 6999,
+    "alcance": 1705135,
+    "saves": 2014,
+    "data": "18/01/2026",
+    "link": "https://www.instagram.com/p/DTpri9vET1s/",
+    "cover": "m/ref_S2.jpg"
+   },
+   "alerta": "3º POST DE QUARTA (07:30, 12:30 e 18:00, espaçados). O limite é 2 por dia (06-processo-e-rotinas.md, linha Volume; seguranca-instagram.md, regra 5). Fechar 15 posts em 7 dias exige um dia de 3. A Lider decide: se preferir 2 por dia, este cartão vai para reserva e a semana fica com 14."
+  },
+  {
    "id": "M7",
    "data": "2026-12-10",
    "hora": "07:30",
@@ -207,6 +264,34 @@
    "motivo": "Reels com pergunta sobre a vida que o empresário constrói foram bem: \"Qual é a lógica de construir uma vida da…\" deu +13 (7.037 de alcance) e \"Você está construindo uma vida ou apenas…\" deu +8. Quinta tem a maior média de seguidores por post (5,0), com amostra pequena (n=7). Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
    "alerta": "Corte L05_06 (52s): a história do filho no jogo que enjoa da mesma fase, até \"passa ano, vira ano e ele está na mesma fase\". Conferir áudio e luz.",
    "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Fato de família citado vem da fala do próprio Marcos no corte."
+  },
+  {
+   "id": "S3",
+   "data": "2026-12-10",
+   "hora": "18:00",
+   "formato": "Estático",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Estático devocional: entregue os planos ao Senhor",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/S3_v1_S3_B_v1.jpg",
+     "label": "Arte v1"
+    }
+   ],
+   "legenda": "Escolha o plano mais importante da sua empresa para 2027, escreva o nome dele e o prazo em um papel e leve esse papel em oração hoje à noite. Se houver sócio ou líder de confiança, faça isso junto com ele.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Base: nº 8 dos 2 anos, cartão claro de versículo com frases curtas e destaque (qua 28/01/2026 18:10): +1.922 seguidores, 451.964 de alcance, 19.888 interações, taxa 4,4%, 1.944 salvamentos. Cartões de versículo respondem por 7 das 11 fotos do top 15, e 4 das 11 saíram às 18:00 ou 18:10. Quinta tem 58 fotos e 1.786 seguidores nos 2 anos. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Provérbios 16:3; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico).",
+   "ref": {
+    "titulo": "Quando o foco é agradar pessoas",
+    "follows": 1922,
+    "alcance": 451964,
+    "saves": 1944,
+    "data": "28/01/2026",
+    "link": "https://www.instagram.com/p/DUEadGSgKzo/",
+    "cover": "m/ref_S3.jpg"
+   }
   },
   {
    "id": "C5",
@@ -299,6 +384,34 @@
    "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
   },
   {
+   "id": "S4",
+   "data": "2026-12-12",
+   "hora": "18:00",
+   "formato": "Estático",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Estático devocional: a mente renovada decide diferente",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/S4_v1_S4_B_v1.jpg",
+     "label": "Arte v1"
+    }
+   ],
+   "legenda": "Crença sobre dinheiro costuma ser herdada da família e repetida por anos. Escreva a sua em uma frase e, ao lado, a frase que a Palavra de Deus oferece para essa área. Revise o texto ao longo do fim de semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Base: nº 11 dos 2 anos, cartão creme sobre pensamentos (qui 10/04/2025 10:00): +1.068 seguidores, 1.629.425 de alcance, 77.833 interações, 11.319 salvamentos, taxa 4,8%. Da mesma família, o nº 14 (sáb 29/03/2025 07:30) teve +824 e 2.205.740 de alcance. Horário: 18:00 para espaçar do reel das 08:15 no mesmo dia; as referências desta família saíram de manhã (07:30 a 10:39), então este horário é um teste. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo creme #FBF3E8 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico).",
+   "ref": {
+    "titulo": "Faça um bom dia!",
+    "follows": 1068,
+    "alcance": 1629425,
+    "saves": 11319,
+    "data": "10/04/2025",
+    "link": "https://www.instagram.com/p/DIRFe9bRFVF/",
+    "cover": "m/ref_S4.jpg"
+   }
+  },
+  {
    "id": "M10",
    "data": "2026-12-13",
    "hora": "08:00",
@@ -327,6 +440,35 @@
    "motivo": "É o nº 1 dos 2 anos (+16.559 seguidores, 1,3 milhão de alcance, 01/03/2026). O plano prevê republicar 1 vencedor a cada 2 meses com arte nova. Aviso: nos últimos 100 posts a foto deu só 0,6 seguidor por post, e o alcance de 1,3 milhão pode ter tido impulsionamento (o export não separa pago de orgânico). É a única foto da semana, um teste. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
    "alerta": "DECISÃO DA LIDER: republicar o mesmo texto vencedor ou só a ideia. As 3 opções são curtas e sem a construção de contraste do original.",
    "nota": "Foto real do Marcos no palco, do acervo (sem luz roxa; tratamento navy), texto central sem cobrir o rosto. CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. "
+  },
+  {
+   "id": "S5",
+   "data": "2026-12-13",
+   "hora": "18:00",
+   "formato": "Estático",
+   "estilo": "C",
+   "corte": null,
+   "titulo": "Estático com imagem do tema: empresa em ordem sustenta famílias",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/S5_v1_S5_C_v1.jpg",
+     "label": "Arte v1"
+    }
+   ],
+   "legenda": "Organização de processos, contas e prazos serve às pessoas que dependem da empresa: a equipe, os fornecedores e a família de cada um. Escolha uma área desorganizada da sua empresa e defina quem responde por ela a partir de segunda-feira.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Base: nº 5 dos 2 anos, frase em 2 linhas sobre governo e ordem, segunda linha em dourado (dom 01/02/2026 10:00): +230 seguidores, 113.375 de alcance, 14.553 interações, taxa 12,8%. Domingo é o dia das fotos: 56 posts somam 28.116 seguidores, 76,8% dos 36.613 de todas as fotos, e 4 das 11 fotos do top 15 saíram num domingo (nº 1, 2, 5, 9). Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "Imagem do tema do acervo da conta (mesa e caderno), sem rosto. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico).",
+   "ref": {
+    "titulo": "Onde falta governo, sobra cansaço",
+    "follows": 230,
+    "alcance": 113375,
+    "saves": 177,
+    "data": "01/02/2026",
+    "link": "https://www.instagram.com/p/DUN1ikegMy7/",
+    "cover": "m/ref_S5.jpg"
+   },
+   "alerta": "DIFERENÇA DA REFERÊNCIA: o nº 5 usa a foto do Marcos (estilo A). Aqui entra a imagem do tema (estilo C) porque o estático de domingo às 08:00 já é estilo A e a rotação não repete estilo em posts seguidos. Nenhum estático do top 15 usa o estilo C, então este é um teste."
   }
  ]
 }
