@@ -4,7 +4,7 @@
   "rev": "r1",
   "conta": "@libertymentoria",
   "titulo": "Aprovação L08",
-  "periodo": "Stories D-4 · 06/12",
+  "periodo": "Stories D-4 · 03/12",
   "fuso": "Horário de Brasília",
   "estilos": {
    "A": "Foto do Marcos",
@@ -19,8 +19,8 @@
  "items": [
   {
    "id": "L08",
-   "data": "2026-12-06",
-   "hora": "09:00 e 18:00",
+   "data": "2026-12-03",
+   "hora": "20:00",
    "formato": "Stories",
    "estilo": "B",
    "corte": null,
@@ -37,7 +37,7 @@
    ],
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
    "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
-   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Data e hora da aula: [DATA_AULA] e [HORA_AULA]; padrão 10/12. Sem enquete, caixa de pergunta nem pedido de engajamento."
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento."
   }
  ]
 }

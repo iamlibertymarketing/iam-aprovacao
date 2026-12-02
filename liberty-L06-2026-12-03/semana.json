@@ -4,7 +4,7 @@
   "rev": "r1",
   "conta": "@libertymentoria",
   "titulo": "Aprovação L06",
-  "periodo": "Estático · 10/12 [HORA_AULA] menos 2 h",
+  "periodo": "Estático · 07/12 07:00",
   "fuso": "Horário de Brasília",
   "estilos": {
    "A": "Foto do Marcos",
@@ -19,8 +19,8 @@
  "items": [
   {
    "id": "L06",
-   "data": "2026-12-10",
-   "hora": "[HORA_AULA] menos 2 h",
+   "data": "2026-12-07",
+   "hora": "07:00",
    "formato": "Estático",
    "estilo": "B",
    "corte": null,
@@ -42,9 +42,9 @@
      "label": "Opção 3"
     }
    ],
-   "legenda": "A aula gratuita começa hoje, no YouTube. Marcos Fiel, empresário há 26 anos, conduz o plano em três pilares: Direção, Prioridade e Execução.\n\nInscrição gratuita, vagas limitadas. Clique no link da bio.\n\nFaça um excelente dia.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
-   "motivo": "Lembrete de dia de evento: sem dado de Insights para este caso (sem aula anterior da conta). Mantido por regra de contagem regressiva; o estático é leve e a data muda se a aula for 07/12.",
-   "nota": "Pessoa: Marcos Fiel (foto real, sem alteração, a escolher pelo Designer fora das já usadas). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 10/12 às [HORA_AULA] menos 2 h. Padrão DATA_AULA=10/12; se a aula for 07/12 às 9h: Seg 07/12, 2 h antes das 9h (07:00). Copy base: C01. Objetivo: Convite (presença no dia)."
+   "legenda": "A aula gratuita começa hoje, às 9h, no YouTube. Marcos Fiel, empresário há 26 anos, conduz o plano em três pilares: Direção, Prioridade e Execução.\n\nInscrição gratuita, vagas limitadas. Clique no link da bio.\n\nFaça um excelente dia.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
+   "motivo": "Lembrete de dia de evento: sem dado de Insights para este caso (sem aula anterior da conta). Publicado às 07:00, 2 h antes da aula, para chegar a quem acorda cedo.",
+   "nota": "Pessoa: Marcos Fiel (foto real, sem alteração, a escolher pelo Designer fora das já usadas). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 07/12 às 07:00. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C01. Objetivo: Convite (presença no dia)."
   }
  ]
 }

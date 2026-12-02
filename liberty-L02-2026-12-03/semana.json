@@ -4,7 +4,7 @@
   "rev": "r1",
   "conta": "@libertymentoria",
   "titulo": "Aprovação L02",
-  "periodo": "Estático · 07/12 12:30",
+  "periodo": "Estático · 05/12 12:30",
   "fuso": "Horário de Brasília",
   "estilos": {
    "A": "Foto do Marcos",
@@ -19,7 +19,7 @@
  "items": [
   {
    "id": "L02",
-   "data": "2026-12-07",
+   "data": "2026-12-05",
    "hora": "12:30",
    "formato": "Estático",
    "estilo": "C",
@@ -42,9 +42,9 @@
      "label": "Opção 3"
     }
    ],
-   "legenda": "Quem espera janeiro para planejar começa o ano tomando decisões que poderiam ter sido tomadas antes. A aula gratuita Planejamento Estratégico 2027, com Marcos Fiel, apresenta como estruturar um plano que transforma objetivos em prioridades, ações e resultados.\n\nO próximo ciclo se decide agora. Será em [DATA_AULA] às [HORA_AULA], no YouTube. Inscrição gratuita, vagas limitadas. Clique no link da bio.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
+   "legenda": "Quem espera janeiro para planejar começa o ano tomando decisões que poderiam ter sido tomadas antes. A aula gratuita Planejamento Estratégico 2027, com Marcos Fiel, apresenta como estruturar um plano que transforma objetivos em prioridades, ações e resultados.\n\nO próximo ciclo se decide agora. Será em 07/12 às 9h, no YouTube. Inscrição gratuita, vagas limitadas. Clique no link da bio.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
    "motivo": "Foto/estático: 24 posts da conta, 19 seguidores (0,8 por post), o formato mais fraco para seguir. Meio-dia (11h a 14h) teve a maior taxa mediana entre as faixas (10,8%, 9 posts, amostra pequena). Estático de convite para aula: sem dado. Radar da Analista (02/12): @leonardoleaoof, 29,3x a mediana, título em tela com urgência e \"2027\"; é de outra conta, tema tributário e só parente do formato.",
-   "nota": "Pessoa: Nenhuma pessoa na arte (objeto dourado do tema; o Marcos aparece só no nome da aula). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 07/12 às 12:30. Padrão DATA_AULA=10/12; se a aula for 07/12 às 9h: Sáb 05/12 12:30 (se a aula for 07/12 às 9h). Copy base: C10 (apoio: C07). Objetivo: Convite (inscrição na aula)."
+   "nota": "Pessoa: Nenhuma pessoa na arte (objeto dourado do tema; o Marcos aparece só no nome da aula). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 05/12 às 12:30. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C10 (apoio: C07). Objetivo: Convite (inscrição na aula)."
   }
  ]
 }

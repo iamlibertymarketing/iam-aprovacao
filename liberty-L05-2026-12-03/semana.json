@@ -2,9 +2,9 @@
  "meta": {
   "slug": "liberty-L05-2026-12-03",
   "rev": "r1",
-  "conta": "@libertymentoria (collab com @marcosfiel, a confirmar pela Lider)",
+  "conta": "@libertymentoria",
   "titulo": "Aprovação L05",
-  "periodo": "Reel · 09/12 18:30",
+  "periodo": "Reel · 06/12 18:30",
   "fuso": "Horário de Brasília",
   "estilos": {
    "A": "Foto do Marcos",
@@ -19,7 +19,7 @@
  "items": [
   {
    "id": "L05",
-   "data": "2026-12-09",
+   "data": "2026-12-06",
    "hora": "18:30",
    "formato": "Reel",
    "estilo": "C",
@@ -42,9 +42,9 @@
      "label": "Opção 3"
     }
    ],
-   "legenda": "As decisões estratégicas de 2027 precisam ser tomadas ainda este ano. Prioridade é o segundo pilar da aula gratuita Planejamento Estratégico 2027, em que Marcos Fiel apoia o empresário nessas decisões.\n\nSerá em [DATA_AULA] às [HORA_AULA], no YouTube. Inscrição gratuita, vagas limitadas. Clique no link da bio.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
+   "legenda": "As decisões estratégicas de 2027 precisam ser tomadas ainda este ano. Prioridade é o segundo pilar da aula gratuita Planejamento Estratégico 2027, em que Marcos Fiel apoia o empresário nessas decisões.\n\nSerá amanhã, 07/12 às 9h, no YouTube. Inscrição gratuita, vagas limitadas. Clique no link da bio.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
    "motivo": "Reel: 53 posts da conta, 252 dos 301 seguidores (4,8 por post), contra foto 0,8 e carrossel 1,3 por post (Insights, 100 posts de 24/06 a 19/11/2026). Top 15: 11 reels, retenção mediana de 14 s contra 7,5 s no bottom 15. Horário 18:30: o #1 (+39) e o #2 foram às 18:30. O reel curto (17 s) cabe na retenção de 14 s do top 15. Marcos falando de negócio puxa a conta (117 dos 301 seguidores). Sem dado direto de reel de prioridade.",
-   "nota": "Pessoa: Marcos Fiel (rosto real só no vídeo; capa com imagem do tema). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 09/12 às 18:30. Padrão DATA_AULA=10/12; se a aula for 07/12 às 9h: Dom 06/12 18:30 (se a aula for 07/12 às 9h). Copy base: C08 (com \"apoiar\") e C05. Objetivo: Convite (inscrição na aula). Vídeo: L04_18 (17 s) (corte do Marcos, fala literal da transcrição). Atenção: O corte L04_18 foi sugerido para o @marcosfiel em 27/11 (RANKING.md); não consegui confirmar se foi publicado. Conferir antes de usar."
+   "nota": "Pessoa: Marcos Fiel (rosto real só no vídeo; capa com imagem do tema). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 06/12 às 18:30. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C08 (com \"apoiar\") e C05. Objetivo: Convite (inscrição na aula). Vídeo: L04_18 (17 s) (corte do Marcos, fala literal da transcrição). Atenção: O corte L04_18 foi sugerido para o @marcosfiel em 27/11 (RANKING.md); não consegui confirmar se foi publicado. Conferir antes de usar."
   }
  ]
 }
