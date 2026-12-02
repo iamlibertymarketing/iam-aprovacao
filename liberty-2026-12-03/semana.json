@@ -28,8 +28,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L08_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L08_v1_L08_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -40,7 +40,11 @@
    "id": "L08",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
    "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
-   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento.",
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/L08_s2.jpg",
+    "m/L08_s3.jpg"
+   ],
    "titulo": "Contagem regressiva D-4"
   },
   {
@@ -67,8 +71,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L09_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L09_v1_L09_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -79,7 +83,11 @@
    "id": "L09",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
    "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
-   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento.",
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/L09_s2.jpg",
+    "m/L09_s3.jpg"
+   ],
    "titulo": "Contagem regressiva D-3"
   },
   {
@@ -118,7 +126,7 @@
    "id": "EV-NEG-S3",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Stories não contam no limite de 2 posts de feed (resposta da Lider, 02/12, até nova resposta). Sem dado (Insights de stories não exportados). Entra em stories porque o feed de sáb 05/12 já tem 2 posts (L02 e L04).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. Fundo escuro do modelo. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. Fundo escuro do modelo. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar. Arte ainda em produção.",
    "titulo": "Faltam 3 dias para a Imersão de Negócios"
   },
   {
@@ -144,8 +152,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L10_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L10_v1_L10_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -156,7 +164,11 @@
    "id": "L10",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
    "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
-   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento.",
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/L10_s2.jpg",
+    "m/L10_s3.jpg"
+   ],
    "titulo": "Contagem regressiva D-2"
   },
   {
@@ -205,8 +217,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L11_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L11_v1_L11_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -217,7 +229,11 @@
    "id": "L11",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
    "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
-   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento.",
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/L11_s2.jpg",
+    "m/L11_s3.jpg"
+   ],
    "titulo": "Contagem regressiva D-1"
   },
   {
@@ -262,8 +278,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L12_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L12_v1_L12_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -274,7 +290,11 @@
    "id": "L12",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
    "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
-   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento.",
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Aula: 07/12 às 9h, no YouTube. Sem enquete, caixa de pergunta nem pedido de engajamento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/L12_s2.jpg",
+    "m/L12_s3.jpg"
+   ],
    "titulo": "Contagem regressiva D0"
   },
   {
@@ -282,8 +302,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-NEG-D1_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-NEG-D1_v1_EV-NEG-D1_s01.jpg",
+     "label": "Lâmina 1"
     }
    ],
    "corte": null,
@@ -294,15 +314,21 @@
    "id": "EV-NEG-D1",
    "legenda": "Amanhã, em Americana/SP, começa a Imersão de Negócios. Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza.\n\nInformações: [CAMPO_EVENTO: 08 e 09/12/2026 · IAM, Americana/SP · link a confirmar]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Tipo \"como se preparar\" citado pela Lider (26/11). Prova e ambiente do evento convertem na Liberty: #4 \"1º dia de Imersão de Negócios concluído\" (14,6% de taxa, +6 seguidores). Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Seg 07/12 tem L06 às 07:00; este é o 2º e último feed do dia. Sem horário, apresentador, foto ou depoimento (decisão da Lider, 02/12).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Como se preparar. Pessoa: Sem pessoa e sem foto: capa e lâminas tipográficas em fundo escuro. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A lâmina 3 é sugestão editorial. A promessa é sugestão da Social Media, a aprovar.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Como se preparar. Pessoa: foto real do Marcos, sem alteração, na lâmina 1. Arte em preto e dourado Liberty, versão SEM data na arte. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A lâmina 3 é sugestão editorial. A promessa é sugestão da Social Media, a aprovar. Lâmina 2 sem data diz \"Separe a agenda dos dois dias.\" Existem variantes com data (lâminas 2 e 5, \"08 e 09/12\") na pasta da Layla, /workspace/designer/liberty-2026-12-03-lote2-v1/EV-NEG-D1/, para trocar se a Lider quiser.",
+   "slides": [
+    "m/EV-NEG-D1_s2.jpg",
+    "m/EV-NEG-D1_s3.jpg",
+    "m/EV-NEG-D1_s4.jpg",
+    "m/EV-NEG-D1_s5.jpg"
+   ],
    "titulo": "Como se preparar para a Imersão de Negócios (amanhã)"
   },
   {
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-NEG-S1_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-NEG-S1_v1_EV-NEG-S1_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -313,15 +339,19 @@
    "id": "EV-NEG-S1",
    "legenda": "Stories não têm legenda.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Sem dado (Insights de stories não exportados). Lembrete de D-1 do modelo de cadência (proposta). Sem horário.",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: foto real do Marcos, sem alteração, no quadro 2; demais quadros sem pessoa. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação. A promessa do Negócios ainda é sugestão a aprovar.",
+   "slides": [
+    "m/EV-NEG-S1_s2.jpg",
+    "m/EV-NEG-S1_s3.jpg"
+   ],
    "titulo": "Amanhã, Imersão de Negócios"
   },
   {
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-NEG-S0_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-NEG-S0_v1_EV-NEG-S0_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -332,7 +362,11 @@
    "id": "EV-NEG-S0",
    "legenda": "Stories não têm legenda.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Sem dado. O culto de 07/12 é postado no @iamtreinamentos (decisão da Lider, 02/12), então a Liberty tem vaga de feed em ter 08/12; o D0 segue só em stories porque não há horário nem foto autorizados para um post. Sem horário do evento (decisão da Lider, 02/12), por isso não há aviso de 1 hora antes.",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D0. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D0. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação. Foto real do Marcos, sem alteração, no quadro 1. A promessa do Negócios ainda é sugestão a aprovar.",
+   "slides": [
+    "m/EV-NEG-S0_s2.jpg",
+    "m/EV-NEG-S0_s3.jpg"
+   ],
    "titulo": "Começa hoje, Imersão de Negócios"
   },
   {
@@ -340,8 +374,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-INS-D2_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-INS-D2_v1_EV-INS-D2_capa.jpg",
+     "label": "Capa do reel"
     }
    ],
    "corte": null,
@@ -352,7 +386,13 @@
    "id": "EV-INS-D2",
    "legenda": "Imersão de Inside Sales com Djeniffer Wurmeister, online, em 11 de dezembro, às 8h. Na imersão: estruturar a venda ativa do seu time, da prospecção ao fechamento.\n\nLink de acesso: [CAMPO_EVENTO: 11/12/2026 · 8h · online · link de acesso a confirmar]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Motion é um dos tipos citados pela Lider (26/11). Reel é o formato que mais traz seguidor na Liberty: 252 dos 301 seguidores (4,8 por post), contra foto 0,8 e carrossel 1,3. Top 15: 11 reels, retenção mediana de 14 s contra 7,5 s no bottom 15. Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). ",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-2 (D-7 sem vaga de feed). Tipo: Vídeo de motion. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty (página 8), rosto sem alteração. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. D-7 (04/12) sem vaga de feed: sex 04 tem NEG D-4 e L01. Link de acesso a confirmar. A promessa é sugestão da Social Media, a aprovar.",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-2 (D-7 sem vaga de feed). Tipo: Vídeo de motion. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty (página 8), rosto sem alteração. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. D-7 (04/12) sem vaga de feed: sex 04 tem NEG D-4 e L01. Link de acesso a confirmar. A promessa é sugestão da Social Media, a aprovar. Arte: capa e 4 quadros do motion (quadros são frames de partida; o vídeo de motion é do Eddie). Quadro de link sem link nem data de acesso (a confirmar).",
+   "slides": [
+    "m/EV-INS-D2_s2.jpg",
+    "m/EV-INS-D2_s3.jpg",
+    "m/EV-INS-D2_s4.jpg",
+    "m/EV-INS-D2_s5.jpg"
+   ],
    "titulo": "Imersão de Inside Sales online com Djeniffer Wurmeister, 11 de dezembro às 8h"
   },
   {
@@ -360,8 +400,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-INS-D1_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-INS-D1_v1_EV-INS-D1_estatico.jpg",
+     "label": "Arte"
     }
    ],
    "corte": null,
@@ -372,15 +412,15 @@
    "id": "EV-INS-D1",
    "legenda": "Amanhã, às 8h, acontece online a Imersão de Inside Sales com Djeniffer Wurmeister. Na imersão: estruturar a venda ativa do seu time, da prospecção ao fechamento.\n\nLink de acesso: [CAMPO_EVENTO: 11/12/2026 · 8h · online · link de acesso a confirmar]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Lembrete de D-1 do modelo (proposta). Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Qui 10/12 tem 1 feed da Liberty (esta) e a vaga de 18:30 fica para a cobertura da Imersão de Negócios.",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Arte com palestrante e data. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty, rosto sem alteração; usar um enquadramento diferente da peça D-2. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar.",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Arte com palestrante e data. Pessoa: Djeniffer Wurmeister, foto existente da agenda Liberty, rosto sem alteração; usar um enquadramento diferente da peça D-2. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar. Quadro com link de acesso a confirmar.",
    "titulo": "Amanhã, às 8h, online: Imersão de Inside Sales"
   },
   {
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-INS-S1_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-INS-S1_v1_EV-INS-S1_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -391,15 +431,19 @@
    "id": "EV-INS-S1",
    "legenda": "Stories não têm legenda.\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Sem dado.",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/EV-INS-S1_s2.jpg",
+    "m/EV-INS-S1_s3.jpg"
+   ],
    "titulo": "Amanhã, às 8h, online: Inside Sales"
   },
   {
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-INS-S0_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-INS-S0_v1_EV-INS-S0_Q1.jpg",
+     "label": "Quadro 1"
     }
    ],
    "corte": null,
@@ -410,15 +454,18 @@
    "id": "EV-INS-S0",
    "legenda": "Stories não têm legenda.\n\n#libertymentoria #empresarios #insidesales",
    "motivo": "Sem dado. Imersão online: um único aviso, 30 minutos antes (07:30). O aviso de 1 hora antes (07:00) foi removido por decisão da Lider, 02/12.",
-   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D0 (30 min antes, online). Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.",
+   "nota": "Evento: Imersão de Inside Sales (agenda Liberty, página 8). Marco: D0 (30 min antes, online). Tipo: Stories de contagem (modelo único). Pessoa: Sem foto nova. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. Quadro de link sem link nem data de acesso (a confirmar); a figurinha de link entra na publicação.",
+   "slides": [
+    "m/EV-INS-S0_s2.jpg"
+   ],
    "titulo": "Começa em 30 minutos, Inside Sales online"
   },
   {
    "capas": [
     {
      "v": "v1",
-     "src": "m/LB-TIT_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/LB-TIT_v1_LINK-BIO_capa.jpg",
+     "label": "Capa do link na bio"
     }
    ],
    "corte": null,
@@ -429,7 +476,7 @@
    "id": "LB-TIT",
    "legenda": "Título escolhido: opção 1 (recomendação da Social Media). Edite aqui se quiser outra redação.",
    "motivo": "Repete o nome do perfil e responde \"quem é\" em 3 segundos. Fonte: vitrine de 02/12 (nome \"Liberty | Mentoria Empresarial\", 4.153 seguidores). Sem dado de cliques no link atual.",
-   "nota": "Recomendação: opção 1.",
+   "nota": "Recomendação: opção 1. Visual do bloco: capa do link na bio (LINK-BIO_capa). Título e subtítulo na capa são os recomendados pelo copy, ainda sem aprovação da Lider.",
    "secao": "Link na bio (texto e estrutura)",
    "titulo": "Título da página do link na bio"
   },
@@ -437,8 +484,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/LB-SUB_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/LB-SUB_v1_LINK-BIO_capa.jpg",
+     "label": "Capa do link na bio"
     }
    ],
    "corte": null,
@@ -449,7 +496,7 @@
    "id": "LB-SUB",
    "legenda": "Subtítulo escolhido: opção 2 (recomendação da Social Media). Edite aqui se quiser outra redação.",
    "motivo": "Diz para quem serve (empresário) e o que a página reúne, sem prometer dado que a agenda não traz. A opção 1 é o lema da capa da agenda (página 1).",
-   "nota": "Recomendação: opção 2.",
+   "nota": "Recomendação: opção 2. Visual do bloco: capa do link na bio (LINK-BIO_capa). Título e subtítulo na capa são os recomendados pelo copy, ainda sem aprovação da Lider.",
    "secao": "Link na bio (texto e estrutura)",
    "titulo": "Subtítulo da página do link na bio"
   },
@@ -457,8 +504,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/LB-BOT_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/LB-BOT_v1_LINK-BIO_capa.jpg",
+     "label": "Capa do link na bio"
     }
    ],
    "corte": null,
@@ -469,7 +516,7 @@
    "id": "LB-BOT",
    "legenda": "BOTÃO 1 (evento da vez, hoje): \"Aula gratuita: Planejamento Estratégico 2027\". Apoio: \"07/12, às 9h, no YouTube. Inscrição gratuita.\" Destino: https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. CTA: \"Faça a sua inscrição gratuita\".\nBOTÃO 2 (próxima imersão, hoje): \"Imersão de Negócios, 08 e 09/12\". Apoio: \"IAM, Americana/SP.\" Destino: [a confirmar: página oficial do evento]. CTA: \"Conheça a Imersão de Negócios\".\nBOTÃO 3: \"Agenda Liberty 2027\" (eventos, imersões e mentorias online). Destino: [a confirmar: página da agenda]. CTA: \"Veja as datas\".\nBOTÃO 4: \"Conheça a Liberty\". Destino: [a confirmar: página institucional ou canal oficial]. CTA: \"Saiba mais sobre a Liberty\".\nBotão com destino [a confirmar] não vai ao ar; o texto \"a confirmar\" nunca aparece ao público.",
    "motivo": "Reel é o formato que traz seguidor na Liberty: 252 dos 301 (4,8 por post), e o reel termina em \"link na bio\"; por isso o botão 1 acompanha o assunto do dia. Dos 4 posts da conta sobre a Imersão de Negócios, os 2 do dia do evento trouxeram +6 cada e os 2 de convite trouxeram 0 (amostra pequena, indício). Cliques no link, visitas ao perfil e stories: sem dado. Fonte: Insights de 100 posts, 24/06 a 19/11/2026.",
-   "nota": "Destinos [a confirmar] não existem ainda.",
+   "nota": "Destinos [a confirmar] não existem ainda. Visual do bloco: capa do link na bio (LINK-BIO_capa). Título e subtítulo na capa são os recomendados pelo copy, ainda sem aprovação da Lider.",
    "secao": "Link na bio (texto e estrutura)",
    "titulo": "Botões em ordem de prioridade (máximo 4)"
   },
@@ -477,8 +524,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/LB-REG_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/LB-REG_v1_LINK-BIO_capa.jpg",
+     "label": "Capa do link na bio"
     }
    ],
    "corte": null,
@@ -489,7 +536,7 @@
    "id": "LB-REG",
    "legenda": "FICA FORA: Guerreiro (por sorteio, só para membros Liberty, vagas limitadas: nunca na bio pública); Gramado 2027 e demais eventos sem link (entram só na janela do evento e com link); ASM 04-06/12 (evento da IAM); mentorias de Marcos e Tiago uma a uma (só calendário interno; aparecem só na página da agenda); valores, descontos e \"últimas vagas\"; eventos passados; redes pessoais; WhatsApp; mais de 4 botões.\nATUALIZAÇÃO: toda segunda, antes das 09:00, a Social Media confere os botões 1 e 2 contra a agenda. Evento presencial entra 14 dias antes, imersão online 7 dias antes; sai no dia seguinte, às 12:00. Sequência: aula até 07/12 (12:00); Imersão de Negócios de 07/12 a 09/12; Inside Sales de 10/12 a 11/12; depois só os botões 3 e 4. Campo [a confirmar] mantém o botão fora do ar. Título e subtítulo só mudam com a sua aprovação.",
    "motivo": "A bio é pública: o Guerreiro (por sorteio, só para membros) nunca aparece. Janela e troca semanal evitam botão de evento vencido. Sem dado de conversão por botão; medição por parâmetro de rastreio é proposta.",
-   "nota": "",
+   "nota": " Visual do bloco: capa do link na bio (LINK-BIO_capa). Título e subtítulo na capa são os recomendados pelo copy, ainda sem aprovação da Lider.",
    "secao": "Link na bio (texto e estrutura)",
    "titulo": "O que fica fora e regras de atualização"
   },
@@ -497,8 +544,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L13_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L13_v1_placeholder_reserva.jpg",
+     "label": "Reserva"
     }
    ],
    "corte": null,
@@ -517,8 +564,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/L14_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/L14_v1_placeholder_reserva.jpg",
+     "label": "Reserva"
     }
    ],
    "corte": null,
@@ -538,8 +585,8 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/EV-LID-D7_v1_placeholder_arte_em_producao.jpg",
-     "label": "Arte em produção, chega até 22:30"
+     "src": "m/EV-LID-D7_v1_placeholder_pendente.jpg",
+     "label": "Pendente"
     }
    ],
    "corte": null,
