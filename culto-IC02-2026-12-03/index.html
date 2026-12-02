@@ -15,6 +15,7 @@ h1{font-size:22px;font-weight:600;letter-spacing:.2px}
 .sub{color:var(--mut);font-size:14px;margin-top:2px}
 .prog{margin-top:14px;height:4px;background:var(--line);border-radius:4px;overflow:hidden}.prog i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
 .counts{display:flex;gap:14px;font-size:13px;color:var(--mut);margin-top:8px}.counts b{color:var(--txt);font-weight:600}
+.alerta{border:1px solid var(--gold);background:rgba(205,170,108,.10);color:var(--txt);padding:12px 14px;border-radius:10px;font-size:14px;line-height:1.45;margin:14px 0 4px}
 .legend{font-size:13px;color:var(--mut);margin:14px 0 4px}
 .feed{display:flex;gap:6px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:none}
 .feed .t{flex:0 0 46px;text-align:center;font-size:10px;color:var(--mut)}
@@ -81,6 +82,7 @@ textarea:focus{outline:none;border-color:var(--gold)}
   <div class="sub" id="sub"></div>
   <div class="prog"><i id="pbar"></i></div>
   <div class="counts" id="counts"></div>
+  <div class="alerta" id="alerta" hidden></div>
   <div class="legend" id="legend"></div>
   <div class="feed" id="feed"></div>
 </header>
@@ -107,7 +109,7 @@ function counts(){const c={aprovado:0,ajustar:0,reprovado:0};const P=W.items.fil
  $('#pbar').style.width=(100*n/(P.length||1))+'%';
  $('#counts').innerHTML=`<span><b>${c.aprovado}</b> aprovados</span><span><b>${c.ajustar}</b> ajustar</span><span><b>${c.reprovado}</b> reprovados</span><span><b>${P.length-n}</b> pendentes</span>`}
 function render(){
- const m=W.meta;document.title='Aprovação · '+m.titulo;$('#h1').textContent=m.titulo+' · '+m.conta;$('#sub').textContent=m.periodo+' · '+m.fuso;
+ const m=W.meta;document.title='Aprovação · '+m.titulo;$('#h1').textContent=m.titulo+' · '+m.conta;$('#sub').textContent=m.periodo+' · '+m.fuso;if(m.alerta){const a=$('#alerta');a.hidden=false;a.textContent=m.alerta}
  if(m.estilos)$('#legend').innerHTML='Capas: '+Object.entries(m.estilos).map(([k,v])=>`<b style="color:var(--gold)">${k}</b> ${esc(v)}`).join(' · ')+'<br>Últimos posts reais → plano da semana'+(m.legenda_capas?'<br>'+esc(m.legenda_capas):'');
  let f='';(W.feed||[]).forEach(p=>{f+=`<a class="t" href="${p.link}" target="_blank" rel="noopener">${p.src?`<img src="${p.src}" loading="lazy">`:'<span class="ph"></span>'}<b>${p.estilo}</b>${p.data.slice(8,10)}/${p.data.slice(5,7)}</a>`});
  if(f)f+='<span class="sep"></span>';
