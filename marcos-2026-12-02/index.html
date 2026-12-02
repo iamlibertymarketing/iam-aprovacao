@@ -66,6 +66,12 @@ textarea:focus{outline:none;border-color:var(--gold)}
 .slides{display:flex;gap:8px;overflow-x:auto;margin-top:8px;scroll-snap-type:x mandatory}.slides img{flex:0 0 78%;width:78%;border-radius:8px;scroll-snap-align:center}
 .media.feed45{aspect-ratio:4/5}
 .legro{white-space:pre-wrap;font-size:14px;color:var(--mut);margin-top:10px}
+.refbox{display:flex;gap:10px;align-items:flex-start;margin-top:12px;padding:10px;border:1px solid var(--line);border-radius:10px}
+.refbox img{width:86px;height:114px;object-fit:cover;border-radius:6px;flex:0 0 86px;background:#000}
+.reftxt{font-size:13px;color:var(--mut);line-height:1.45}
+.reftxt b{color:var(--gold);font-weight:600}
+.reftxt a{color:var(--gold)}
+
 </style>
 </head>
 <body>
@@ -110,14 +116,14 @@ function render(){
  let h='',last='';
  W.items.forEach(i=>{const s=S(i.id);if(i.data!==last){h+=`<h2>${dlabel(i.data)}</h2>`;last=i.data}
   const cv=i.capas.find(c=>c.v===s.capa)||i.capas[0];const leg=s.legenda!=null?s.legenda:i.legenda;
-  if(i.lock){h+=`<section class="card lock" id="${i.id}"><div class="meta"><span class="h">${esc(i.hora)}</span><span class="pill">${esc(i.formato)}</span><span class="pill est">Capa ${esc(i.estilo)}</span><span class="lockpill">${esc(i.lock)}</span></div><div class="tit">${esc(i.titulo)}</div><div class="media"><img src="${i.capas[0].src}" alt="capa"></div>${i.motivo?`<div class="why">${esc(i.motivo)}</div>`:''}<div class="legro">${esc(i.legenda)}</div></section>`;return}
+  if(i.lock){h+=`<section class="card lock" id="${i.id}"><div class="meta"><span class="h">${esc(i.hora)}</span><span class="pill">${esc(i.formato)}</span><span class="pill est">Capa ${esc(i.estilo)}</span><span class="lockpill">${esc(i.lock)}</span></div><div class="tit">${esc(i.titulo)}</div><div class="media"><img src="${i.capas[0].src}" alt="capa"></div>${i.motivo?`<div class="why">${esc(i.motivo)}</div>`:''}${i.ref?`<div class="refbox"><img src="${i.ref.cover}" alt="referência"><div class="reftxt"><b>Referência</b><br>${esc(i.ref.titulo)} · ${esc(i.ref.data)}<br>+${Number(i.ref.follows).toLocaleString("pt-BR")} seguidores${i.ref.alcance?`, ${Number(i.ref.alcance).toLocaleString("pt-BR")} de alcance`:''}${i.ref.saves?`, ${Number(i.ref.saves).toLocaleString("pt-BR")} salvamentos`:''}<br><a href="${i.ref.link}" target="_blank" rel="noopener">Abrir o post original</a></div></div>`:''}<div class="legro">${esc(i.legenda)}</div></section>`;return}
   h+=`<section class="card ${s.status||''}" id="${i.id}">
   <div class="meta"><span class="h">${esc(i.hora)}</span><span class="pill">${esc(i.formato)}</span><span class="pill est">Capa ${esc(i.estilo)} · ${esc((m.estilos||{})[i.estilo]||'')}</span><span class="st">${s.status?ST[s.status]:''}</span></div>
   <div class="tit">${esc(i.titulo)}</div>
   <div class="media ${i.formato!=='Reel'?'feed45':''}" data-id="${i.id}"><img src="${cv.src}" alt="capa">${i.video?`<button class="play" data-v="${i.video}">▶ Ver vídeo</button>`:''}</div>
   ${i.capas.length>1?`<div class="vers">${i.capas.map(c=>`<button data-cap="${c.v}" class="${c.v===cv.v?'on':''}">${esc(c.v)} · ${esc(c.label)}</button>`).join('')}</div>`:''}
   ${i.slides?`<div class="slides">${i.slides.map(x=>`<img src="${x}" loading="lazy">`).join('')}</div>`:''}
-  ${i.motivo?`<div class="why">${esc(i.motivo)}</div>`:''}
+  ${i.motivo?`<div class="why">${esc(i.motivo)}</div>`:''}${i.ref?`<div class="refbox"><img src="${i.ref.cover}" alt="referência"><div class="reftxt"><b>Referência</b><br>${esc(i.ref.titulo)} · ${esc(i.ref.data)}<br>+${Number(i.ref.follows).toLocaleString("pt-BR")} seguidores${i.ref.alcance?`, ${Number(i.ref.alcance).toLocaleString("pt-BR")} de alcance`:''}${i.ref.saves?`, ${Number(i.ref.saves).toLocaleString("pt-BR")} salvamentos`:''}<br><a href="${i.ref.link}" target="_blank" rel="noopener">Abrir o post original</a></div></div>`:''}
   ${i.nota?`<div class="nota">${esc(i.nota)}</div>`:''}
   <label class="l">Legenda${s.legenda!=null&&s.legenda!==i.legenda?'<span class="edited">editada</span>':''}</label>
   <textarea class="leg">${esc(leg)}</textarea>
