@@ -151,6 +151,49 @@
    }
   },
   {
+   "id": "s_plano2027",
+   "data": "2026-12-03",
+   "hora": "12:30",
+   "formato": "Estático",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "Entregue a Deus o plano de 2027 antes de executá-lo",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/s_plano2027_v1_o1.jpg",
+     "label": "Opção 1 (principal): \"Entregue a Deus o plano / de 2027 antes de executá-lo.\""
+    },
+    {
+     "v": "v2",
+     "src": "m/s_plano2027_v2_o2.jpg",
+     "label": "Opção 2: \"O plano que nasce em oração sustenta a empresa na pressão.\""
+    },
+    {
+     "v": "v3",
+     "src": "m/s_plano2027_v3_o3.jpg",
+     "label": "Opção 3: \"Quem entrega o ano a Deus decide com paz.\""
+    },
+    {
+     "v": "v4",
+     "src": "m/s_plano2027_v4_o4.jpg",
+     "label": "Opção 1, outra quebra de linha: \"...o plano de 2027 / antes de executá-lo.\""
+    }
+   ],
+   "legenda": "Antes de fechar metas e orçamento de 2027, o empresário que serve a Deus apresenta o plano a Ele. Isso dá clareza para decidir com serenidade quando a pressão chegar.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Mesmo formato do nº 9 do TOP 15 da conta (foto do Marcos e frase curta em 2 linhas): 1,7 milhão de alcance (1.705.135), 2.014 salvamentos e 6.999 seguidores ganhos.",
+   "nota": "ATENÇÃO: falta a Nicole confirmar o uso da foto 3J6A0791 do acervo da Liberty no @marcosfiel. Foto real do Marcos, sem alteração, texto centralizado e fora do rosto. Dourado do texto #E1C36D, para igualar o vencedor (o oficial do Marcos é #D1B062). Sem luz de recorte nem LUT.",
+   "ref": {
+    "titulo": "Sobrevivendo na bagunça? Deus não prospera...",
+    "follows": 6999,
+    "alcance": 1705135,
+    "saves": 2014,
+    "data": "18/01/2026",
+    "link": "https://www.instagram.com/p/DTpri9vET1s/",
+    "cover": "m/ref_s_plano2027.jpg"
+   }
+  },
+  {
    "id": "p03",
    "data": "2026-12-03",
    "hora": "20:30",
