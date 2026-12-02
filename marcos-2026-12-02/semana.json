@@ -12,7 +12,7 @@
    "C": "Fundo com imagem do tema"
   },
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "legenda_capas": "Rotação: C A B C A B A B A C A (nunca o mesmo estilo seguido)."
+  "legenda_capas": "Rotação: B C A B C A B A B A C A (nunca o mesmo estilo seguido)."
  },
  "feed": [
   {
@@ -53,6 +53,32 @@
   }
  ],
  "items": [
+  {
+   "id": "p00",
+   "data": "2026-12-02",
+   "hora": "18:00",
+   "formato": "Reel",
+   "estilo": "B",
+   "corte": "L03_25",
+   "titulo": "O inegociável nasce dos princípios",
+   "video": "m/p00.mp4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/p00_v1_p00_B_v1.jpg",
+     "label": "Opção 1: \"O inegociável nasce dos seus princípios\""
+    },
+    {
+     "v": "v2",
+     "src": "m/p00_v2_p00_B_v2.jpg",
+     "label": "Opção 2: \"Princípios norteiam as decisões do próximo ano\""
+    }
+   ],
+   "legenda": "Os princípios que você já definiu protegem a empresa no dia da pressão. Com eles claros, as decisões de 2027 deixam de depender da emoção do momento.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Reel de fé: maior mediana entre os reels, 5 seguidores por post (p75 de 10) em 97 reels nos 2 anos. Nos últimos 100 posts, reel trouxe 4,3 seguidores por post, contra 0,6 da foto.",
+   "nota": "Pedido de hoje às 18:00. Corte L03_25 já pronto (35s), saiu do plano original. Capa B (branco, texto no centro) para ficar entre o último post real (foto, 01/12) e o reel das 20:30 (capa C). Opções de texto: 1) \"O inegociável nasce dos seus princípios.\" 2) \"Princípios norteiam as decisões do próximo ano.\" 3) \"O que é inegociável no próximo ano.\" As versões v1 e v2 usam as opções 1 e 2. Atenção: o tema se aproxima do reel de sáb 08:00 (\"Defina o inegociável\").",
+   "poster": "m/p00_v1_p00_B_v1.jpg"
+  },
   {
    "id": "p01",
    "data": "2026-12-02",
