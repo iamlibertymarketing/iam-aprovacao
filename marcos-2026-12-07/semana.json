@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "marcos-2026-12-07",
-  "rev": "r2",
+  "rev": "r3",
   "conta": "@marcosfiel",
   "titulo": "Semana do Marcos",
   "periodo": "Seg 07/12 a Dom 13/12/2026",
@@ -17,9 +17,9 @@
   "rotulo": "Aguardando decisão",
   "secoes": {
    "Substituição do estático agendado de sáb 05/12 12:30": "Troca só da arte de um post já agendado. O agendado só será trocado no agendador depois do seu Aprovar. Não conta na barra de progresso.",
-   "Reserva": "Só entram se alguma peça do plano cair, se a gravação existir ou se você liberar 15 posts. Não contam na barra de progresso."
+   "Reserva": "Só entram se alguma peça do plano cair ou se a gravação existir. Não contam na barra de progresso."
   },
-  "alerta": "Um único link para toda a semana do @marcosfiel: 14 posts de 07 a 13/12, no máximo 2 por dia: 8 reels, 5 estáticos (3 devocionais, mais M10 e S5) e 1 carrossel. Você ainda decide entre 14 e 15 posts: com 15, o estático S2 volta na quarta 09/12 18:00 (3 posts nesse dia). Estáticos v2 (arte refeita pelo Design a partir do TOP 15), carrossel novo da Layla no lugar do reel C4 [GRAVAR] (sem gravação), vídeos prontos em M3, M5, M9 e C5. M7 e C2 esperam o corte limpo da live. Decisões gerais que são suas: versículos na versão ARA; fundo cinza ou branco nos devocionais; dourado #D1B062 ou #E0C36D. Cartão verde de 06/12 (M0) e o M0b já foram decididos antes."
+  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12: 8 reels, 6 estáticos (3 devocionais: S1, S3 e S4; mais S2, M10 e S5) e 1 carrossel. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. O reel C4 [GRAVAR] está na Reserva porque não existe gravação. Estáticos v2 (arte refeita pelo Design a partir do TOP 15) e carrossel novo da Layla; vídeos prontos em M3, M5, M9 e C5. M7 e C2 esperam o corte limpo da live. Decisões gerais que são suas: versículos na versão ARA; fundo cinza ou branco nos devocionais; dourado #D1B062 ou #E0C36D. Cartão verde de 06/12 (M0) e o M0b já foram decididos antes."
  },
  "feed": [],
  "items": [
@@ -117,7 +117,7 @@
    "legenda": "Eclesiastes 11:4 fala com quem aguarda as condições perfeitas para começar. Escolha hoje uma semente da sua empresa para plantar até sexta: a conversa que você adia, a oferta que ainda não foi lançada, o processo que ficou no papel.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Fé aplicada tem mediana de 4 seguidores e p75 de 10,5 nos 2 anos, mas caiu para 6% dos posts. Reel de fé em história bíblica já entrou no top 15 (Gideão, 04/11, +7, 15s de retenção, taxa 13,2%). Às 7h o alcance mediano é 12,9 mil. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência mais próxima: nº 6, \"Não tenha medo de voar alto, Deus tem gr…\" (qua 11/06/2025 20:32, 27 s): +191 seguidores, 183.035 de alcance, taxa 21,4%. É fé aplicada e curto, como este reel (24 s).",
    "alerta": "Corte da biblioteca L05_16 (86s): do versículo \"Eclesiastes 11:4\" até \"quem fica olhando o vento não planta, nada acontece\", de 30 a 40s. Conferir a versão ARA do versículo e a iluminação do vídeo (sem luz roxa).",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Pular a parte da infância no fim do corte. VÍDEO PRONTO (24 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão. A trilha vem da biblioteca da Lider; sem comprovante de licença salvo, e em post orgânico a música pode ser a do Instagram.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Pular a parte da infância no fim do corte. VÍDEO PRONTO (24 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
    "video": "m/M3.mp4",
    "poster": "m/M3_v1_M3_B_v1.jpg"
   },
@@ -179,8 +179,8 @@
    ],
    "legenda": "Os dias terão a mesma duração em janeiro. O que você constrói depende da decisão que você toma antes do calendário virar. Defina agora a pessoa que vai ocupar a sua agenda na primeira segunda-feira do ano.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Abertura com tese direta é a assinatura do Marcos nos 3 primeiros segundos; reels de 60 a 90s com abertura forte estão no top dos 2 anos (um de 89s deu +4.408 seguidores). O reel \"Você tem medo de quê?\" deu +32 nos últimos 100. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 4, \"Quem espera o fim de semana pra descansa…\" (ter 10/03/2026 20:00, 89 s): +4.408 seguidores, 162.060 de alcance, 1.445 compartilhamentos. Mesmo formato do Marcos falando direto para a câmera; este corte tem 43 s.",
-   "alerta": "Corte L02_25 (146s), da abertura \"2027 vai ser um ano igual todos os anos\" até \"você vai precisar ser alguém\", encurtado para 45 a 60s. Conferir áudio e luz do vídeo-fonte.",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (43 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão. A trilha vem da biblioteca da Lider; sem comprovante de licença salvo, e em post orgânico a música pode ser a do Instagram.",
+   "alerta": "Corte L02_25 (146s), da abertura \"2027 vai ser um ano igual todos os anos\" até \"você vai precisar ser alguém\", encurtado para 45 a 60s. Conferir áudio e luz do vídeo-fonte. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (43 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
    "video": "m/M5.mp4",
    "poster": "m/M5_v1_M5_C_v1.jpg"
   },
@@ -211,10 +211,39 @@
    ],
    "legenda": "Você já decidiu, Deus conhece o seu coração, e o projeto continua parado esperando condição favorável. Contratempo faz parte do trajeto. Escolha o projeto da sua empresa que sai da fila e marque o primeiro passo para esta semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Na IAM, reel de ensino do Marcos é o motor da conta: 3,3 seguidores por post, o nº 1 deu +20 com 114 compartilhamentos, e colab com o Marcos dá 5,2 por post. A faixa das 11h às 14h tem 4,4 seguidores por post na IAM. Das 4 colabs do top 15 do Marcos, 3 saíram entre 10:30 e 13:00. O horário 12:30 é exceção justificada pela colab. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 3 (72 s, +1.795 seguidores, 507.060 de alcance) pela duração: este corte tem 75 s e abre com a imagem do semáforo.",
-   "alerta": "Corte L05_08 (75s), de \"a decisão de ser um executor\" até \"as condições nunca estarão 100% favoráveis\". Abrir com a imagem concreta do semáforo.",
+   "alerta": "Corte L05_08 (75s), de \"a decisão de ser um executor\" até \"as condições nunca estarão 100% favoráveis\". Abrir com a imagem concreta do semáforo. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole.",
    "nota": "Colab com @iamtreinamentos (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. ",
    "video_em": "23:00 (depende do corte limpo da live: o vídeo-fonte que temos tem gráfico queimado)",
    "roteiro": "Corte L05_08 da live \"5ª decisão: Ação\" (transcrição automática, sujeita a revisão). Fala: \"A quinta decisão é a decisão de ser um executor, a decisão de colocar em prática tudo o que você tem em mente. Você imagina fazer um apiamento de todos os semáforos e tomar uma decisão assim: eu já tomei a decisão, eu vou, Marcos, Deus sabe que eu vou. Só preciso que todos os semáforos no trajeto estejam verdes. Se tiver algum vermelho, eu nem saio de casa. É exatamente o que você faz com os seus projetos. A vida não é assim: quando você sai de casa, vai encontrar semáforos vermelhos, que são contratempos. Se você ficar esperando que toda a condição esteja favorável, nunca vai fazer, porque as condições nunca estarão 100% favoráveis.\""
+  },
+  {
+   "id": "S2",
+   "data": "2026-12-09",
+   "hora": "18:00",
+   "formato": "Estático",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "Estático com foto do Marcos: Deus entrega a empresa a quem governa a si mesmo",
+   "capas": [
+    {
+     "v": "v2",
+     "src": "m/S2_v2_S2_v2.jpg",
+     "label": "Arte v2"
+    }
+   ],
+   "legenda": "Governar a si mesmo vem antes de governar uma equipe: o horário que você cumpre, a palavra que você sustenta, a emoção que você conduz. Escolha hoje um desses três pontos e defina o que muda a partir de amanhã.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Base: nº 9 dos 2 anos, foto do Marcos no palco com frase de 2 linhas e a segunda em dourado (dom 18/01/2026 09:00): +6.999 seguidores, 1.705.135 de alcance, 34.230 interações. Esse padrão (foto dele + frase curta) aparece em 4 das 11 fotos do top 15 (nº 1, 5, 7, 9) e soma +24.012 seguidores. Quarta é o 2º dia em seguidores nas fotos (2.764 em 46 posts, atrás do domingo com 28.116 em 56) e 4 das 11 fotos do top saíram às 18:00 (nº 1, 7, 8, 13). Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "Foto real do acervo (Confronto 60, dia 2, IMG_6283), rosto original, sem luz roxa. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): foto IMG_9244: é a mesma da capa do reel C5 de sexta 11/12 (opções v2 e v3). Como este estático agora está na quarta 09/12, a foto aparece duas vezes na semana: manter as duas ou trocar uma? Dourado: a identidade usa #D1B062 e o post original mede #E0C36D; a decisão é sua.",
+   "ref": {
+    "titulo": "Sobrevivendo na bagunça? Deus não prospera...",
+    "follows": 6999,
+    "alcance": 1705135,
+    "saves": 2014,
+    "data": "18/01/2026",
+    "link": "https://www.instagram.com/p/DTpri9vET1s/",
+    "cover": "m/ref_S2.jpg"
+   },
+   "alerta": "Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Quarta: M5 07:30, C2 12:30 e este estático às 18:00."
   },
   {
    "id": "M7",
@@ -299,7 +328,7 @@
    "legenda": "A frase que você repete sobre si mesmo vira identidade, e a identidade vira comportamento. Passe a declarar o que há de bom em você e limpe da mente o que polui a sua identidade. Escolha hoje a frase que sai do seu vocabulário.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Identidade converte nas duas contas: \"Ser empresário precisa de estômago\" deu +39 na Liberty e \"Você não muda os resultados da sua vida\" deu +20 na IAM. Reel curto de 30 a 45s. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 10, \"Seu esposo é gato? Sua esposa é gata?\" (sáb 31/05/2025 20:11, 42 s): +12.076 seguidores, 527.998 de alcance. Mesma duração curta (39 s); o tema é outro.",
    "alerta": "Corte L01_20 (39 s, o vídeo já está no cartão). A capa da opção 1 foi retirada: ela citava \"timidez\", palavra que o Marcos não diz no vídeo (ele fala \"preguiçoso, procrastinador\").",
-   "nota": "Colab com @iamtreinamentos (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (39 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão. A trilha vem da biblioteca da Lider; sem comprovante de licença salvo, e em post orgânico a música pode ser a do Instagram. Legenda revisada: sem travessão, sem \"não é isso, é aquilo\", sem pedir comentário e sem \"tentar\"; não repete o texto da capa.",
+   "nota": "Colab com @iamtreinamentos (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (39 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão. Legenda revisada: sem travessão, sem \"não é isso, é aquilo\", sem pedir comentário e sem \"tentar\"; não repete o texto da capa.",
    "video": "m/C5.mp4",
    "poster": "m/C5_v2_C5_A_v2.jpg"
   },
@@ -328,7 +357,7 @@
    ],
    "legenda": "Na hora de colocar a casa em ordem, quase todo mundo olha primeiro para o que faz mais barulho: o caixa, o time, a meta do mês. O governo começa antes, na mente de quem decide.\n\nOlhe para a sua semana e responda com sinceridade: qual degrau recebeu a sua melhor energia? Quando a ordem está certa, a empresa acompanha.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Teste de carrossel pedido por você (\"testar carrossel, mesmo em menor quantidade\"). Nenhum carrossel está no top 15 dos 2 anos: os 15 melhores posts são 11 fotos e 4 reels. Os 196 carrosséis do feed somam 613 seguidores, com mediana de 1 por post; por isso é 1 teste na semana. O tema é governo e ordem, o mesmo do nº 5 do top 15 (\"Onde falta governo, sobra cansaço\", +230 seguidores, taxa 12,8%). Horário 18:00: 4 das 11 fotos do top 15 saíram às 18:00 (nº 1, 7, 8, 13). Fonte: /workspace/analise_top15/insights/marcosfiel_2anos/ranking.csv e top15.csv.",
-   "nota": "Entra no lugar do reel C4 [GRAVAR] de sexta 21:30, que não tem gravação (C4 foi para a reserva): a semana fica com 14 posts e no máximo 2 por dia. 7 lâminas 1080x1440, deslize para ver todas. Só as lâminas 3 e 6 são ilustradas (escada). DECISÕES PENDENTES (suas): (1) as frases entre aspas das lâminas 2, 4 e 5 ainda não foram conferidas no áudio; (2) nos fundos claros (lâminas 3 e 6) vai só a assinatura M.F., sem o logo MARCOS FIEL; (3) dourado escurecido #8A6F2C nos detalhes dos fundos claros; (4) as fotos das lâminas 2 e 5 vêm do acervo da Liberty; (5) pergunta da lâmina 6 e gancho da capa; (6) manter a escada nas 2 lâminas ou deixar só a lâmina 3."
+   "nota": "Entra no lugar do reel C4 [GRAVAR] de sexta 21:30, que não tem gravação (C4 foi para a reserva): a semana fica com 15 posts (8 reels, 6 estáticos, 1 carrossel), no máximo 2 por dia, salvo a quarta 09/12. 7 lâminas 1080x1440, deslize para ver todas. Só as lâminas 3 e 6 são ilustradas (escada). DECISÕES PENDENTES (suas): (1) as frases entre aspas das lâminas 2, 4 e 5 ainda não foram conferidas no áudio; (2) nos fundos claros (lâminas 3 e 6) vai só a assinatura M.F., sem o logo MARCOS FIEL; (3) dourado escurecido #8A6F2C nos detalhes dos fundos claros; (4) as fotos das lâminas 2 e 5 vêm do acervo da Liberty; (5) pergunta da lâmina 6 e gancho da capa; (6) manter a escada nas 2 lâminas ou deixar só a lâmina 3."
   },
   {
    "id": "M9",
@@ -358,7 +387,7 @@
    "legenda": "Empresário cuida da empresa, da equipe e da família. A pergunta inclui você: qual plano de ação com data e horário você tem para o corpo (treino e sono), para a alma (emoções e relacionamentos) e para o espírito (a sua conexão com Deus)?\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Fé aplicada é o tema com melhor mediana (4 seguidores, alcance mediano 9,3 mil). Sábado tem o maior alcance mediano dos dias nos últimos 100 posts (4.211, n=13). Reel de fé com plano prático (\"Você está construindo uma vida ou apenas…\") entrou no top 15. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 6 (27 s, fé aplicada, +191 seguidores, 183.035 de alcance, taxa 21,4%). Este reel tem 36 s e traz um plano prático.",
    "alerta": "Corte L05_11 (130s), a partir de \"Eu quero confrontar você a ter plano de ação, nas três esferas\" até \"o seu resultado vai ser de excelência\", de 35 a 45s. Não incluir a frase anterior do corte, que é uma comparação.",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (36 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão. A trilha vem da biblioteca da Lider; sem comprovante de licença salvo, e em post orgânico a música pode ser a do Instagram.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (36 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
    "video": "m/M9.mp4",
    "poster": "m/M9_v1_M9_C_v1.jpg"
   },
@@ -480,36 +509,6 @@
    "nota": "O que está agendado só será trocado no agendador depois do seu Aprovar aqui; nada foi alterado até agora. Aprovar escolhe a opção marcada no cartão (A ou B). Sem CTA de comentário."
   },
   {
-   "id": "S2",
-   "data": "",
-   "hora": "Reserva",
-   "formato": "Estático",
-   "estilo": "A",
-   "corte": null,
-   "titulo": "Estático com foto do Marcos: Deus entrega a empresa a quem governa a si mesmo",
-   "capas": [
-    {
-     "v": "v2",
-     "src": "m/S2_v2_S2_v2.jpg",
-     "label": "Arte v2"
-    }
-   ],
-   "legenda": "Governar a si mesmo vem antes de governar uma equipe: o horário que você cumpre, a palavra que você sustenta, a emoção que você conduz. Escolha hoje um desses três pontos e defina o que muda a partir de amanhã.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
-   "motivo": "Base: nº 9 dos 2 anos, foto do Marcos no palco com frase de 2 linhas e a segunda em dourado (dom 18/01/2026 09:00): +6.999 seguidores, 1.705.135 de alcance, 34.230 interações. Esse padrão (foto dele + frase curta) aparece em 4 das 11 fotos do top 15 (nº 1, 5, 7, 9) e soma +24.012 seguidores. Quarta é o 2º dia em seguidores nas fotos (2.764 em 46 posts, atrás do domingo com 28.116 em 56) e 4 das 11 fotos do top saíram às 18:00 (nº 1, 7, 8, 13). Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "Foto real do acervo (Confronto 60, dia 2, IMG_6283), rosto original, sem luz roxa. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): foto IMG_9244 (a mesma da capa do reel C5 de sexta, opções v2 e v3): se este estático entrar, troco uma das duas. Dourado: a identidade usa #D1B062 e o post original mede #E0C36D; a decisão é sua.",
-   "ref": {
-    "titulo": "Sobrevivendo na bagunça? Deus não prospera...",
-    "follows": 6999,
-    "alcance": 1705135,
-    "saves": 2014,
-    "data": "18/01/2026",
-    "link": "https://www.instagram.com/p/DTpri9vET1s/",
-    "cover": "m/ref_S2.jpg"
-   },
-   "alerta": "RESERVA. Saiu da quarta 09/12 18:00 para a semana ficar com no máximo 2 posts por dia. Se você liberar 15 posts (3 na quarta), ele volta para 09/12 às 18:00.",
-   "secao": "Reserva"
-  },
-  {
    "id": "C4",
    "data": "",
    "hora": "Reserva",
@@ -536,7 +535,7 @@
    ],
    "legenda": "Encerramos a Imersão de Negócios com empresários e líderes [conferir após o evento: que decidiram o próximo passo da empresa]. A Liberty Mentoria existe para quem quer continuar nesse ambiente.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Sexta às 21:30 foi o horário do maior post da Liberty (+75, 12,4 mil de alcance, \"O foco nunca é o milagre\", 14/08). Marcos falando de negócio na Liberty: 3 reels somam 117 seguidores. Aviso: o +75 pesa na média de sexta da Liberty (7,0 por post); tratar como teste de horário, não como regra. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 3 (72 s, +1.795 seguidores).",
-   "alerta": "RESERVA. Saiu da sexta 11/12 21:30 porque não existe gravação e o carrossel ocupa o lugar (máximo 2 posts por dia). Se o Marcos gravar no Dia 2, este reel entra no lugar de outro card da reserva ou da semana seguinte.",
+   "alerta": "RESERVA. Saiu da sexta 11/12 21:30 porque não existe gravação e o carrossel ocupa o lugar . Se o Marcos gravar no Dia 2, este reel entra no lugar de outro card da reserva ou da semana seguinte.",
    "nota": "Colab com @libertymentoria (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Abrir com frase de identidade do empresário.",
    "secao": "Reserva",
    "video_em": "Depende da gravação do Marcos no Dia 2 da Imersão. Não existe gravação hoje."
