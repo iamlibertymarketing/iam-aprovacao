@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "marcos-2026-12-07",
-  "rev": "r3",
+  "rev": "r4",
   "conta": "@marcosfiel",
   "titulo": "Semana do Marcos",
   "periodo": "Seg 07/12 a Dom 13/12/2026",
@@ -19,7 +19,7 @@
    "Substituição do estático agendado de sáb 05/12 12:30": "Troca só da arte de um post já agendado. O agendado só será trocado no agendador depois do seu Aprovar. Não conta na barra de progresso.",
    "Reserva": "Só entram se alguma peça do plano cair ou se a gravação existir. Não contam na barra de progresso."
   },
-  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12: 8 reels, 6 estáticos (3 devocionais: S1, S3 e S4; mais S2, M10 e S5) e 1 carrossel. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. O reel C4 [GRAVAR] está na Reserva porque não existe gravação. Estáticos v2 (arte refeita pelo Design a partir do TOP 15) e carrossel novo da Layla; vídeos prontos em M3, M5, M9 e C5. M7 e C2 esperam o corte limpo da live. Decisões gerais que são suas: versículos na versão ARA; fundo cinza ou branco nos devocionais; dourado #D1B062 ou #E0C36D. Cartão verde de 06/12 (M0) e o M0b já foram decididos antes."
+  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12: 8 reels, 6 estáticos (3 devocionais: S1, S3 e S4; mais S2, M10 e S5) e 1 carrossel. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. O reel C4 [GRAVAR] está na Reserva porque não existe gravação. Estáticos v2 (arte refeita pelo Design a partir do TOP 15); os 3 devocionais (S1, S3, S4) estão na v3, com texto à esquerda, por decisão sua e carrossel novo da Layla; vídeos prontos em M3, M5, M9 e C5. M7 e C2 esperam o corte limpo da live. Decisões gerais que são suas: versículos na versão ARA; fundo cinza ou branco nos devocionais; dourado #D1B062 ou #E0C36D. Cartão verde de 06/12 (M0) e o M0b já foram decididos antes."
  },
  "feed": [],
  "items": [
@@ -52,14 +52,14 @@
    "titulo": "Estático devocional: entregue a agenda da semana a Deus",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/S1_v2_S1_v2.jpg",
-     "label": "Arte v2"
+     "v": "v3",
+     "src": "m/S1_v3_S1_v3.jpg",
+     "label": "Arte v3, texto à esquerda"
     }
    ],
    "legenda": "Antes da primeira reunião de hoje, reserve cinco minutos e escreva as três decisões mais importantes desta semana. Entregue cada uma a Deus em oração e volte a esta lista na sexta-feira.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 2 dos 2 anos, cartão de versículo \"A bênção do Senhor enriquece\" (dom 22/02/2026 08:15): +3.415 seguidores, 707.507 de alcance, 44.690 interações, taxa 6,3%. Mesma família: 7 das 11 fotos do top 15 são cartões de texto e versículo (nº 2, 8, 11, 12, 13, 14, 15) e somam +9.017 seguidores; 5 desses 7 saíram entre 07:30 e 10:39. Por isso segunda às 08:00. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo conferido para a ARA: Provérbios 3:6; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): (1) versículo na versão ARA: Provérbios 3:6 conferido com a ARA, falta o seu OK; (2) fundo cinza claro #EDECE8, como o post original, ou branco; (3) texto centralizado (o original é alinhado à esquerda e tem travessão, que não foi copiado).",
+   "nota": "DEVOCIONAL. Versículo conferido para a ARA: Provérbios 3:6; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): (1) versículo na versão ARA: Provérbios 3:6 conferido com a ARA, falta o seu OK; (2) fundo cinza claro #EDECE8, como o post original, ou branco; (3) texto à esquerda, como o original, por decisão sua de 02/12 (o travessão do original não foi copiado).",
    "ref": {
     "titulo": "Tem coisa que parece bênção",
     "follows": 3415,
@@ -287,14 +287,14 @@
    "titulo": "Estático devocional: entregue os planos ao Senhor",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/S3_v2_S3_v2.jpg",
-     "label": "Arte v2"
+     "v": "v3",
+     "src": "m/S3_v3_S3_v3.jpg",
+     "label": "Arte v3, texto à esquerda"
     }
    ],
    "legenda": "Escolha o plano mais importante da sua empresa para 2027, escreva o nome dele e o prazo em um papel e leve esse papel em oração hoje à noite. Se houver sócio ou líder de confiança, faça isso junto com ele.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 8 dos 2 anos, cartão claro de versículo com frases curtas e destaque (qua 28/01/2026 18:10): +1.922 seguidores, 451.964 de alcance, 19.888 interações, taxa 4,4%, 1.944 salvamentos. Cartões de versículo respondem por 7 das 11 fotos do top 15, e 4 das 11 saíram às 18:00 ou 18:10. Quinta tem 58 fotos e 1.786 seguidores nos 2 anos. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo para a ARA: Provérbios 16:3; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): (1) versículo na versão ARA: Provérbios 16:3 conferido com a ARA, falta o seu OK; (2) fundo cinza claro ou branco; (3) texto centralizado.",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Provérbios 16:3; a Lider confirma a versão antes de publicar. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): (1) versículo na versão ARA: Provérbios 16:3 conferido com a ARA, falta o seu OK; (2) fundo cinza claro ou branco; (3) texto à esquerda, por decisão sua de 02/12.",
    "ref": {
     "titulo": "Quando o foco é agradar pessoas",
     "follows": 1922,
@@ -401,19 +401,19 @@
    "titulo": "Estático devocional: a mente renovada decide diferente",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/S4_v2_S4_v2.jpg",
-     "label": "Arte v2, serifa"
+     "v": "v3",
+     "src": "m/S4_v3_S4_v3.jpg",
+     "label": "Arte v3, serifa, texto à esquerda"
     },
     {
-     "v": "v3",
-     "src": "m/S4_v3_S4_v2_alt_neuehaas.jpg",
-     "label": "Arte v2, Neue Haas"
+     "v": "v4",
+     "src": "m/S4_v4_S4_v3_alt_neuehaas.jpg",
+     "label": "Arte v3, Neue Haas, texto à esquerda"
     }
    ],
    "legenda": "Crença sobre dinheiro costuma ser herdada da família e repetida por anos. Escreva a sua em uma frase e, ao lado, a frase que a Palavra de Deus oferece para essa área. Revise o texto ao longo do fim de semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 11 dos 2 anos, cartão creme sobre pensamentos (qui 10/04/2025 10:00): +1.068 seguidores, 1.629.425 de alcance, 77.833 interações, 11.319 salvamentos, taxa 4,8%. Da mesma família, o nº 14 (sáb 29/03/2025 07:30) teve +824 e 2.205.740 de alcance. Horário: 18:00 para espaçar do reel das 08:15 no mesmo dia; as referências desta família saíram de manhã (07:30 a 10:39), então este horário é um teste. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo creme #FBF3E8 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): (1) versículo na versão ARA: Romanos 12:2; (2) fonte do texto: serifa (opção principal) ou Neue Haas (opção v3), porque o post original tem fonte diferente da Agatho; (3) fundo creme #FBF3E8, definido por você em 27/11.",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo creme #FBF3E8 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÕES PENDENTES (suas): (1) versículo na versão ARA: Romanos 12:2; (2) fonte do texto: serifa (opção 1, principal) ou Neue Haas (opção 2), porque o post original tem fonte diferente da Agatho; (3) fundo creme #FBF3E8, definido por você em 27/11. O texto está à esquerda, por decisão sua de 02/12.",
    "ref": {
     "titulo": "Faça um bom dia!",
     "follows": 1068,
