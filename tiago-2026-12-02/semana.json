@@ -1,10 +1,10 @@
 {
  "meta": {
   "slug": "tiago-2026-12-02",
-  "rev": "r1",
+  "rev": "r2",
   "conta": "@tiagofiel",
   "titulo": "Semana do Tiago",
-  "periodo": "Qua 02/12 a Ter 08/12/2026 (1 post por dia)",
+  "periodo": "Qua 02/12 a Ter 08/12/2026 (1 post por dia, sáb 05/12 fora)",
   "fuso": "Horário de Brasília",
   "estilos": {
    "N/A": "Tiago"
@@ -14,7 +14,7 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {},
-  "alerta": "Um único link para toda a semana do @tiagofiel: 7 posts, um por dia, modelados no top 15 da conta (vida real e fé, reel e carrossel, nada de foto de frase). Hoje e amanhã são sem gravação. [GRAVAR] depende de o Tiago gravar; [Tiago confirma] depende de fato, foto ou texto dele; cada cartão traz um Plano B publicável. Cada capa é uma arte v1 com foto real (só recorte), fontes e logo da conta; capas marcadas como quadro provisório mostram a arte da conta e serão trocadas pelo quadro da gravação."
+  "alerta": "REVISÃO 02/12 às 19h com as suas decisões. Cada cartão revisado volta como \"Aguardando decisão\" e traz em \"Alerta\" e \"Nota\" o que mudou. O sáb 05/12 (T4) saiu do link e foi para o arquivo. Os carrosséis agora deslizam (arraste, setas ou miniaturas) e o reel toca no próprio cartão. O cartão final, \"Roteiros para o Tiago gravar\", fica depois dos dias."
  },
  "feed": [],
  "items": [
@@ -22,31 +22,28 @@
    "id": "T1",
    "data": "2026-12-02",
    "hora": "20:30",
-   "formato": "Foto",
+   "formato": "Carrossel (6 lâminas)",
    "estilo": "N/A",
    "corte": null,
-   "titulo": "Foto real do Tiago: o propósito vem de Deus",
+   "titulo": "Carrossel: a Starbucks voltou a crescer",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/T1_v1_foto16.jpg",
-     "label": "Opção 1: camisa branca, sorriso"
-    },
-    {
-     "v": "v2",
-     "src": "m/T1_v2_foto28.jpg",
-     "label": "Opção 2: blazer claro, sério"
-    },
-    {
-     "v": "v3",
-     "src": "m/T1_v3_slide_01.jpg",
-     "label": "Plano B: carrossel pronto \"A Starbucks voltou a crescer\" (capa)"
+     "v": "v4",
+     "src": "m/T1_v4_T1_01.jpg",
+     "label": "Capa v4: título com hierarquia (referência da Nicole)"
     }
    ],
-   "legenda": "Eu posso construir empresas, equipes e resultados. O que dá direção a tudo isso é o propósito, e o propósito vem de Deus.\n\nAntes de abrir a agenda e as metas desta semana, vale parar e lembrar para quem eu levanto todos os dias. A empresa cresce a partir dessa resposta, e a família cresce junto com ela.\n\nGovernar a mente, a família e a empresa.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "legenda": "A Starbucks passou dois anos com as vendas em queda. Em setembro de 2024, Brian Niccol assumiu e lançou o “Back to Starbucks”: mais gente no balcão, cardápio mais enxuto, lojas renovadas e menos desconto.\n\nA margem caiu de 18% para 9,9%. Ele manteve o plano. Depois, o fluxo de clientes e as vendas voltaram a crescer (4%, 6,2% e 7,9%, na sequência divulgada no case de origem).\n\nO desconto ensina o cliente a voltar só na promoção. A operação o faz voltar pela experiência.\n\nIsso é modelo de negócio. Na Imersão de Negócios a gente fala das estações da empresa: o inverno aperta o caixa e, ao mesmo tempo, mostra o processo que precisa ser arrumado. É o “sacrifício temporário, recompensa para sempre”: abrir mão de um pedaço da margem, por um tempo, para proteger o que traz o cliente de volta.\n\nFé aplicada aos negócios.\nGovernar a mente, a família e a empresa.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Foto real do Tiago com o texto na legenda: o #3 do top 15 (27/09, \"Eu posso construir empresas...\") deu +15 seguidores com 10,3% de taxa e 1.420 de alcance, e o #5 (foto do batismo do filho) deu +8 com 9,4%. A foto de frase na arte foi 11 dos 15 piores posts, com 0 seguidor; aqui a arte é só o rosto. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "SEM GRAVAÇÃO. Hoje o horário é 20:30 (18:30 passa antes da decisão). [Tiago confirma] o texto em primeira pessoa e a foto. PLANO B publicável hoje: o carrossel já pronto \"A Starbucks voltou a crescer\" (6 lâminas), com a pergunta final da legenda retirada.",
-   "nota": "Arte: só a foto real do ensaio (recorte, sem tratamento no rosto) e sem frase sobre a imagem. CTA: sem CTA de comentário; o único CTA permitido é o link na bio e não há destino hoje. Linha opcional na legenda: uma frase pessoal [Tiago confirma]; sem ela a legenda já está completa."
+   "alerta": "REVISADO (v4). Mudou só a CAPA: o título agora tem hierarquia, como na referência que você enviou ao Tiago. Palavra-chave \"Starbucks\" enorme em serif preto, \"voltou a crescer\" em dourado itálico e a frase de apoio pequena. As outras 5 lâminas são as mesmas que você gostou. Deslize para ver todas.",
+   "nota": "Tudo em 1080x1440: a capa foi refeita e as lâminas 2 a 6 ganharam 90 px de extensão, sem cortar nada. Título embaixo, como nas referências do Tiago. Fontes New York do Tiago, dourado #DEB94A, logo TF oficial. A imagem é uma cena sem rosto. ATENÇÃO, FONTE: conferi no release da Starbucks (investor.starbucks.com, T3 do ano fiscal 2025): a margem operacional caiu 680 pontos-base para 9,9%, ou seja, de cerca de 16,7%, e não de 18% como diz a lâmina 3 e a legenda. As vendas comparáveis de +6,2% (T2/2026) e +7,9% (T3/2026) conferem. Sugestão: trocar \"18%\" por \"16,7%\" na lâmina 3 e na legenda, e conferir o \"4%\". Não troquei sem a sua decisão. A pergunta final da legenda foi retirada. CTA: sem CTA de comentário.",
+   "slides": [
+    "m/T1_s2.jpg",
+    "m/T1_s3.jpg",
+    "m/T1_s4.jpg",
+    "m/T1_s5.jpg",
+    "m/T1_s6.jpg"
+   ]
   },
   {
    "id": "T2",
@@ -58,20 +55,23 @@
    "titulo": "Carrossel: governar a mente, a família e a empresa",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/T2_v1_T2_v1.jpg",
-     "label": "Opção 1: blazer azul, sorriso"
-    },
-    {
      "v": "v2",
-     "src": "m/T2_v2_T2_v2.jpg",
-     "label": "Opção 2: blazer azul, camisa branca"
+     "src": "m/T2_v2_T2_01.jpg",
+     "label": "Capa v2: foto de palco, blazer azul"
     }
    ],
    "legenda": "Mente, família e empresa pedem decisões diferentes e um mesmo princípio: servir com propósito, e o propósito vem de Deus.\n\nQuando a mente está governada, a empresa recebe um líder claro. Quando a família está em ordem, o empresário decide com paz. Quando a empresa está organizada, ela sustenta as duas.\n\nEscolha uma decisão para cada área e coloque uma data nela. Governar começa pela primeira decisão.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Carrossel de história pessoal está no topo da conta: o #4 (\"Eu te amo\", 05/10) deu +30 seguidores, o maior da conta, com 8,6% de taxa, e o #2 (\"Quando a gente começou\", 26/08) deu +8 com 13,2%. Carrossel de teoria de negócio ficou no fundo; este fala de convicção, com a foto dele na capa. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "SEM GRAVAÇÃO. [Tiago confirma] a foto da capa e o texto. Lâminas: 1) capa com a foto e o título GOVERNAR A MENTE, A FAMÍLIA E A EMPRESA. 2) A mente governa o que você decide. 3) A família sustenta o que você constrói. 4) A empresa multiplica o que você entrega. 5) O propósito vem de Deus e ordena os três. 6) Escolha hoje uma decisão para cada área e dê a ela uma data. 7) Governar a mente, a família e a empresa. @tiagofiel.",
-   "nota": "Tom formal, sem gíria. A legenda não repete as lâminas. CTA: sem CTA de comentário; link na bio só se houver destino [a confirmar]."
+   "alerta": "REVISADO (v2). Trocamos as fotos: agora são 5 fotos de PALCO do Tiago, todas com rosto original, blazer azul ou camisa azul, em fundo azul ou claro, uma foto diferente em cada lâmina com lâminas brancas no meio. Deslize para ver as 7 lâminas.",
+   "nota": "Mudou: fotos de palco no lugar do ensaio, título da capa com hierarquia (Governar enorme, \"a mente, a família\" em itálico, \"e a empresa\" em dourado) e as 7 lâminas prontas (antes só a capa existia). Fotos do acervo Liberty/Tiago (agosto/2026). Tom formal. CTA: sem CTA de comentário.",
+   "slides": [
+    "m/T2_s2.jpg",
+    "m/T2_s3.jpg",
+    "m/T2_s4.jpg",
+    "m/T2_s5.jpg",
+    "m/T2_s6.jpg",
+    "m/T2_s7.jpg"
+   ]
   },
   {
    "id": "T3",
@@ -80,103 +80,48 @@
    "formato": "Reel",
    "estilo": "N/A",
    "corte": null,
-   "titulo": "[GRAVAR] Reel de vida real e princípio",
+   "titulo": "Reel: princípio antes da tática (com narração a fazer)",
    "capas": [
-    {
-     "v": "v1",
-     "src": "m/T3_v1_T3_v1.jpg",
-     "label": "Opção 1 (provisória)"
-    },
-    {
-     "v": "v2",
-     "src": "m/T3_v2_T3_v2.jpg",
-     "label": "Opção 2 (provisória)"
-    },
-    {
-     "v": "v3",
-     "src": "m/T3_v3_T3_v3.jpg",
-     "label": "Opção 3 (provisória)"
-    },
     {
      "v": "v4",
      "src": "m/T3_v4_tiagofiel_2026-12-02_principio-antes-da-tatica_v1_capa.jpg",
-     "label": "Plano B: reel animado pronto \"Princípio antes da tática\" (capa)"
+     "label": "Reel animado pronto (capa)"
     }
    ],
-   "legenda": "Governar a mente, a família e a empresa começa em casa, em uma decisão simples que se repete todos os dias. Na terça e na quarta, dias 8 e 9, eu sirvo empresários na Imersão de Negócios, em Americana/SP, ao lado do Marcos.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
-   "motivo": "Reel com cena real e emocional abre o top 15: o #1 (17/08, ele cantando com [a esposa, nome a confirmar]) deu +21 seguidores, 18s de retenção e 18,4% de taxa; o #11 (17/09) deu +5 com 15s. Os reels do top seguram 12s de mediana, contra 6s dos piores. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "[GRAVAR] selfie vertical pelo Tiago, 30 a 45s: 0 a 3s cena real, 3 a 25s o princípio que a cena mostra, 25 a 40s fecho. [Tiago confirma] a cena e qualquer fato de família. PLANO B publicável sem gravação: o reel animado pronto \"Princípio antes da tática\" (19s, frases do próprio Tiago, sem rosto) com a legenda: \"Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus. Faça um excelente dia.\"",
-   "nota": "Texto da capa do reel = o gancho escolhido. CTA: sem CTA de comentário; link na bio só se a inscrição da Imersão estiver aberta [a confirmar]. Gravar na quinta à noite ou na sexta de manhã."
-  },
-  {
-   "id": "T4",
-   "data": "2026-12-05",
-   "hora": "16:30",
-   "formato": "Reel",
-   "estilo": "N/A",
-   "corte": null,
-   "titulo": "[GRAVAR] Reel de fé vivida (teste da faixa da tarde)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/T4_v1_T4_v1.jpg",
-     "label": "Opção 1 (provisória)"
-    },
-    {
-     "v": "v2",
-     "src": "m/T4_v2_T4_v2.jpg",
-     "label": "Opção 2 (provisória)"
-    },
-    {
-     "v": "v3",
-     "src": "m/T4_v3_T4_v3.jpg",
-     "label": "Opção 3 (provisória)"
-    },
-    {
-     "v": "v4",
-     "src": "m/T4_v4_foto24.jpg",
-     "label": "Plano B: foto real, olhar editorial"
-    }
-   ],
-   "legenda": "O que eu aprendi servindo a Deus, à minha família e aos empresários que a IAM serve. Propósito vem de Deus, e a decisão do dia a dia mostra se a gente acredita nisso.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
-   "motivo": "Fé contada como experiência dele fica no topo: o #6 (\"Remove minha pedra\", 29/08) deu 13,7% de taxa, o #8 (Beit She'an, 22/08) deu +4, 16s de retenção e 10,8%. A faixa das 15h às 17h teve a melhor média de seguidores por post (5,75, em apenas 4 posts), então esta peça é um teste. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "[GRAVAR] selfie vertical pelo Tiago, 30 a 45s, com uma situação real em que a fé orientou uma decisão. [Tiago confirma] a situação e o versículo (versão ARA). PLANO B publicável sem gravação: a foto real (Retrato-24) com esta legenda: \"A fé que eu vivo se vê na decisão do dia a dia, em casa e na empresa. Propósito vem de Deus, e ele ordena o que eu priorizo na semana. Faça um excelente dia.\"",
-   "nota": "CTA: sem CTA de comentário; sem link. Aviso honesto: amostra de 4 posts na faixa da tarde."
+   "legenda": "Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "motivo": "Reel animado com frases do próprio Tiago. As gravações dele na íntegra (Tiago MG, agosto/2026) estão no Drive e o Eddie escolhe o trecho; nenhum áudio foi inventado.",
+   "alerta": "REVISADO. O vídeo agora toca aqui (é o reel animado \"Princípio antes da tática\", 19 s, sem voz). Toque em \"Ver vídeo\"; use \"Voltar à capa\" para sair. A versão com voz (narração ou trecho da íntegra do Tiago) ainda NÃO foi feita: a edição é do Eddie Cutz.",
+   "nota": "Mudou: o vídeo foi anexado (antes o cartão só tinha a capa e não havia o que assistir). Legenda: a do reel animado. O reel gravado pelo Tiago ficou como o Roteiro 2 (cartão \"Roteiros para o Tiago gravar\"). CTA: sem CTA de comentário.",
+   "video": "m/T3.mp4",
+   "roteiro": "NARRAÇÃO (para a voz do Tiago ou voz narrada):\n\"Preso só às táticas, você se perde rapidinho. Digital nada mais é que um meio. A verdadeira riqueza está em aprender a entender os outros. Antes da tática, o princípio. E o propósito vem de Deus.\"\n\nOrigem das frases: falas reais do Tiago (Frases do Tiago, 0:01, 0:13 e 0:17) e a regra da Linguagem IAM. A fala sobre \"riqueza\" é dele, mas riqueza para a IAM é dinheiro: decidir se mantém ou troca a frase.",
+   "poster": "m/T3_v4_tiagofiel_2026-12-02_principio-antes-da-tatica_v1_capa.jpg"
   },
   {
    "id": "T5",
    "data": "2026-12-06",
    "hora": "18:30",
-   "formato": "Carrossel (5 a 7 fotos)",
+   "formato": "Carrossel (6 lâminas)",
    "estilo": "N/A",
    "corte": null,
-   "titulo": "[Tiago confirma] Carrossel de história com fotos reais",
+   "titulo": "Carrossel: estratégico, tático e operacional",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/T5_v1_T5_v1.jpg",
-     "label": "Opção 1 (provisória)"
-    },
-    {
-     "v": "v2",
-     "src": "m/T5_v2_T5_v2.jpg",
-     "label": "Opção 2 (provisória)"
-    },
-    {
-     "v": "v3",
-     "src": "m/T5_v3_T5_v3.jpg",
-     "label": "Opção 3 (provisória)"
-    },
-    {
      "v": "v4",
-     "src": "m/T5_v4_slide_01.jpg",
-     "label": "Plano B: carrossel pronto \"Estratégico, tático e operacional\" (capa)"
+     "src": "m/T5_v4_T5_01.jpg",
+     "label": "Capa v4: o carrossel que você gostou"
     }
    ],
-   "legenda": "Texto de 4 a 6 linhas em primeira pessoa, com o que a história ensinou ao empresário. Fatos, datas e nomes: [Tiago confirma]. Sem repetir as lâminas.\n\nGovernar a mente, a família e a empresa.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "legenda": "Toda empresa se move em três níveis: o estratégico, o tático e o operacional.\n\nO estratégico responde para onde a empresa vai, e por quê. É o propósito e a direção de longo prazo.\n\nO tático transforma essa direção em metas, projetos, responsáveis e prazos.\n\nO operacional é a rotina: quem faz, quando e de que forma.\n\nOs três se sustentam juntos. Na Imersão a gente diz que o porquê sustenta o como. O dono governa quando consegue transitar pelos três, e não apenas apagar incêndio no dia a dia.\n\nFé aplicada aos negócios.\nGovernar a mente, a família e a empresa.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Carrossel de história pessoal e de bastidor está no topo: #4 (+30 seguidores, 8,6%), #2 (+8, 13,2%, 1.938 de alcance). Aviso: domingo teve só 1,4 seguidor por post em 12 posts; se a Lider preferir, passar para segunda 07/12 às 18:30, o melhor dia dele, mas essa vaga é do reel T6. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "[Tiago confirma] 5 a 7 fotos reais do arquivo dele e a história com as datas; sem isso a peça não sai. Fato de família e o nome da esposa só entram se ele confirmar. PLANO B publicável: o carrossel pronto \"Estratégico, tático e operacional\" (6 lâminas), trocando o travessão da legenda por vírgula e retirando a pergunta final.",
-   "nota": "Tom um pouco mais formal, sem gíria. CTA: sem CTA de comentário."
+   "alerta": "REVISADO. As lâminas agora aparecem e DESLIZAM: arraste para o lado, use as setas ou toque nas miniaturas. A arte é a v4 que você gostou (só ganhou 90 px de altura para o grid 1080x1440).",
+   "nota": "Mudou: o site (a v4 não mostrava as lâminas) e a altura (1080x1350 para 1080x1440, sem cortar nada). Legenda: travessão trocado por vírgula e pergunta final retirada. A foto do Tiago na capa é do acervo; rosto original. CTA: sem CTA de comentário.",
+   "slides": [
+    "m/T5_s2.jpg",
+    "m/T5_s3.jpg",
+    "m/T5_s4.jpg",
+    "m/T5_s5.jpg",
+    "m/T5_s6.jpg"
+   ]
   },
   {
    "id": "T6",
@@ -190,63 +135,73 @@
     {
      "v": "v1",
      "src": "m/T6_v1_T6_v1.jpg",
-     "label": "Opção 1 (provisória)"
-    },
-    {
-     "v": "v2",
-     "src": "m/T6_v2_T6_v2.jpg",
-     "label": "Opção 2 (provisória)"
-    },
-    {
-     "v": "v3",
-     "src": "m/T6_v3_T6_v3.jpg",
-     "label": "Opção 3 (provisória)"
-    },
-    {
-     "v": "v4",
-     "src": "m/T6_v4_foto10.jpg",
-     "label": "Plano B: foto real, sentado"
+     "label": "Quadro provisório (v1)"
     }
    ],
    "legenda": "Governar a mente, a família e a empresa. Amanhã começa a Imersão de Negócios, em Americana/SP, e eu sirvo empresários ao lado do Marcos.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Segunda é o melhor dia dele: 58 seguidores em 15 posts, vindos de 2 posts, o #1 (+21, reel) e o #4 (+30, carrossel). Reel com cena real é o formato de maior retenção (18s no #1). Aviso: o número da segunda vem de 2 posts. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "[GRAVAR] selfie vertical pelo Tiago, 30 a 45s, no domingo ou na segunda de manhã; [Tiago confirma] a cena real. PLANO B publicável sem gravação: a foto real (Retrato-10) com a legenda: \"Amanhã começa a Imersão de Negócios, em Americana/SP, no P7 Eventos, e eu sirvo empresários ao lado do Marcos. São dois dias, das 9h às 20h, com vendas, financeiro, cultura, liderança e marketing aplicados na empresa. Faça um excelente dia.\"",
-   "nota": "Se o Tiago não gravar, o Plano B entra no lugar. CTA: sem CTA de comentário; link na bio só se a inscrição estiver aberta [a confirmar]."
+   "alerta": "Você gostou desta ideia. Os 3 roteiros para enviar ao Tiago gravar estão no cartão \"Roteiros para o Tiago gravar\", logo abaixo da semana. O primeiro roteiro é este reel, da véspera da Imersão.",
+   "nota": "Mudou: roteiro do reel escrito (falas literais, onde gravar, roupa, duração). O vídeo só existe depois que o Tiago gravar. Plano B publicável: a foto real. CTA: sem CTA de comentário; link na bio só se a inscrição estiver aberta [a confirmar].",
+   "video_em": "Vídeo depende da gravação do Tiago (roteiros no cartão abaixo)"
   },
   {
    "id": "T7",
    "data": "2026-12-08",
    "hora": "18:30",
-   "formato": "Carrossel (5 a 7 fotos)",
+   "formato": "Carrossel (5 fotos)",
    "estilo": "N/A",
    "corte": null,
-   "titulo": "[Tiago confirma] Carrossel do palco: Dia 1 da Imersão de Negócios",
+   "titulo": "Carrossel de fotos: Dia 1 da Imersão de Negócios",
    "capas": [
     {
      "v": "v1",
-     "src": "m/T7_v1_T7_v1.jpg",
-     "label": "Opção 1 (provisória)"
-    },
-    {
-     "v": "v2",
-     "src": "m/T7_v2_T7_v2.jpg",
-     "label": "Opção 2 (provisória)"
-    },
-    {
-     "v": "v3",
-     "src": "m/T7_v3_T7_v3.jpg",
-     "label": "Opção 3 (provisória)"
-    },
-    {
-     "v": "v4",
-     "src": "m/T7_v4_foto36.jpg",
-     "label": "Plano B: foto real"
+     "src": "m/T7_v1_T7_01.jpg",
+     "label": "Capa v1: Dia 1, Imersão de Negócios"
     }
    ],
    "legenda": "Servir empresários no palco da Imersão de Negócios, ao lado do Marcos, é aplicar na prática o que a gente ensina. Estratégia certa gera crescimento, e o princípio sustenta a tática.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Negócio funciona quando nasce do palco: o carrossel do palco da Missão Governar (#12, 28/11) teve 16,2% de taxa, a segunda maior do top 15, e o reel da Imersão em colab com a Liberty (#9, 17/11) deu +4 com 10,3%. Carrossel de teoria de negócio sem palco ficou no fundo. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "alerta": "[Tiago confirma] as fotos reais do palco e da sala, que a equipe de captação entrega até 17:30 [captação confirma]; [Tiago confirma] a ideia dita no palco. PLANO B publicável: a foto real (Retrato-36) com a legenda: \"A Imersão de Negócios acontece hoje e amanhã, em Americana/SP, no P7 Eventos. Empresários e líderes aplicam vendas, financeiro, cultura, liderança e marketing na própria empresa. Faça um excelente dia.\"",
-   "nota": "Nada de IA nos rostos. CTA: sem CTA de comentário; link na bio só se a inscrição estiver aberta [a confirmar]."
+   "alerta": "Carrossel de fotos, como você pediu. As 5 fotos de palco são provisórias (acervo da Imersão anterior, rosto original). As fotos do Dia 1 chegam da captação e entram no lugar.",
+   "nota": "Lembrete: no dia 08/12 pedir à Nicole o link do evento [CAMPO_EVENTO]. Mudou: carrossel de fotos montado (capa e 4 lâminas só com foto). Nada de IA nos rostos. CTA: sem CTA de comentário; link na bio só se a inscrição estiver aberta [a confirmar].",
+   "slides": [
+    "m/T7_s2.jpg",
+    "m/T7_s3.jpg",
+    "m/T7_s4.jpg",
+    "m/T7_s5.jpg"
+   ]
+  },
+  {
+   "id": "RT",
+   "data": "2026-12-02",
+   "hora": "Roteiros",
+   "formato": "Carrossel (4 lâminas)",
+   "estilo": "N/A",
+   "corte": null,
+   "secao": "Material para o Tiago",
+   "titulo": "Roteiros para o Tiago gravar (3 reels)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/RT_v1_R_01.jpg",
+     "label": "Capa"
+    }
+   ],
+   "slides": [
+    "m/RT_s2.jpg",
+    "m/RT_s3.jpg",
+    "m/RT_s4.jpg"
+   ],
+   "anexos": [
+    {
+     "label": "Baixar os 3 roteiros completos (texto para enviar ao Tiago)",
+     "href": "m/roteiros-tiago-3-reels.md"
+    }
+   ],
+   "legenda": "Material interno, não é post. Aprovar significa: pode enviar os roteiros ao Tiago.",
+   "roteiro": "Pedido da Lider (02/12): três roteiros curtos para enviar ao Tiago. Tom formal para empresários, fé vivida. Cada fala abaixo é literal; o que está entre [colchetes] é a história real que só o Tiago pode contar (ele confirma antes de gravar). Nenhum número ou fato novo foi inventado.\n\nPara gravar os três: selfie vertical (9:16), câmera na altura dos olhos, luz de janela de frente para o rosto, fundo limpo (sala, escritório ou varanda), roupa azul ou branca, áudio limpo (fone com microfone ou gravar em lugar silencioso). Gravar cada plano em takes separados, com 1 segundo de silêncio antes e depois da fala. Terminar sempre com \"Faça um excelente dia.\"\n\nReel 1 · Véspera da Imersão de Negócios (vai ao ar em 07/12, segunda)\n\nTema: o Tiago na véspera, falando de propósito e de servir empresários em Americana/SP.\nDuração: 30 a 35 segundos.\nOnde gravar: escritório ou sala de casa, em pé ou sentado, sem pressa.\nRoupa: azul ou branca.\nGancho (0 a 3 s), olhando para a câmera: \"Amanhã começa a Imersão de Negócios, e antes disso eu preciso dizer uma coisa.\"\n\nPlano 1 (0 a 3 s): \"Amanhã começa a Imersão de Negócios, e antes disso eu preciso dizer uma coisa.\"\nPlano 2 (3 a 12 s): \"Antes de qualquer estratégia, eu me pergunto para quem eu levanto todos os dias. O propósito vem de Deus, e a empresa cresce a partir dessa resposta.\"\nPlano 3 (12 a 24 s): \"Em Americana, nós vamos servir empresários que querem governar a empresa com clareza. Eu estarei ao lado do Marcos, e levo para o palco o que eu vivo na minha casa e na minha empresa.\"\nPlano 4 (24 a 30 s): \"Se você é empresário, venha aplicar na sua empresa o que a gente ensina. O link está na bio.\" [só entra se a inscrição estiver aberta; a Lider confirma]\nPlano 5 (30 a 33 s): \"Faça um excelente dia.\"\n\nReel 2 · Vida real e princípio (vai ao ar em 04/12, sexta)\n\nTema: uma cena real da semana, em casa, que mostra um princípio que vale também para a empresa.\nDuração: 30 a 35 segundos.\nOnde gravar: na cozinha ou na sala de casa, ou no carro parado, com a luz de frente.\nRoupa: azul ou branca.\nGancho (0 a 3 s): \"Quem governa a casa governa a empresa.\"\n\nPlano 1 (0 a 3 s): \"Quem governa a casa governa a empresa.\"\nPlano 2 (3 a 12 s): \"Nesta semana, em casa, [cena real que o Tiago viveu, em uma ou duas frases]. Naquele momento eu vi qual princípio estava em jogo.\"\nPlano 3 (12 a 24 s): \"O princípio é este: [uma frase com o princípio que a cena mostrou]. Na empresa vale a mesma regra. O que você pratica em casa, a sua equipe enxerga no seu dia a dia.\"\nPlano 4 (24 a 30 s): \"Escolha hoje uma decisão simples, a mesma para a casa e para a empresa, e coloque uma data nela.\"\nPlano 5 (30 a 33 s): \"Faça um excelente dia.\"\n\nReel 3 · Fé vivida (vai ao ar quando a Lider definir a data)\n\nTema: uma decisão em que a fé orientou o Tiago na prática.\nDuração: 30 a 40 segundos.\nOnde gravar: ambiente calmo, de preferência onde ele costuma orar ou trabalhar; luz de frente.\nRoupa: azul ou branca.\nGancho (0 a 3 s): \"Esta semana a minha fé me pediu uma decisão.\"\n\nPlano 1 (0 a 3 s): \"Esta semana a minha fé me pediu uma decisão.\"\nPlano 2 (3 a 14 s): \"[A situação real, em primeira pessoa, em duas frases: o que estava em jogo e o que ele decidiu.]\"\nPlano 3 (14 a 27 s): \"Eu aprendi que o propósito vem de Deus, e a decisão do dia a dia mostra se eu acredito nisso. Quando eu decido com esse propósito, a família e a empresa caminham juntas.\"\nPlano 4 (27 a 35 s): \"Escolha hoje a decisão que você vem adiando e coloque uma data nela.\"\nPlano 5 (35 a 38 s): \"Faça um excelente dia.\"\n\nSe o Tiago citar um versículo, o texto e a referência precisam ser do mesmo versículo e ele confirma antes de gravar.",
+   "alerta": "Reel 1: véspera da Imersão. Reel 2: vida real e princípio. Reel 3: fé vivida. Cada roteiro tem gancho dos 3 primeiros segundos, falas literais por plano (cerca de 30 s), onde gravar, roupa azul ou branca e duração. O que está entre colchetes é a história real que só o Tiago conta.",
+   "motivo": "Pedido da Nicole em 02/12: roteiro de 3 reels para enviar ao Tiago gravar.",
+   "nota": "Tom formal para empresários, fé vivida, sem números ou fatos novos."
   }
  ]
 }
