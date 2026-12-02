@@ -46,7 +46,7 @@ Pedido da Lider (02/12): três roteiros curtos para enviar ao Tiago. Tom formal 
 
 - **Tema:** uma decisão em que a fé orientou o Tiago na prática.
 - **Duração:** 30 a 40 segundos.
-- **Onde gravar:** ambiente calmo, de preferência onde ele costuma orar ou trabalhar; luz de frente.
+- **Onde gravar:** ambiente calmo, de preferência onde ele costuma orar; luz de frente.
 - **Roupa:** azul ou branca.
 - **Gancho (0 a 3 s):** "Esta semana a minha fé me pediu uma decisão."
 

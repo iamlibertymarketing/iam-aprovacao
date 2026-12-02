@@ -80,21 +80,69 @@
    "formato": "Reel",
    "estilo": "N/A",
    "corte": null,
-   "titulo": "Reel: princípio antes da tática (com narração a fazer)",
+   "titulo": "Reel de sexta: escolha o vídeo (3 versões)",
    "capas": [
     {
-     "v": "v4",
-     "src": "m/T3_v4_tiagofiel_2026-12-02_principio-antes-da-tatica_v1_capa.jpg",
-     "label": "Reel animado pronto (capa)"
+     "v": "v1",
+     "src": "m/T3_v1_tiagofiel_2026-12-02_taticas-vao-mudar_v1_capa.jpg",
+     "label": "Táticas vão mudar (42 s, voz do Tiago)"
+    },
+    {
+     "v": "v2",
+     "src": "m/T3_v2_tiagofiel_2026-12-02_primeiro-a-dor_v1_capa.jpg",
+     "label": "Primeiro a dor (18 s, voz do Tiago)"
+    },
+    {
+     "v": "v3",
+     "src": "m/T3_v3_tiagofiel_2026-12-02_principio-antes-da-tatica_v1_capa.jpg",
+     "label": "Princípio antes da tática (19 s, animado, sem voz)"
     }
    ],
-   "legenda": "Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
-   "motivo": "Reel animado com frases do próprio Tiago. As gravações dele na íntegra (Tiago MG, agosto/2026) estão no Drive e o Eddie escolhe o trecho; nenhum áudio foi inventado.",
-   "alerta": "REVISADO. O vídeo agora toca aqui (é o reel animado \"Princípio antes da tática\", 19 s, sem voz). Toque em \"Ver vídeo\"; use \"Voltar à capa\" para sair. A versão com voz (narração ou trecho da íntegra do Tiago) ainda NÃO foi feita: a edição é do Eddie Cutz.",
-   "nota": "Mudou: o vídeo foi anexado (antes o cartão só tinha a capa e não havia o que assistir). Legenda: a do reel animado. O reel gravado pelo Tiago ficou como o Roteiro 2 (cartão \"Roteiros para o Tiago gravar\"). CTA: sem CTA de comentário.",
-   "video": "m/T3.mp4",
-   "roteiro": "NARRAÇÃO (para a voz do Tiago ou voz narrada):\n\"Preso só às táticas, você se perde rapidinho. Digital nada mais é que um meio. A verdadeira riqueza está em aprender a entender os outros. Antes da tática, o princípio. E o propósito vem de Deus.\"\n\nOrigem das frases: falas reais do Tiago (Frases do Tiago, 0:01, 0:13 e 0:17) e a regra da Linguagem IAM. A fala sobre \"riqueza\" é dele, mas riqueza para a IAM é dinheiro: decidir se mantém ou troca a frase.",
-   "poster": "m/T3_v4_tiagofiel_2026-12-02_principio-antes-da-tatica_v1_capa.jpg"
+   "legenda": "As táticas mudam com o tempo, e é importante se atualizar. O que sustenta o negócio quando as ferramentas mudam são os princípios, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "motivo": "HONESTO SOBRE ESTES CORTES: as câmeras principais (C0004, C0014, C0005, C0015) deram \"Quota exceeded\" no Drive, então o Eddie usou a Câmera 2 e a voz do master. Por isso o Tiago aparece de perfil e de costas, com muitos planos de plateia. Se a cota liberar em até 24 h, o Eddie refaz com o rosto de frente. A capa está marcada \"referência de capa pendente\" (ainda não existe referência de capa de reel do Tiago) e o texto está alinhado à esquerda. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar. Frase \"riqueza\": na palestra de agosto o Tiago diz \"A verdadeira riqueza está em aprender a entender os outros\", logo depois do trecho da dor do cliente. Para a IAM riqueza é dinheiro. Se essa frase aparecer na fala ou na legenda animada de algum corte, a decisão de manter ou cortar é da Nicole. O Eddie confirma se ela entrou em cada corte.",
+   "alerta": "REVISADO (r3). O Eddie entregou dois cortes com a voz do próprio Tiago, tirados da palestra da manhã de agosto: v1 \"Táticas vão mudar\" (42 s) e v2 \"Primeiro a dor\" (18 s). O reel animado ficou como v3. Escolha UMA versão para sexta (1 post por dia). Toque na versão, depois em \"Ver vídeo\"; \"Voltar à capa\" fecha o player. A v2 também está proposta para sábado.",
+   "nota": "Mudou: dois vídeos novos com a voz do Tiago, que resolvem o pedido \"pegar do Tiago, da íntegra\". Cada versão tem a sua legenda (rascunho meu, você pode editar). O roteiro de narração do reel animado foi mantido na v3. Versão com o rosto de frente: só se a cota do Drive liberar. CTA: sem CTA de comentário.",
+   "rev": "r3",
+   "videos": {
+    "v1": "m/T3_v1.mp4",
+    "v2": "m/T3_v2.mp4",
+    "v3": "m/T3_v3.mp4"
+   },
+   "legendas": {
+    "v1": "As táticas mudam com o tempo, e é importante se atualizar. O que sustenta o negócio quando as ferramentas mudam são os princípios, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+    "v2": "Antes de criar o produto, entenda a dor real de quem vai comprar. Quanto mais você entende de pessoas, mais impacto você gera na vida delas.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+    "v3": "Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe"
+   },
+   "roteiros": {
+    "v1": "Voz: o próprio Tiago, trecho da palestra da manhã (agosto/2026). Abre com a fala \"Você se perde com o teu negócio, você se perde com as tecnologias evoluindo\", com a headline TÁTICAS VÃO MUDAR nos 3 primeiros segundos. Depois vêm a definição, o cartão TÁTICAS x PRINCÍPIOS em tela cheia, a metáfora do barco, a velocidade e o cartão final com o logo. Nenhuma fala foi trocada, só cortados enchimento e retomadas.",
+    "v2": "Voz: o próprio Tiago, trecho da palestra da manhã (agosto/2026). Abre com a fala \"Você começa a criar produtos pensando na dor da pessoa, não em criar o produto para depois procurar a pessoa\", com a headline PRIMEIRO A DOR. DEPOIS O PRODUTO. nos 3 primeiros segundos. Fecha com o cartão do logo e @tiagofiel.",
+    "v3": "NARRAÇÃO (para a voz do Tiago ou voz narrada), mantida do cartão anterior:\n\"Preso só às táticas, você se perde rapidinho. Digital nada mais é que um meio. A verdadeira riqueza está em aprender a entender os outros. Antes da tática, o princípio. E o propósito vem de Deus.\"\n\nOrigem das frases: falas reais do Tiago e a regra da Linguagem IAM. Esta versão é animada e não tem voz."
+   }
+  },
+  {
+   "id": "T4P",
+   "data": "2026-12-05",
+   "hora": "16:30",
+   "formato": "Reel",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "titulo": "PROPOSTA: reel \"Primeiro a dor, depois o produto\" para sábado",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/T4P_v1_tiagofiel_2026-12-02_primeiro-a-dor_v1_capa.jpg",
+     "label": "Primeiro a dor (18 s, voz do Tiago)"
+    }
+   ],
+   "videos": {
+    "v1": "m/T4P_v1.mp4"
+   },
+   "legenda": "Antes de criar o produto, entenda a dor real de quem vai comprar. Quanto mais você entende de pessoas, mais impacto você gera na vida delas.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "roteiro": "Voz: o próprio Tiago, trecho da palestra da manhã (agosto/2026). Abre com \"Você começa a criar produtos pensando na dor da pessoa, não em criar o produto para depois procurar a pessoa\". Duração 18 s.",
+   "alerta": "PROPOSTA, AGUARDANDO DECISÃO DA NICOLE. Sábado 05/12 ficou sem post depois que o reel de fé vivida foi reprovado. Este corte do Eddie é uma reposição que não depende de o Tiago gravar. Se você aprovar este para sábado, o T3 de sexta fica com a v1 \"Táticas vão mudar\" ou com o reel animado. Se preferir outro vídeo, diga e o Eddie cria.",
+   "motivo": "HONESTO SOBRE ESTES CORTES: as câmeras principais (C0004, C0014, C0005, C0015) deram \"Quota exceeded\" no Drive, então o Eddie usou a Câmera 2 e a voz do master. Por isso o Tiago aparece de perfil e de costas, com muitos planos de plateia. Se a cota liberar em até 24 h, o Eddie refaz com o rosto de frente. A capa está marcada \"referência de capa pendente\" (ainda não existe referência de capa de reel do Tiago) e o texto está alinhado à esquerda. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar. Frase \"riqueza\": na palestra de agosto o Tiago diz \"A verdadeira riqueza está em aprender a entender os outros\", logo depois do trecho da dor do cliente. Para a IAM riqueza é dinheiro. Se essa frase aparecer na fala ou na legenda animada de algum corte, a decisão de manter ou cortar é da Nicole. O Eddie confirma se ela entrou em cada corte.",
+   "nota": "Honesto: Tiago de perfil, planos de plateia, capa com referência pendente, trilha sem comprovante de licença. Nada foi agendado. CTA: sem CTA de comentário."
   },
   {
    "id": "T5",
@@ -198,7 +246,7 @@
     }
    ],
    "legenda": "Material interno, não é post. Aprovar significa: pode enviar os roteiros ao Tiago.",
-   "roteiro": "Pedido da Lider (02/12): três roteiros curtos para enviar ao Tiago. Tom formal para empresários, fé vivida. Cada fala abaixo é literal; o que está entre [colchetes] é a história real que só o Tiago pode contar (ele confirma antes de gravar). Nenhum número ou fato novo foi inventado.\n\nPara gravar os três: selfie vertical (9:16), câmera na altura dos olhos, luz de janela de frente para o rosto, fundo limpo (sala, escritório ou varanda), roupa azul ou branca, áudio limpo (fone com microfone ou gravar em lugar silencioso). Gravar cada plano em takes separados, com 1 segundo de silêncio antes e depois da fala. Terminar sempre com \"Faça um excelente dia.\"\n\nReel 1 · Véspera da Imersão de Negócios (vai ao ar em 07/12, segunda)\n\nTema: o Tiago na véspera, falando de propósito e de servir empresários em Americana/SP.\nDuração: 30 a 35 segundos.\nOnde gravar: escritório ou sala de casa, em pé ou sentado, sem pressa.\nRoupa: azul ou branca.\nGancho (0 a 3 s), olhando para a câmera: \"Amanhã começa a Imersão de Negócios, e antes disso eu preciso dizer uma coisa.\"\n\nPlano 1 (0 a 3 s): \"Amanhã começa a Imersão de Negócios, e antes disso eu preciso dizer uma coisa.\"\nPlano 2 (3 a 12 s): \"Antes de qualquer estratégia, eu me pergunto para quem eu levanto todos os dias. O propósito vem de Deus, e a empresa cresce a partir dessa resposta.\"\nPlano 3 (12 a 24 s): \"Em Americana, nós vamos servir empresários que querem governar a empresa com clareza. Eu estarei ao lado do Marcos, e levo para o palco o que eu vivo na minha casa e na minha empresa.\"\nPlano 4 (24 a 30 s): \"Se você é empresário, venha aplicar na sua empresa o que a gente ensina. O link está na bio.\" [só entra se a inscrição estiver aberta; a Lider confirma]\nPlano 5 (30 a 33 s): \"Faça um excelente dia.\"\n\nReel 2 · Vida real e princípio (vai ao ar em 04/12, sexta)\n\nTema: uma cena real da semana, em casa, que mostra um princípio que vale também para a empresa.\nDuração: 30 a 35 segundos.\nOnde gravar: na cozinha ou na sala de casa, ou no carro parado, com a luz de frente.\nRoupa: azul ou branca.\nGancho (0 a 3 s): \"Quem governa a casa governa a empresa.\"\n\nPlano 1 (0 a 3 s): \"Quem governa a casa governa a empresa.\"\nPlano 2 (3 a 12 s): \"Nesta semana, em casa, [cena real que o Tiago viveu, em uma ou duas frases]. Naquele momento eu vi qual princípio estava em jogo.\"\nPlano 3 (12 a 24 s): \"O princípio é este: [uma frase com o princípio que a cena mostrou]. Na empresa vale a mesma regra. O que você pratica em casa, a sua equipe enxerga no seu dia a dia.\"\nPlano 4 (24 a 30 s): \"Escolha hoje uma decisão simples, a mesma para a casa e para a empresa, e coloque uma data nela.\"\nPlano 5 (30 a 33 s): \"Faça um excelente dia.\"\n\nReel 3 · Fé vivida (vai ao ar quando a Lider definir a data)\n\nTema: uma decisão em que a fé orientou o Tiago na prática.\nDuração: 30 a 40 segundos.\nOnde gravar: ambiente calmo, de preferência onde ele costuma orar ou trabalhar; luz de frente.\nRoupa: azul ou branca.\nGancho (0 a 3 s): \"Esta semana a minha fé me pediu uma decisão.\"\n\nPlano 1 (0 a 3 s): \"Esta semana a minha fé me pediu uma decisão.\"\nPlano 2 (3 a 14 s): \"[A situação real, em primeira pessoa, em duas frases: o que estava em jogo e o que ele decidiu.]\"\nPlano 3 (14 a 27 s): \"Eu aprendi que o propósito vem de Deus, e a decisão do dia a dia mostra se eu acredito nisso. Quando eu decido com esse propósito, a família e a empresa caminham juntas.\"\nPlano 4 (27 a 35 s): \"Escolha hoje a decisão que você vem adiando e coloque uma data nela.\"\nPlano 5 (35 a 38 s): \"Faça um excelente dia.\"\n\nSe o Tiago citar um versículo, o texto e a referência precisam ser do mesmo versículo e ele confirma antes de gravar.",
+   "roteiro": "Pedido da Lider (02/12): três roteiros curtos para enviar ao Tiago. Tom formal para empresários, fé vivida. Cada fala abaixo é literal; o que está entre [colchetes] é a história real que só o Tiago pode contar (ele confirma antes de gravar). Nenhum número ou fato novo foi inventado.\n\nPara gravar os três: selfie vertical (9:16), câmera na altura dos olhos, luz de janela de frente para o rosto, fundo limpo (sala, escritório ou varanda), roupa azul ou branca, áudio limpo (fone com microfone ou gravar em lugar silencioso). Gravar cada plano em takes separados, com 1 segundo de silêncio antes e depois da fala. Terminar sempre com \"Faça um excelente dia.\"\n\nReel 1 · Véspera da Imersão de Negócios (vai ao ar em 07/12, segunda)\n\nTema: o Tiago na véspera, falando de propósito e de servir empresários em Americana/SP.\nDuração: 30 a 35 segundos.\nOnde gravar: escritório ou sala de casa, em pé ou sentado, sem pressa.\nRoupa: azul ou branca.\nGancho (0 a 3 s), olhando para a câmera: \"Amanhã começa a Imersão de Negócios, e antes disso eu preciso dizer uma coisa.\"\n\nPlano 1 (0 a 3 s): \"Amanhã começa a Imersão de Negócios, e antes disso eu preciso dizer uma coisa.\"\nPlano 2 (3 a 12 s): \"Antes de qualquer estratégia, eu me pergunto para quem eu levanto todos os dias. O propósito vem de Deus, e a empresa cresce a partir dessa resposta.\"\nPlano 3 (12 a 24 s): \"Em Americana, nós vamos servir empresários que querem governar a empresa com clareza. Eu estarei ao lado do Marcos, e levo para o palco o que eu vivo na minha casa e na minha empresa.\"\nPlano 4 (24 a 30 s): \"Se você é empresário, venha aplicar na sua empresa o que a gente ensina. O link está na bio.\" [só entra se a inscrição estiver aberta; a Lider confirma]\nPlano 5 (30 a 33 s): \"Faça um excelente dia.\"\n\nReel 2 · Vida real e princípio (vai ao ar em 04/12, sexta)\n\nTema: uma cena real da semana, em casa, que mostra um princípio que vale também para a empresa.\nDuração: 30 a 35 segundos.\nOnde gravar: na cozinha ou na sala de casa, ou no carro parado, com a luz de frente.\nRoupa: azul ou branca.\nGancho (0 a 3 s): \"Quem governa a casa governa a empresa.\"\n\nPlano 1 (0 a 3 s): \"Quem governa a casa governa a empresa.\"\nPlano 2 (3 a 12 s): \"Nesta semana, em casa, [cena real que o Tiago viveu, em uma ou duas frases]. Naquele momento eu vi qual princípio estava em jogo.\"\nPlano 3 (12 a 24 s): \"O princípio é este: [uma frase com o princípio que a cena mostrou]. Na empresa vale a mesma regra. O que você pratica em casa, a sua equipe enxerga no seu dia a dia.\"\nPlano 4 (24 a 30 s): \"Escolha hoje uma decisão simples, a mesma para a casa e para a empresa, e coloque uma data nela.\"\nPlano 5 (30 a 33 s): \"Faça um excelente dia.\"\n\nReel 3 · Fé vivida (vai ao ar quando a Lider definir a data)\n\nTema: uma decisão em que a fé orientou o Tiago na prática.\nDuração: 30 a 40 segundos.\nOnde gravar: ambiente calmo, de preferência onde ele costuma orar; luz de frente.\nRoupa: azul ou branca.\nGancho (0 a 3 s): \"Esta semana a minha fé me pediu uma decisão.\"\n\nPlano 1 (0 a 3 s): \"Esta semana a minha fé me pediu uma decisão.\"\nPlano 2 (3 a 14 s): \"[A situação real, em primeira pessoa, em duas frases: o que estava em jogo e o que ele decidiu.]\"\nPlano 3 (14 a 27 s): \"Eu aprendi que o propósito vem de Deus, e a decisão do dia a dia mostra se eu acredito nisso. Quando eu decido com esse propósito, a família e a empresa caminham juntas.\"\nPlano 4 (27 a 35 s): \"Escolha hoje a decisão que você vem adiando e coloque uma data nela.\"\nPlano 5 (35 a 38 s): \"Faça um excelente dia.\"\n\nSe o Tiago citar um versículo, o texto e a referência precisam ser do mesmo versículo e ele confirma antes de gravar.",
    "alerta": "Reel 1: véspera da Imersão. Reel 2: vida real e princípio. Reel 3: fé vivida. Cada roteiro tem gancho dos 3 primeiros segundos, falas literais por plano (cerca de 30 s), onde gravar, roupa azul ou branca e duração. O que está entre colchetes é a história real que só o Tiago conta.",
    "motivo": "Pedido da Nicole em 02/12: roteiro de 3 reels para enviar ao Tiago gravar.",
    "nota": "Tom formal para empresários, fé vivida, sem números ou fatos novos."
