@@ -107,7 +107,7 @@
    "formato": "Reel",
    "estilo": "A",
    "corte": "L04_29",
-   "lock": "Agendado",
+   "lock": "Removido do agendamento (Opção A)",
    "titulo": "As escolhas comprovam",
    "video": "m/p02.mp4",
    "capas": [
@@ -123,22 +123,18 @@
   },
   {
    "id": "s_preco",
-   "data": "2026-12-03",
+   "data": "2026-12-04",
    "hora": "12:30",
    "formato": "Estático",
    "estilo": "C",
    "corte": null,
+   "lock": "Aprovado · aguardando agendamento",
    "titulo": "Cada decisão cobra um preço",
    "capas": [
     {
      "v": "v1",
      "src": "m/s_preco_v1_s_preco_v1.jpg",
      "label": "Opção 1: \"Cada decisão cobra um preço\""
-    },
-    {
-     "v": "v2",
-     "src": "m/s_preco_v2_s_preco_v2.jpg",
-     "label": "Opção 2: \"Os dois caminhos custam\""
     }
    ],
    "legenda": "Ficar onde está tem um custo. Mudar também tem. A pergunta que o empresário faz é outra: qual desses preços aproxima você da vida que Deus chamou você a viver?\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -183,7 +179,7 @@
    "formato": "Reel",
    "estilo": "C",
    "corte": "L05_12",
-   "lock": "Agendado",
+   "lock": "Removido do agendamento (Opção A)",
    "titulo": "O mais te leva para o melhor",
    "video": "m/p04.mp4",
    "capas": [
@@ -200,22 +196,18 @@
   },
   {
    "id": "s_bencao",
-   "data": "2026-12-04",
-   "hora": "12:30",
+   "data": "2026-12-02",
+   "hora": "17:30",
    "formato": "Estático",
    "estilo": "B",
    "corte": null,
+   "lock": "Aprovado · aguardando agendamento",
    "titulo": "O que vem de Deus traz paz",
    "capas": [
     {
      "v": "v1",
-     "src": "m/s_bencao_v1_s_bencao_v1.jpg",
-     "label": "Opção 1: João 14:27"
-    },
-    {
-     "v": "v2",
-     "src": "m/s_bencao_v2_s_bencao_v2.jpg",
-     "label": "Opção 2: Tiago 1:17"
+     "src": "m/s_bencao_v1_s_bencao_branco.jpg",
+     "label": "Fundo branco, texto centralizado (ajustado, João 14:27)"
     }
    ],
    "legenda": "Antes de atravessar uma porta na empresa ou em casa, olhe para a paz. O que vem de Deus sustenta o que você já construiu e não desordena a sua casa.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -259,7 +251,7 @@
    "formato": "Reel",
    "estilo": "B",
    "corte": "L02_17",
-   "lock": "Agendado",
+   "lock": "Removido do agendamento (Opção A)",
    "titulo": "Defina o inegociável",
    "video": "m/p06.mp4",
    "capas": [
@@ -281,17 +273,13 @@
    "formato": "Estático",
    "estilo": "C",
    "corte": null,
+   "lock": "Aprovado · aguardando agendamento",
    "titulo": "O trabalho ganha direção",
    "capas": [
     {
      "v": "v1",
      "src": "m/s_foco_v1_s_foco_v1.jpg",
      "label": "Opção 1: \"Quando o coração está em Deus\""
-    },
-    {
-     "v": "v2",
-     "src": "m/s_foco_v2_s_foco_v2.jpg",
-     "label": "Opção 2: \"O propósito dá sentido\""
     }
    ],
    "legenda": "Servir a Deus dá propósito até à tarefa simples do dia. Esse é um bom critério para avaliar onde você está colocando a sua energia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
@@ -389,10 +377,11 @@
   {
    "id": "c2",
    "data": "2026-12-07",
-   "hora": "08:00",
+   "hora": "12:30",
    "formato": "Carrossel",
    "estilo": "B",
    "corte": null,
+   "lock": "Aprovado · aguardando agendamento",
    "titulo": "O ambiente forma a sua visão",
    "capas": [
     {
