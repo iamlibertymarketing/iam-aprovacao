@@ -1,0 +1,44 @@
+{
+ "meta": {
+  "slug": "liberty-L07-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria",
+  "titulo": "Aprovação L07",
+  "periodo": "Stories D-5 · 05/12",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "A": "Foto do Marcos",
+   "B": "Fundo claro, texto centralizado",
+   "C": "Imagem do tema, sem rosto",
+   "N/A": "Sem capa"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "L07",
+   "data": "2026-12-05",
+   "hora": "09:00 e 18:00",
+   "formato": "Stories",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Contagem regressiva D-5",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/L07_v1_L07_q1.jpg",
+     "label": "Quadro 1"
+    }
+   ],
+   "slides": [
+    "m/L07_s2.jpg",
+    "m/L07_s3.jpg"
+   ],
+   "legenda": "Stories não têm legenda. Texto dos quadros ao lado; último quadro: figurinha de link para a página da aula (único pedido).",
+   "motivo": "Sem dado (Insights de stories não exportados). Serve de lembrete e de entrada de inscrição pelo link.",
+   "nota": "Pessoa: nenhuma nos quadros (exceto foto real do Marcos no L11). Data e hora da aula: [DATA_AULA] e [HORA_AULA]; padrão 10/12. Sem enquete, caixa de pergunta nem pedido de engajamento."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "slug": "liberty-L06-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria",
+  "titulo": "Aprovação L06",
+  "periodo": "Estático · 10/12 [HORA_AULA] menos 2 h",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "A": "Foto do Marcos",
+   "B": "Fundo claro, texto centralizado",
+   "C": "Imagem do tema, sem rosto",
+   "N/A": "Sem capa"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "L06",
+   "data": "2026-12-10",
+   "hora": "[HORA_AULA] menos 2 h",
+   "formato": "Estático",
+   "estilo": "B",
+   "corte": null,
+   "titulo": "Lembrete do dia da aula",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/L06_v1_L06_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/L06_v2_L06_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/L06_v3_L06_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "A aula gratuita começa hoje, no YouTube. Marcos Fiel, empresário há 26 anos, conduz o plano em três pilares: Direção, Prioridade e Execução.\n\nInscrição gratuita, vagas limitadas. Clique no link da bio.\n\nFaça um excelente dia.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
+   "motivo": "Lembrete de dia de evento: sem dado de Insights para este caso (sem aula anterior da conta). Mantido por regra de contagem regressiva; o estático é leve e a data muda se a aula for 07/12.",
+   "nota": "Pessoa: Marcos Fiel (foto real, sem alteração, a escolher pelo Designer fora das já usadas). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 10/12 às [HORA_AULA] menos 2 h. Padrão DATA_AULA=10/12; se a aula for 07/12 às 9h: Seg 07/12, 2 h antes das 9h (07:00). Copy base: C01. Objetivo: Convite (presença no dia)."
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "slug": "liberty-L04-2026-12-03",
+  "rev": "r1",
+  "conta": "@libertymentoria (collab com @marcosfiel, a confirmar pela Lider)",
+  "titulo": "Aprovação L04",
+  "periodo": "Reel · 08/12 18:30",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "A": "Foto do Marcos",
+   "B": "Fundo claro, texto centralizado",
+   "C": "Imagem do tema, sem rosto",
+   "N/A": "Sem capa"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "L04",
+   "data": "2026-12-08",
+   "hora": "18:30",
+   "formato": "Reel",
+   "estilo": "A",
+   "corte": null,
+   "titulo": "Execução: o plano precisa sair do papel",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/L04_v1_L04_v1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/L04_v2_L04_v2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/L04_v3_L04_v3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Execução é o terceiro pilar da aula gratuita Planejamento Estratégico 2027, conduzida por Marcos Fiel em [DATA_AULA] às [HORA_AULA], no YouTube. Um plano só gera resultado quando vira rotina da equipe.\n\nInscrição gratuita, vagas limitadas. Clique no link da bio.\n\nFaça um excelente dia.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
+   "motivo": "Reel: 53 posts da conta, 252 dos 301 seguidores (4,8 por post), contra foto 0,8 e carrossel 1,3 por post (Insights, 100 posts de 24/06 a 19/11/2026). Top 15: 11 reels, retenção mediana de 14 s contra 7,5 s no bottom 15. Horário 18:30: o #1 (+39) e o #2 foram às 18:30. Radar da Analista (02/12): @helio.tatsuo, 47,6x a mediana, pergunta em texto no topo sobre 2027, resposta direta em uma câmera; é de outra conta e só parente do formato (pergunta em texto nos 3 primeiros segundos).",
+   "nota": "Pessoa: Marcos Fiel (rosto real do vídeo; capa com foto real, sem alteração). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 08/12 às 18:30. Padrão DATA_AULA=10/12; se a aula for 07/12 às 9h: Sáb 05/12 18:30 (se a aula for 07/12 às 9h). Copy base: C09. Objetivo: Convite (inscrição na aula). Vídeo: L05_17 (57 s) (corte do Marcos, fala literal da transcrição). Atenção: A fala do arquivo L05_17 refere-se à \"quinta decisão\" de uma série de lives; o corte deve começar em \"A quinta decisão é a decisão de ser executor\" e não pode prometer na legenda as \"5 decisões\"."
+  }
+ ]
+}

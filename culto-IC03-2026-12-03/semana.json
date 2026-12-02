@@ -1,0 +1,50 @@
+{
+ "meta": {
+  "slug": "culto-IC03-2026-12-03",
+  "rev": "r1",
+  "conta": "IAM CONTROL (conta a definir)",
+  "titulo": "Aprovação IC03",
+  "periodo": "Reel · 08/12 20:30",
+  "fuso": "Horário de Brasília",
+  "estilos": {
+   "A": "Foto do Marcos",
+   "B": "Fundo claro, texto centralizado",
+   "C": "Imagem do tema, sem rosto",
+   "N/A": "Sem capa"
+  },
+  "aviso": "Aprovação de tema, pessoa, texto da capa, legenda e CTA, antes da arte. Nada é agendado sem o seu Aprovar.",
+  "legenda_capas": ""
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "IC03",
+   "data": "2026-12-08",
+   "hora": "20:30",
+   "formato": "Reel",
+   "estilo": "C",
+   "corte": null,
+   "titulo": "Reel de montagem do culto",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/IC03_v1_IC03_c1.jpg",
+     "label": "Opção 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/IC03_v2_IC03_c2.jpg",
+     "label": "Opção 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/IC03_v3_IC03_c3.jpg",
+     "label": "Opção 3"
+    }
+   ],
+   "legenda": "Montagem de 6 a 8 planos curtos (2 a 3 s), música da biblioteca do Instagram, pouca locução, 25 a 35 s, texto de gratidão na tela. Legenda: \"Empresários se reuniram no culto de agradecimento de fim de ano para agradecer a Deus por 2026. [CAMPO_FRASE_DA_ORGANIZACAO_SOBRE_O_ANO]. Cada pessoa que aparece autorizou o uso da imagem.\n\nFaça um excelente dia.\"",
+   "motivo": "Radar da Analista (02/12): @dr.josesilvaoficial, 2,4 mi views, 3,4x a mediana, círculo de oração de empresários, só música; @amandabrossmann_, 802,3 mil views, 6,4x; são de outras contas, de set/2026, e só parentes do formato. Reel de pessoa real é o formato que mais traz seguidor na Liberty (252 de 301). Culto de fim de ano: sem dado.",
+   "nota": "Pessoa: só rostos autorizados; Libertys presentes. CTA: nenhum (valor sem convite). Conta: [CONTA_IC]. Se os arquivos chegarem depois de seg 07/12 22:00, publicar qua 09/12 12:30."
+  }
+ ]
+}
