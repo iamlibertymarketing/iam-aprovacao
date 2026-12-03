@@ -19,7 +19,7 @@
    "Substituição do estático agendado de sáb 05/12 12:30": "Troca só da arte de um post já agendado. Texto A aprovado pela Nicole em 02/12; a arte nova já está no Agendador. Não conta na barra de progresso.",
    "Versões novas propostas dos reels já agendados (M0 e M0b)": "O vídeo destes dois reels já está agendado na versão antiga. Aqui está a versão nova de cada um. O agendado só troca depois do seu Aprovar. Não contam na barra de progresso."
   },
-  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12 (contando o M0b, que está na seção de versões novas). Atualizado em 02/12 depois das suas decisões das 21:48. Aprovados e sem mudança: S1, S2, S3, CAR1 e M10. Em ajuste, com a nota em cada cartão: C1 (legenda já reescrita), M5, C2, C5, M9, M0 e M0b (vídeo, com o Eddie) e S5 (foto do Marcos, com a Layla). Reprovados e refeitos como peça nova: M3 e M7 (vídeo, Eddie) e S4, que virou o S4n (estático de frase com grifo, arte em produção com a Layla). O C4 da reserva saiu do link. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. Capas B em branco #FFFFFF. Nada será agendado antes da sua aprovação dos quatro links."
+  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12 (contando o M0b, que está na seção de versões novas). Atualizado em 02/12 depois das suas decisões das 21:48. Aprovados e sem mudança: S1, S2, S3, CAR1 e M10. Em ajuste, com a nota em cada cartão: C1 (legenda já reescrita), M5, C2, C5, M9, M0 e M0b (vídeo, com o Eddie) e S5 (foto do Marcos, arte v6 pronta). Reprovados e refeitos como peça nova: M3 e M7 (vídeo, Eddie) e S4, que virou o S4n (estático de frase com foto do Marcos, arte v6 pronta). O C4 da reserva saiu do link. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. Capas B em branco #FFFFFF nos devocionais. Nada será agendado antes da sua aprovação dos quatro links."
  },
  "feed": [],
  "items": [
@@ -313,30 +313,30 @@
    "data": "2026-12-12",
    "hora": "18:00",
    "formato": "Estático",
-   "estilo": "B",
+   "estilo": "A",
    "corte": null,
-   "titulo": "Estático de frase com grifo: \"Igual te mantém do jeito que você está\"",
+   "titulo": "Estático de frase com foto do Marcos: \"Igual te mantém do jeito que você está\"",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/S4n_v1_S4n_provisorio.jpg",
-     "label": "Quadro provisório (arte em produção)"
+     "v": "v6",
+     "src": "m/S4n_v6_S4n_v6.jpg",
+     "label": "Arte v6, foto do Marcos com caixas azuis"
     }
    ],
    "legenda": "Toda empresa tem uma rotina que ninguém mais questiona: a reunião de sempre, o processo de sempre, a decisão de sempre.\n\nEscolha uma delas e mude um detalhe a partir de segunda-feira, mesmo que o novo traga um pouco de desconforto.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
-   "motivo": "Base: nº 13 dos 2 anos, frase curta em fundo branco, texto à esquerda e grifo na palavra-chave (seg 20/04/2026 18:00): alcance 524.310, 52.446 interações, taxa 10,0% (a mediana do top 15 é 5,1%), 1.489 salvamentos, 1.075 compartilhamentos, +191 seguidores. Formato diferente dos devocionais S1 e S3 (sem versículo, uma frase). Sábado 18:00 repete o horário da referência. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), top15.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "PEÇA NOVA no lugar do S4, reprovado pela Nicole em 02/12 21:48 (\"Muito estático de devocional seguido\"; o S4 devocional da mente renovada, Romanos 12:2, fica só como histórico no relatório). TEXTO DA ARTE (exato), bloco 1: \"Igual te mantém do jeito que você está.\" Bloco 2: \"Diferente é o que faz você crescer.\" com grifo dourado só em \"Diferente\". Frase do Marcos no vídeo \"Por que fazer algo novo é o segredo para o sucesso\" (YouTube, 09/01/2025, aos 3:20: \"Igual me mantém do jeito que eu estou. Diferente é o que me faz crescer.\"), só trocando \"me\" e \"eu\" por \"te\" e \"você\"; a Stella confere no vídeo antes de publicar. Capa B em branco #FFFFFF, navy #001037, wordmark MARCOS FIEL, 1080x1440; sem foto (os vizinhos no feed são o reel M9, capa C, e o M10, capa A, então B é o único que não repete). Sem CTA de comentário. Aviso: o ganho de seguidores da referência é modesto (+191) e o alcance pode ter tido impulsionamento (o export não separa pago de orgânico); esta peça mira alcance e salvamento, e é o teste do formato de frase única. A referência é uma captura do app Notas; a arte nova copia o layout sem a interface do app. Briefing da Layla: /workspace/equipe-nf/ciclo/2026-12-07-marcos-tiago/briefings/S4n.md.",
+   "motivo": "Base: nº 7 dos 2 anos, foto do Marcos no palco com a frase em 2 caixas azuis (seg 25/05/2026 18:00): alcance 234.810, 35.536 interações, taxa 15,1%, 532 salvamentos, 240 compartilhamentos, +224 seguidores. Formato diferente dos devocionais S1 e S3 (sem versículo, uma frase). Sábado 18:00 repete o horário da referência. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), top15.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
+   "nota": "PEÇA NOVA no lugar do S4, reprovado pela Nicole em 02/12 21:48 (\"Muito estático de devocional seguido\"; o S4 devocional da mente renovada, Romanos 12:2, fica só como histórico no relatório). TEXTO DA ARTE (exato), caixa 1: \"Igual te mantém do jeito que você está.\" Caixa 2: \"Diferente é o que faz você crescer.\" Frase do Marcos no vídeo \"Por que fazer algo novo é o segredo para o sucesso\" (YouTube, 09/01/2025, aos 3:20: \"Igual me mantém do jeito que eu estou. Diferente é o que me faz crescer.\"), só trocando \"me\" e \"eu\" por \"te\" e \"você\". Foto real do acervo (Confronto 60, dia 2, IMG_6334, terno claro), rosto original, sem retoque, diferente das fotos das outras peças da semana; 1080x1440. Sem CTA de comentário. Aviso: o alcance dos posts grandes pode ter tido impulsionamento (o export não separa pago de orgânico); o ganho de seguidores da referência é modesto (+224), então esta peça mira alcance e salvamento e é o teste do formato de frase única. O texto da referência nº 7 não foi copiado. Briefing: /workspace/equipe-nf/ciclo/2026-12-07-marcos-tiago/briefings/S4n.md; gate: gate/S4n-g2-v6.md.",
    "ref": {
-    "alcance": 524310,
+    "alcance": 234810,
     "cover": "m/ref_S4n.jpg",
-    "data": "20/04/2026",
-    "follows": 191,
-    "link": "https://www.instagram.com/p/DXXihm7ERsR/",
-    "saves": 1489,
-    "titulo": "Vencer o medo"
+    "data": "25/05/2026",
+    "follows": 224,
+    "link": "https://www.instagram.com/p/DYxqULGEbmA/",
+    "saves": 532,
+    "titulo": "Quando você era pequeno"
    },
-   "alerta": "ARTE EM PRODUÇÃO (Layla). O quadro abaixo é provisório e só mostra o texto; a arte final chega depois e substitui o quadro. Decisão sua: aprovar o texto e a legenda agora e a arte quando chegar, ou esperar a arte.",
-   "rev": "r9"
+   "alerta": "Falta conferir a fala no vídeo original antes de publicar. Arte v6 pronta (Layla). O estilo mudou de B (branco, sem foto) para A (foto do Marcos com caixas azuis) por decisão da Stella em 02/12 22:03, para dar variedade; isso repete o estilo do M10 de domingo 08:00.",
+   "rev": "r10"
   },
   {
    "id": "M10",
@@ -373,19 +373,19 @@
    "data": "2026-12-13",
    "hora": "18:00",
    "formato": "Estático",
-   "estilo": "C",
+   "estilo": "A",
    "corte": null,
-   "titulo": "Estático com imagem do tema: empresa em ordem sustenta famílias",
+   "titulo": "Estático com foto do Marcos: empresa em ordem sustenta famílias",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/S5_v2_S5_v2.jpg",
-     "label": "Arte v2"
+     "v": "v6",
+     "src": "m/S5_v6_S5_v6.jpg",
+     "label": "Arte v6, foto do Marcos"
     }
    ],
    "legenda": "Organização de processos, contas e prazos serve às pessoas que dependem da empresa: a equipe, os fornecedores e a família de cada um. Escolha uma área desorganizada da sua empresa e defina quem responde por ela a partir de segunda-feira.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 5 dos 2 anos, frase em 2 linhas sobre governo e ordem, segunda linha em dourado (dom 01/02/2026 10:00): +230 seguidores, 113.375 de alcance, 14.553 interações, taxa 12,8%. Domingo é o dia das fotos: 56 posts somam 28.116 seguidores, 76,8% dos 36.613 de todas as fotos, e 4 das 11 fotos do top 15 saíram num domingo (nº 1, 2, 5, 9). Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "Imagem do tema do acervo da conta (mesa e caderno), sem rosto. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: estilo C, imagem do tema sem pessoa, como teste (nenhum estático do top 15 usa estilo C; sem pessoa o ganho de seguidor tende a ser menor), e dourado #D1B062. Aviso: a imagem é gerada, sem rosto, e foi ampliada 1,5x.",
+   "nota": "Foto real do acervo (Confronto 60, dia 3, IMG_7708, colete IAM), rosto original, recorte 3:4 do original sem retoque no rosto, sem luz roxa. Sem CTA de comentário. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). Histórico: a v2 era estilo C, imagem do tema sem pessoa (teste decidido em 02/12); em 02/12 21:48 a Nicole pediu a foto do Marcos.",
    "ref": {
     "titulo": "Onde falta governo, sobra cansaço",
     "follows": 230,
@@ -395,8 +395,8 @@
     "link": "https://www.instagram.com/p/DUN1ikegMy7/",
     "cover": "m/ref_S5.jpg"
    },
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: colocar foto do Marcos; versão nova (arte v5) em produção (Layla). A arte abaixo é a versão anterior, sem pessoa. Atenção: com foto, a capa passa a ser estilo A, igual ao M10 de domingo 08:00; o rodízio será conferido na arte nova. DIFERENÇA DA REFERÊNCIA: o nº 5 usa a foto do Marcos (estilo A). Aqui entra a imagem do tema (estilo C) porque o estático de domingo às 08:00 já é estilo A e a rotação não repete estilo em posts seguidos. Nenhum estático do top 15 usa o estilo C, então este é um teste, decidido pela Nicole 02/12.",
-   "rev": "r9"
+   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12 (colocar foto do Marcos): aplicado na arte v6 (Layla), modelo nº 5 do TOP 15. Foto solo: não há foto do Marcos com a família no banco; mesma família visual do S2 e do M10, mantido porque a Nicole pediu foto do Marcos. Capa estilo A, o mesmo do M10 de domingo 08:00 (foto em sequência: S4n sábado 18:00, M10 domingo 08:00 e S5 domingo 18:00).",
+   "rev": "r10"
   },
   {
    "id": "SFOCO",
