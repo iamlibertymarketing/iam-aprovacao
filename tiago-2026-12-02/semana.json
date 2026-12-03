@@ -1,6 +1,6 @@
 {
  "meta": {
-  "alerta": "REVISÃO 02/12 às 22h com as suas decisões das 21:52. Os 5 reprovados voltam como PEÇAS NOVAS (T2n, T5n, T7n, T1n e o cartão de roteiros), cada uma com tema, estilo e hook diferentes. ARTE EM PRODUÇÃO: os quadros são provisórios (texto exato; arte final da Layla). T3 e T4P seguem com a nota do seu ajuste (reel animado com voz, versão nova em produção). T6 não mudou. O T1n saiu de 02/12 (horário já passou) para qua 09/12 18:30.",
+  "alerta": "REVISÃO 03/12 (horário de Brasília), com as suas decisões das 21:52 de 02/12. Os 5 reprovados voltam como PEÇAS NOVAS (T2n, T5n, T7n, T1n e o cartão de roteiros), cada uma com tema, estilo e hook diferentes; as artes finais já estão nos cartões. T3 e T4P já estão neste link com a versão animada com voz que você pediu (T3, 27,7 s, sexta 04/12 18:30; T4P, 18,6 s, sábado 05/12 16:30). T6 não mudou ([GRAVAR]). O T1n saiu de 02/12 (horário já passou) para qua 09/12 18:30. Nada será agendado antes da sua aprovação dos quatro links.",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
   "conta": "@tiagofiel",
   "estilos": {
@@ -9,7 +9,7 @@
   "fuso": "Horário de Brasília",
   "legenda_capas": "",
   "periodo": "Qua 02/12 a Qua 09/12/2026 (1 post por dia, sáb 05/12 reel T4P)",
-  "rev": "r2",
+  "rev": "r3",
   "rotulo": "Aguardando decisão",
   "secoes": {},
   "sem_faixa": true,
@@ -19,12 +19,12 @@
  "feed": [],
  "items": [
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE EM PRODUÇÃO: os quadros abaixo são provisórios, com o TEXTO EXATO de cada lâmina para você aprovar a copy; a arte final vem da Layla (prazo qui 03/12 12:00). Estilo desta peça: NAVY COM PALAVRA SERIFADA GIGANTE, sem foto (ref-idv-tiago_1, estático 1, levado para carrossel). Arte da Layla até qui 03/12 às 12h para caber nas 18:30. Se não chegar, o post sai do dia e eu aviso a Nicole.",
+   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v6, 1080x1440), conferida contra a referência: fonte, cor e posição medidas. Estilo desta peça: NAVY COM PALAVRA SERIFADA GIGANTE, sem foto (ref-idv-tiago_1, estático 1, levado para carrossel).",
    "capas": [
     {
      "v": "v1",
      "src": "m/T2n_v1_T2n_01.jpg",
-     "label": "Capa (quadro provisório, ARTE EM PRODUÇÃO)"
+     "label": "Capa"
     }
    ],
    "corte": null,
@@ -33,7 +33,7 @@
    "formato": "Carrossel (5 lâminas)",
    "hora": "18:30",
    "id": "T2n",
-   "legenda": "Eu falo muito com os líderes e com quem deseja liderar: o próximo nível chega para quem olha para as duas colunas da empresa. Uma é a das pessoas, da cultura e do propósito. A outra é a dos números, do processo e da estrutura que sustenta o resto.\n\nPergunte-se qual das duas você mais evita e comece por ela.\n\nFé aplicada aos negócios.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "legenda": "Conversando com líderes, percebo que cada um tem um lado em que se sente mais à vontade. Um domina o relacionamento e a cultura, o outro domina o caixa e o processo. A empresa precisa dos dois lados funcionando juntos.\n\nQual lado você mais adia? Escolha uma decisão parada nele e resolva até sexta.\n\nFé aplicada aos negócios.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Modelo: carrossel #13 do top 15 do @tiagofiel, \"Quando penso em glorificar\" (14/10, fé vivida): alcance 326, 41 interações, taxa 12,6%, +1 seguidor (insights.csv). A taxa mediana do top 15 é 10,3%, contra 7,7% da conta toda. Aviso honesto: n=1, alcance pequeno e só +1 seguidor. Foto de frase sem rosto e sem história foi 11 dos 15 piores posts (0 seguidor), por isso a capa é uma pergunta e o miolo ensina em vez de repetir uma frase solta. Quinta: 1,1 seguidor por post em 9 posts, taxa mediana 7,1%.",
    "nota": "Substitui T2 (carrossel \"governar a mente, a família e a empresa\", reprovado). Tema: fé e negócio: propósito e estrutura (humanas e exatas). Hook: pergunta direta ao empresário. Premissa: o Tiago diz \"você é filho, filha do Criador\" no palco; como a mensagem é dele, ele só confirma o texto antes de publicar. Sem versículo, para não haver risco de texto e referência de versículos diferentes. Fonte da copy: Sessão da manhã do Tiago (transcrição, Segundo Cérebro): /tmp/sc-rot/01 Fontes/Palestras/Transcrições/Sessão da manhã do Tiago — transcrição.md · trecho \"Negócio e propósito: humanas e exatas\" (00:57:06 a 00:58:36) e \"Primeiro pilar\" (líderes precisam ser bons nas duas coisas). CTA: sem CTA de comentário.",
    "rev": "r1",
@@ -46,17 +46,12 @@
    "titulo": "Carrossel: você é de humanas ou de exatas? (negócio e propósito)"
   },
   {
-   "alerta": "Ajuste pedido pela Nicole: reel animado com voz; versão nova em produção. Versão animada com voz (a \"Princípio antes da tática\"), pedida ao Eddie; a v1 com a voz do Tiago continua no card só como referência até a nova chegar. REVISADO (r5, 02/12 20h15). O reel animado \"Princípio antes da tática\" foi refeito pelo Eddie sem a frase de riqueza (agora 15,8 s). Sexta tem duas opções: v1 \"Táticas vão mudar\" (42 s, voz do Tiago) e v3 \"Princípio antes da tática\" (15,8 s, animado). Escolha UMA (1 post por dia). Toque na versão, depois em Ver vídeo; Voltar à capa fecha o player. O corte \"Primeiro a dor\" está no sábado, cartão logo abaixo.",
+   "alerta": "AJUSTE APLICADO. Você pediu o reel animado com voz; a versão nova já está neste cartão (27,7 s, \"Princípio antes da tática\"). Não há mais duas opções neste cartão: a v1 com a voz do palco (\"Táticas vão mudar\") e a v3 animada sem voz saíram do link. Sexta 04/12 às 18:30, 1 post no dia. O corte \"Primeiro a dor\" está no sábado, cartão logo abaixo. Ouça o áudio. Ressalva leve: o clique de efeito que acompanhava \"Vocês,\" por volta de 11,7 s continua e agora cai na entrada de \"Existe a diferença de\".",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/T3_v1_tiagofiel_2026-12-02_taticas-vao-mudar_v1_capa.jpg",
-     "label": "Táticas vão mudar (42 s, voz do Tiago)"
-    },
-    {
-     "v": "v3",
-     "src": "m/T3_v3_tiagofiel_2026-12-02_principio-antes-da-tatica_v2_capa.jpg",
-     "label": "Princípio antes da tática (15,8 s, animado, sem voz)"
+     "v": "v5",
+     "src": "m/T3_v5_tiagofiel_2026-12-04_principio-antes-da-tatica-voz_v5_capa.jpg",
+     "label": "Princípio antes da tática (27,7 s, animado com voz)"
     }
    ],
    "corte": null,
@@ -65,31 +60,22 @@
    "formato": "Reel",
    "hora": "18:30",
    "id": "T3",
-   "legenda": "As táticas mudam com o tempo, e é importante se atualizar. O que sustenta o negócio quando as ferramentas mudam são os princípios, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
-   "legendas": {
-    "v1": "As táticas mudam com o tempo, e é importante se atualizar. O que sustenta o negócio quando as ferramentas mudam são os princípios, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
-    "v3": "Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe"
-   },
-   "motivo": "HONESTO SOBRE ESTES CORTES: as câmeras principais (C0004, C0014, C0005, C0015) deram \"Quota exceeded\" no Drive, então o Eddie usou a Câmera 2 e a voz do master. Por isso o Tiago aparece de perfil e de costas, com muitos planos de plateia. Se a cota liberar em até 24 h, o Eddie refaz com o rosto de frente. A capa está marcada \"referência de capa pendente\" (ainda não existe referência de capa de reel do Tiago) e o texto está alinhado à esquerda. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar. Número: reel do @tiagofiel dá 2,2 seguidores por post, contra 1,0 da foto (Insights 13/08 a 28/11/2026, 86 posts, 141 seguidores). Os 5 melhores posts, todos de vida real, somam 82 dos 141; este corte é de palestra, não de vida real, e entra por decisão sua.",
-   "nota": "Ajuste pedido pela Nicole: reel animado com voz; versão nova em produção. Mudou em 02/12 20h15: a v2 \"Primeiro a dor\" saiu da sexta e foi para o sábado. Frase de riqueza removida (Nicole 02/12). Cada versão tem a sua legenda (rascunho meu, você pode editar). O roteiro de narração do reel animado foi mantido na v3, sem a frase (a v3 nova tem 15,8 s). Versão com o rosto de frente: só se a cota do Drive liberar. CTA: sem CTA de comentário.",
-   "rev": "r6",
-   "roteiros": {
-    "v1": "Voz: o próprio Tiago, trecho da palestra da manhã (agosto/2026). Abre com a fala \"Você se perde com o teu negócio, você se perde com as tecnologias evoluindo\", com a headline TÁTICAS VÃO MUDAR nos 3 primeiros segundos. Depois vêm a definição, o cartão TÁTICAS x PRINCÍPIOS em tela cheia, a metáfora do barco, a velocidade e o cartão final com o logo. Nenhuma fala foi trocada, só cortados enchimento e retomadas.",
-    "v3": "NARRAÇÃO (para a voz do Tiago ou voz narrada), mantida do cartão anterior:\n\"Preso só às táticas, você se perde rapidinho. Digital nada mais é que um meio. Antes da tática, o princípio. E o propósito vem de Deus.\"\n\nOrigem das frases: falas reais do Tiago e a regra da Linguagem IAM. Esta versão é animada e não tem voz."
-   },
-   "titulo": "Reel de sexta: escolha o vídeo (2 versões)",
-   "videos": {
-    "v1": "m/T3_v1.mp4",
-    "v3": "m/T3_v3.mp4"
-   }
+   "legenda": "Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "motivo": "Número: reel do @tiagofiel dá 2,2 seguidores por post, contra 1,0 da foto (Insights 13/08 a 28/11/2026, 86 posts, 141 seguidores). Os 5 melhores posts, todos de vida real, somam 82 dos 141; este corte é animado a partir da palestra, não de vida real, e entra por decisão sua. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar.",
+   "nota": "VÍDEO PRONTO (27,7 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. A legenda é a desta versão (princípio antes da tática). CTA: sem CTA de comentário. Frase de riqueza removida (você pediu em 02/12). A trilha vem da biblioteca e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar.",
+   "rev": "r7",
+   "titulo": "Reel de sexta: princípio antes da tática",
+   "video": "m/T3.mp4",
+   "roteiro": "Versão animada com voz, pedida em 02/12. Duração 27,7 s. O bloco que começava com \"Vocês,\" foi apagado; agora começa com \"Existe a diferença de\", junto da fala. Origem das frases: falas reais do Tiago e a regra da Linguagem IAM.",
+   "poster": "m/T3_v5_tiagofiel_2026-12-04_principio-antes-da-tatica-voz_v5_capa.jpg"
   },
   {
-   "alerta": "Ajuste pedido pela Nicole: reel animado com voz; versão nova em produção. O corte atual (Tiago de perfil, 18 s) fica como referência até a versão animada chegar. Escolhido pela Nicole (02/12); falta ela apertar Aprovar neste cartão. Sábado 05/12 ficou sem post depois que o reel de fé vivida foi reprovado; este corte do Eddie (18 s, voz do próprio Tiago) cobre o dia e não depende de o Tiago gravar.",
+   "alerta": "AJUSTE APLICADO. Você pediu o reel animado com voz; a versão nova já está neste cartão (18,6 s). O corte antigo (Tiago de perfil, 18 s) saiu do link. Escolhido por você em 02/12; falta apertar Aprovar neste cartão. Sábado 05/12 às 16:30. Ouça o áudio.",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/T4P_v1_tiagofiel_2026-12-02_primeiro-a-dor_v1_capa.jpg",
-     "label": "Primeiro a dor (18 s, voz do Tiago)"
+     "v": "v4",
+     "src": "m/T4P_v4_tiagofiel_2026-12-05_primeiro-a-dor-voz_v4_capa.jpg",
+     "label": "Primeiro a dor (18,6 s, animado com voz)"
     }
    ],
    "corte": null,
@@ -99,22 +85,21 @@
    "hora": "16:30",
    "id": "T4P",
    "legenda": "Antes de criar o produto, entenda a dor real de quem vai comprar. Quanto mais você entende de pessoas, mais impacto você gera na vida delas.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
-   "motivo": "HONESTO SOBRE ESTES CORTES: as câmeras principais (C0004, C0014, C0005, C0015) deram \"Quota exceeded\" no Drive, então o Eddie usou a Câmera 2 e a voz do master. Por isso o Tiago aparece de perfil e de costas, com muitos planos de plateia. Se a cota liberar em até 24 h, o Eddie refaz com o rosto de frente. A capa está marcada \"referência de capa pendente\" (ainda não existe referência de capa de reel do Tiago) e o texto está alinhado à esquerda. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar. Frase de riqueza: conferi e ela não aparece neste corte (a fala termina em \"eu vou impactar tanta gente\", aos 16 s). Nada a tirar aqui. Número: reel do @tiagofiel dá 2,2 seguidores por post, contra 1,0 da foto (Insights 13/08 a 28/11/2026, 86 posts, 141 seguidores). Os 5 melhores posts, todos de vida real, somam 82 dos 141; este corte é de palestra, não de vida real, e entra por decisão sua.",
-   "nota": "Ajuste pedido pela Nicole: reel animado com voz; versão nova em produção. Escolha de conteúdo aprovada pela Nicole em 02/12 (\"sim, publicar\"); a aprovação final é o botão neste cartão. Honesto: Tiago de perfil, planos de plateia, capa com referência pendente, trilha sem comprovante de licença. Nada foi agendado. CTA: sem CTA de comentário.",
-   "rev": "r5",
-   "roteiro": "Voz: o próprio Tiago, trecho da palestra da manhã (agosto/2026). Abre com \"Você começa a criar produtos pensando na dor da pessoa, não em criar o produto para depois procurar a pessoa\". Duração 18 s.",
+   "motivo": "Número: reel do @tiagofiel dá 2,2 seguidores por post, contra 1,0 da foto (Insights 13/08 a 28/11/2026, 86 posts, 141 seguidores). Os 5 melhores posts, todos de vida real, somam 82 dos 141; este corte é animado a partir da palestra, não de vida real, e entra por decisão sua. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar. Frase de riqueza: conferi e ela não aparece neste corte (a fala termina em \"eu vou impactar tanta gente\"). Nada a tirar aqui.",
+   "nota": "VÍDEO PRONTO (18,6 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. Escolha de conteúdo aprovada por você em 02/12 (\"sim, publicar\"); a aprovação final é o botão neste cartão. Nada foi agendado. CTA: sem CTA de comentário. A trilha vem da biblioteca e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Frase de riqueza: conferi e ela não aparece neste corte.",
+   "rev": "r6",
+   "roteiro": "Versão animada com voz, pedida em 02/12. Abre a partir da fala do Tiago: \"Você começa a criar produtos pensando na dor da pessoa, não em criar o produto para depois procurar a pessoa\". Duração 18,6 s.",
    "titulo": "Sábado: reel \"Primeiro a dor, depois o produto\"",
-   "videos": {
-    "v1": "m/T4P_v1.mp4"
-   }
+   "video": "m/T4P.mp4",
+   "poster": "m/T4P_v4_tiagofiel_2026-12-05_primeiro-a-dor-voz_v4_capa.jpg"
   },
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE EM PRODUÇÃO: os quadros abaixo são provisórios, com o TEXTO EXATO de cada lâmina para você aprovar a copy; a arte final vem da Layla (prazo sex 04/12 18:00). Estilo desta peça: CAPA COM FOTO DE PALCO + LÂMINAS BRANCAS + 1 LÂMINA DE FOTO (carrossel B da Nicole). Arte da Layla até sex 04/12 às 18h.",
+   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v5, 1080x1440), conferida contra o carrossel B: fonte, cor, posição e rosto original medidos. Estilo desta peça: CAPA COM FOTO DE PALCO + LÂMINAS BRANCAS + 1 LÂMINA DE FOTO (carrossel B da Nicole). Fotos do acervo de agosto/2026 (provisórias). Duas dúvidas para você: o texto das lâminas brancas em navy #2A3451 (como o B4 e o B5) ou preto #000000 (como o B2); e a pílula da capa em degradê dourado (como o A1) ou dourado chapado (como o B1).",
    "capas": [
     {
      "v": "v1",
      "src": "m/T5n_v1_T5n_01.jpg",
-     "label": "Capa (quadro provisório, ARTE EM PRODUÇÃO)"
+     "label": "Capa"
     }
    ],
    "corte": null,
@@ -158,12 +143,12 @@
    "video_em": "Vídeo depende da gravação do Tiago (roteiros no cartão abaixo)"
   },
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE EM PRODUÇÃO: os quadros abaixo são provisórios, com o TEXTO EXATO de cada lâmina para você aprovar a copy; a arte final vem da Layla (prazo seg 07/12 12:00). Estilo desta peça: FOTO COM FAIXA NAVY CRUZANDO A IMAGEM (ref-idv-tiago_1, estático 2), uma foto diferente por lâmina. Arte da Layla até seg 07/12 às 12h. Opcional: fotos do Dia 1 até ter 08/12 às 15h.",
+   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v6, 1080x1440), conferida contra a referência: fonte, cor, posição e rosto original medidos. Estilo desta peça: FOTO COM FAIXA NAVY CRUZANDO A IMAGEM (ref-idv-tiago_1, estático 2), uma foto diferente por lâmina. Fotos do acervo de agosto/2026 (provisórias); se a captação enviar fotos do Dia 1 até ter 08/12 às 15h, a Layla troca. ATENÇÃO, decisão sua sobre o horário: a capa diz \"Hoje começa a Imersão de Negócios\", mas o post está marcado para 08/12 às 18:30, quando o dia 1 (9h às 20h) já está nas últimas horas. Recomendo mover para 08/12 de manhã, ou trocar a capa para \"Hoje tem a Imersão de Negócios\".",
    "capas": [
     {
      "v": "v1",
      "src": "m/T7n_v1_T7n_01.jpg",
-     "label": "Capa (quadro provisório, ARTE EM PRODUÇÃO)"
+     "label": "Capa"
     }
    ],
    "corte": null,
@@ -172,7 +157,7 @@
    "formato": "Carrossel (6 lâminas)",
    "hora": "18:30",
    "id": "T7n",
-   "legenda": "Hoje abrimos a Imersão de Negócios no P7 Eventos, em Americana, com empresários e líderes que vieram governar a própria empresa. Amanhã tem o segundo dia, das 9h às 20h.\n\nServir quem constrói empresa com princípio e método é o motivo de estarmos aqui, ao lado do Marcos e do time da IAM.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "legenda": "Parar a operação para olhar o negócio de cima é raro na rotina de quem empreende. Quando o dono enxerga a empresa de fora, decide com mais clareza o que mudar primeiro.\n\nServir quem constrói empresa com princípio e método é o motivo de estarmos juntos nestes dias.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Modelo: carrossel #12 do top 15, palco da Missão Governar (taxa 16,2%, 476 de alcance) e reel #9, colab Imersão de Negócios com a Liberty (17/11): alcance 741, 76 interações, taxa 10,3%, +4 seguidores. Aviso honesto: terça dá 0,9 seguidor por post (13 posts, taxa mediana 8,1%). Carrossel que explica evento informa quem já está na sala; o ganho de seguidor esperado é baixo, o valor é prova e autoridade no dia do evento. Fotos de palco do acervo de agosto/2026 são provisórias.",
    "nota": "Substitui T7 (carrossel de 5 fotos do Dia 1 da Imersão de Negócios, reprovado). Tema: evento: o que a Imersão de Negócios entrega, por fase. Hook: anúncio do dia, com número de fases. Premissa: a peça pode ser feita agora, sem esperar as fotos do evento. Se a captação enviar fotos do Dia 1 até 08/12 às 15h, a Layla troca as 6 fotos (rosto original). Se não enviar, sai com as fotos do acervo e a legenda continua verdadeira. Sem preço, sem número de vidas impactadas (as fontes divergem) e sem link de inscrição (a Nicole ainda vai providenciar os links dos eventos). Fonte da copy: Apresentação oficial da Imersão de Negócios: /workspace/imersao-de-negocios-apresentacao.pdf (páginas 3 a 8: \"dividida em 4 fases\", Fundação, Construção, Geração de receita, Organização e escala) e /workspace/imersao-de-negocios-briefing.md. Datas e local: 08 e 09/12/2026, 9h às 20h, P7 Eventos, Americana/SP (confirmado pela Nicole em 02/12). CTA: sem CTA de comentário.",
    "rev": "r1",
@@ -186,12 +171,12 @@
    "titulo": "Carrossel: Imersão de Negócios, as quatro fases (Dia 1)"
   },
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE EM PRODUÇÃO: os quadros abaixo são provisórios, com o TEXTO EXATO de cada lâmina para você aprovar a copy; a arte final vem da Layla (prazo ter 08/12 12:00). Estilo desta peça: CARTÃO BRANCO ARREDONDADO SOBRE NAVY, sem foto (ref-idv-tiago_2, estático 1 \"Lembrete\"). Arte da Layla até ter 08/12 às 12h. Confirmação do Tiago da história de 2021 antes de publicar.",
+   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v6, 1080x1440), conferida contra a referência: fonte, cor e posição medidas. Estilo desta peça: CARTÃO BRANCO ARREDONDADO SOBRE NAVY, sem foto (ref-idv-tiago_2, estático 1 \"Lembrete\"). Confirmação do Tiago da história de 2021 antes de publicar.",
    "capas": [
     {
      "v": "v1",
      "src": "m/T1n_v1_T1n_01.jpg",
-     "label": "Capa (quadro provisório, ARTE EM PRODUÇÃO)"
+     "label": "Capa"
     }
    ],
    "corte": null,

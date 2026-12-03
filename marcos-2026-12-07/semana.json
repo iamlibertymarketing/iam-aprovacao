@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "marcos-2026-12-07",
-  "rev": "r6",
+  "rev": "r7",
   "conta": "@marcosfiel",
   "titulo": "Semana do Marcos",
   "periodo": "Seg 07/12 a Dom 13/12/2026",
@@ -19,7 +19,7 @@
    "Substituição do estático agendado de sáb 05/12 12:30": "Troca só da arte de um post já agendado. Texto A aprovado pela Nicole em 02/12; a arte nova já está no Agendador. Não conta na barra de progresso.",
    "Versões novas propostas dos reels já agendados (M0 e M0b)": "O vídeo destes dois reels já está agendado na versão antiga. Aqui está a versão nova de cada um. O agendado só troca depois do seu Aprovar. Não contam na barra de progresso."
   },
-  "alerta": "Um único link para toda a semana do @marcosfiel: 15 posts de 07 a 13/12 (contando o M0b, que está na seção de versões novas). Atualizado em 02/12 depois das suas decisões das 21:48. Aprovados e sem mudança: S1, S2, S3, CAR1 e M10. Em ajuste, com a nota em cada cartão: C1 (legenda já reescrita), M5, C2, C5, M9, M0 e M0b (vídeo, com o Eddie) e S5 (foto do Marcos, arte v6 pronta). Reprovados e refeitos como peça nova: M3 e M7 (vídeo, Eddie) e S4, que virou o S4n (estático de frase com foto do Marcos, arte v6 pronta). O C4 da reserva saiu do link. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. Capas B em branco #FFFFFF nos devocionais. Nada será agendado antes da sua aprovação dos quatro links."
+  "alerta": "Um único link para toda a semana do @marcosfiel, no mesmo layout do link de 02/12. Atualizado em 03/12 (horário de Brasília): os reels novos já estão nos cartões (M3, M7, M5, C2, C5, M0 e M0b). 13 posts de 07 a 13/12 no plano da semana, mais o M0b na seção de versões novas. O M9 (sáb 12/12 às 08:15, \"corpo, alma e espírito\") saiu deste link: a trilha trap que você pediu ainda não chegou, e a versão com a trilha Goosebumps ficou de fora de propósito. O sábado 12/12 de manhã fica sem reel até você decidir a trilha ou outro caminho. Aprovados e sem mudança: S1, S2, S3, CAR1 e M10. Em ajuste, com a nota em cada cartão: C1 (legenda já reescrita; ainda é [GRAVAR] no Dia 1) e S5 (foto do Marcos, arte v6 pronta). Reprovados e refeitos como peça nova, já no link: M3 (áudio refeito) e M7 (corte de palco, tema novo, precisa da sua decisão) e S4, que virou o S4n (estático de frase com foto do Marcos, arte v6 pronta). O C4 da reserva continua fora do link. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Nos outros dias, no máximo 2 por dia. Capas B em branco #FFFFFF nos devocionais. Nada será agendado antes da sua aprovação dos quatro links."
  },
  "feed": [],
  "items": [
@@ -63,17 +63,17 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/M3_v4_M3_v4.jpg",
+     "src": "m/M3_v4_M3_v4_ouro-E1C36D.jpg",
      "label": "Capa v4, fundo branco"
     }
    ],
    "legenda": "O versículo fala com quem aguarda as condições perfeitas para começar. Escolha hoje uma semente da sua empresa para plantar até sexta: a conversa que você adia, a oferta que ainda não foi lançada, o processo que ficou no papel.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Fé aplicada tem mediana de 4 seguidores e p75 de 10,5 nos 2 anos, mas caiu para 6% dos posts. Reel de fé em história bíblica já entrou no top 15 (Gideão, 04/11, +7, 15s de retenção, taxa 13,2%). Às 7h o alcance mediano é 12,9 mil. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência mais próxima: nº 6, \"Não tenha medo de voar alto, Deus tem gr…\" (qua 11/06/2025 20:32, 27 s): +191 seguidores, 183.035 de alcance, taxa 21,4%. É fé aplicada e curto, como este reel (24 s).",
-   "alerta": "PEÇA NOVA EM PRODUÇÃO. Reprovado pela Nicole em 02/12: \"O áudio está ruim\". O Eddie faz uma peça nova; o vídeo abaixo é o reprovado, mantido só como histórico. Corte da biblioteca L05_16 (86s): do versículo \"Eclesiastes 11:4\" até \"quem fica olhando o vento não planta, nada acontece\", de 30 a 40s. Conferir a versão ARA do versículo e a iluminação do vídeo (sem luz roxa). Capa em branco #FFFFFF, como a Nicole decidiu em 02/12.",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Pular a parte da infância no fim do corte. VÍDEO PRONTO (24 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
+   "alerta": "PEÇA NOVA. Você reprovou o reel anterior por áudio ruim. O áudio foi refeito: a gravação estava saturada e os picos foram reparados; a trilha de suspense fica abaixo da voz. Foi feito como TESTE: abre com o versículo em quadro claro de tela cheia, zoom-out, quadros de apoio claros, legenda branca sem contorno e sem faixa preta. O versículo foi colocado no começo; o resto segue a ordem da fala do Marcos. O cenário é a estante do escritório porque esse tema só existe nessa gravação. Capa em branco #FFFFFF, como você decidiu em 02/12. DECISÕES SUAS neste cartão: ouvir o áudio; confirmar se o quadro do versículo pode ficar com a fala do Marcos ou se deve usar o texto da ARA; e se 49,7% do vídeo em quadro de apoio (o rosto aparece em cerca de 45% do tempo) está aceitável. A trilha (Weight of Greatness) depende de licença, a confirmar com você.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. VÍDEO PRONTO (37,4 s, 1080x1920, com trilha, som a -13,9 LUFS). Toque em \"Ver vídeo\" no cartão. O quadro do versículo mostra a fala do Marcos; o texto da ARA é \"Quem somente observa o vento nunca semeará, e o que olha para as nuvens nunca segará.\" (Eclesiastes 11:4, Sociedade Bíblica do Brasil); a Lider confirma a versão antes de publicar.",
    "video": "m/M3.mp4",
-   "rev": "r9",
-   "poster": "m/M3_v4_M3_v4.jpg"
+   "rev": "r10",
+   "poster": "m/M3_v4_M3_v4_ouro-E1C36D.jpg"
   },
   {
    "id": "C1",
@@ -86,17 +86,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/C1_v1_C1_A_v1.jpg",
+     "src": "m/C1_v1_C1_A_v1_ouro-E1C36D.jpg",
      "label": "Opção 1 (quadro provisório)"
     },
     {
      "v": "v2",
-     "src": "m/C1_v2_C1_A_v2.jpg",
+     "src": "m/C1_v2_C1_A_v2_ouro-E1C36D.jpg",
      "label": "Opção 2 (quadro provisório)"
     },
     {
      "v": "v3",
-     "src": "m/C1_v3_C1_A_v3.jpg",
+     "src": "m/C1_v3_C1_A_v3_ouro-E1C36D.jpg",
      "label": "Opção 3 (quadro provisório)"
     }
    ],
@@ -118,17 +118,17 @@
    "capas": [
     {
      "v": "v3",
-     "src": "m/M5_v3_marcosfiel_2026-12-09_2027-nao-vai-mudar-nada_v1_capa.jpg",
+     "src": "m/M5_v3_M5_C_v3_ouro-E1C36D.jpg",
      "label": "Capa opção 3"
     }
    ],
    "legenda": "Os dias terão a mesma duração em janeiro. O que você constrói depende da decisão que você toma antes do calendário virar. Defina agora a pessoa que vai ocupar a sua agenda na primeira segunda-feira do ano.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Abertura com tese direta é a assinatura do Marcos nos 3 primeiros segundos; reels de 60 a 90s com abertura forte estão no top dos 2 anos (um de 89s deu +4.408 seguidores). O reel \"Você tem medo de quê?\" deu +32 nos últimos 100. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 4, \"Quem espera o fim de semana pra descansa…\" (ter 10/03/2026 20:00, 89 s): +4.408 seguidores, 162.060 de alcance, 1.445 compartilhamentos. Mesmo formato do Marcos falando direto para a câmera; este corte tem 43 s.",
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: tirar a sombra preta do vídeo (ela não entendeu o efeito) e colocar animações durante o vídeo, como nas referências que ela enviou hoje; versão nova em produção (Eddie). O vídeo abaixo é a versão anterior. Corte L02_25 (146s), da abertura \"2027 vai ser um ano igual todos os anos\" até \"você vai precisar ser alguém\", encurtado para 45 a 60s. Conferir áudio e luz do vídeo-fonte. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole.",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (43 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
+   "alerta": "AJUSTE APLICADO. Você pediu em 02/12 para tirar a sombra preta e colocar animações como nas referências; a versão nova já está neste cartão (42,7 s, sem sombra preta, com animações). O \"2027\" entra só aos 0,5 s, acima da testa. \"igual\" e \"alguém\" ficam em marinho. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. DECISÃO SUA: ouvir o áudio. Limitação: o corte segue no mesmo cenário do M0 (não há live limpa no Drive).",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. VÍDEO PRONTO (42,7 s, 1080x1920, versão com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão.",
    "video": "m/M5.mp4",
-   "rev": "r9",
-   "poster": "m/M5_v3_marcosfiel_2026-12-09_2027-nao-vai-mudar-nada_v1_capa.jpg"
+   "rev": "r10",
+   "poster": "m/M5_v3_M5_C_v3_ouro-E1C36D.jpg"
   },
   {
    "id": "C2",
@@ -141,18 +141,18 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/C2_v4_C2_v4.jpg",
+     "src": "m/C2_v4_C2_v4_ouro-E1C36D.jpg",
      "label": "Capa v4, fundo branco"
     }
    ],
    "legenda": "Você já decidiu, Deus conhece o seu coração, e o projeto continua parado esperando condição favorável. Contratempo faz parte do trajeto. Escolha o projeto da sua empresa que sai da fila e marque o primeiro passo para esta semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Na IAM, reel de ensino do Marcos é o motor da conta: 3,3 seguidores por post, o nº 1 deu +20 com 114 compartilhamentos, e colab com o Marcos dá 5,2 por post. A faixa das 11h às 14h tem 4,4 seguidores por post na IAM. Das 4 colabs do top 15 do Marcos, 3 saíram entre 10:30 e 13:00. O horário 12:30 é exceção justificada pela colab. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 3 (72 s, +1.795 seguidores, 507.060 de alcance) pela duração: este corte tem 75 s e abre com a imagem do semáforo.",
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: tirar a sombra preta do vídeo e adicionar as animações, como nas referências; versão nova em produção (Eddie). O vídeo abaixo é a versão anterior. VÍDEO PRONTO, 79 s (1080x1920, com trilha, som a -13,9 LUFS), segue o roteiro literal do cartão. DECISÃO SUA: manter os 79 s ou pedir a versão curta (menos de 60 s), que tira o trecho \"Você imagina fazer um mapeamento de todos os semáforos...\" (cerca de 25 s). O plano previa 45 a 60 s. Mesmo vídeo para @marcosfiel e @iamtreinamentos. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Capa em branco #FFFFFF, como a Nicole decidiu em 02/12.",
-   "nota": "Colab com @iamtreinamentos (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Duração do vídeo: 79 s; versão curta opcional (menos de 60 s) sem o trecho \"mapeamento\".",
+   "alerta": "AJUSTE APLICADO. Você pediu em 02/12 para tirar a sombra preta e adicionar as animações como nas referências; a versão nova já está neste cartão (79,1 s, sem sombra preta, com animações). Há uma caixa translúcida escura (78%) sob a legenda, com a base no máximo em y 1498; quero que você veja se essa caixa está boa. DECISÃO SUA: manter os 79 s ou pedir a versão curta (menos de 60 s), que tira o trecho \"Você imagina fazer um mapeamento de todos os semáforos...\" (cerca de 25 s). O plano previa 45 a 60 s. Mesmo vídeo para @marcosfiel e @iamtreinamentos. Excepcional nesta semana: 3 posts na quarta 09/12, acima do limite de 2 por dia, autorizado pela Nicole. Capa em branco #FFFFFF, como você decidiu em 02/12. Ouça o áudio.",
+   "nota": "Colab com @iamtreinamentos (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. VÍDEO PRONTO (79,1 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. Versão curta opcional (menos de 60 s) sem o trecho \"mapeamento\".",
    "roteiro": "Corte L05_08 da live \"5ª decisão: Ação\" (transcrição automática, sujeita a revisão). Fala: \"A quinta decisão é a decisão de ser um executor, a decisão de colocar em prática tudo o que você tem em mente. Você imagina fazer um apiamento de todos os semáforos e tomar uma decisão assim: eu já tomei a decisão, eu vou, Marcos, Deus sabe que eu vou. Só preciso que todos os semáforos no trajeto estejam verdes. Se tiver algum vermelho, eu nem saio de casa. É exatamente o que você faz com os seus projetos. A vida não é assim: quando você sai de casa, vai encontrar semáforos vermelhos, que são contratempos. Se você ficar esperando que toda a condição esteja favorável, nunca vai fazer, porque as condições nunca estarão 100% favoráveis.\"",
    "video": "m/C2.mp4",
-   "rev": "r9",
-   "poster": "m/C2_v4_C2_v4.jpg"
+   "rev": "r10",
+   "poster": "m/C2_v4_C2_v4_ouro-E1C36D.jpg"
   },
   {
    "id": "S2",
@@ -165,13 +165,13 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/S2_v2_S2_v2.jpg",
+     "src": "m/S2_v2_S2_v2_ouro-E1C36D.jpg",
      "label": "Arte v2"
     }
    ],
    "legenda": "Governar a si mesmo vem antes de governar uma equipe: o horário que você cumpre, a palavra que você sustenta, a emoção que você conduz. Escolha hoje um desses três pontos e defina o que muda a partir de amanhã.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 9 dos 2 anos, foto do Marcos no palco com frase de 2 linhas e a segunda em dourado (dom 18/01/2026 09:00): +6.999 seguidores, 1.705.135 de alcance, 34.230 interações. Esse padrão (foto dele + frase curta) aparece em 4 das 11 fotos do top 15 (nº 1, 5, 7, 9) e soma +24.012 seguidores. Quarta é o 2º dia em seguidores nas fotos (2.764 em 46 posts, atrás do domingo com 28.116 em 56) e 4 das 11 fotos do top saíram às 18:00 (nº 1, 7, 8, 13). Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "Foto real do acervo (Confronto 60, dia 2, IMG_6283), rosto original, sem luz roxa. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÃO PENDENTE (sua): foto IMG_9244: é a mesma da capa do reel C5 de sexta 11/12 (opções v2 e v3). Como este estático agora está na quarta 09/12, a foto aparece duas vezes na semana: manter as duas ou trocar uma? Dourado #D1B062: decidido pela Nicole 02/12.",
+   "nota": "Foto real do acervo (Confronto 60, dia 2, IMG_6283), rosto original, sem luz roxa. Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECISÃO PENDENTE (sua): foto IMG_9244: é a mesma da capa do reel C5 de sexta 11/12 (opções v2 e v3). Como este estático agora está na quarta 09/12, a foto aparece duas vezes na semana: manter as duas ou trocar uma? Dourado #E1C36D (Figma): decidido pela Nicole 02/12.",
    "ref": {
     "titulo": "Sobrevivendo na bagunça? Deus não prospera...",
     "follows": 6999,
@@ -190,21 +190,21 @@
    "formato": "Reel",
    "estilo": "C",
    "corte": null,
-   "titulo": "Reel de história: a mesma fase do jogo",
+   "titulo": "Reel de palco: propósito de vida sem número vira frase bonita",
    "capas": [
     {
-     "v": "v3",
-     "src": "m/M7_v3_marcosfiel_2026-12-10_mesma-fase_v1_capa.jpg",
-     "label": "Capa opção 3"
+     "v": "v2",
+     "src": "m/M7_v2_M7_capaC_v2_1080x1920.jpg",
+     "label": "Capa tipo C (Layla), ouro #E1C36D"
     }
    ],
-   "legenda": "Crescer exige encerrar uma fase. Olhe para a empresa, para as finanças e para a família e responda: qual fase eu já completei e continuo repetindo? Dê a ela uma data final.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
-   "motivo": "Reels com pergunta sobre a vida que o empresário constrói foram bem: \"Qual é a lógica de construir uma vida da…\" deu +13 (7.037 de alcance) e \"Você está construindo uma vida ou apenas…\" deu +8. Quinta tem a maior média de seguidores por post (5,0), com amostra pequena (n=7). Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 3, \"Quando você sabe quem está pilotando…\" (sáb 16/05/2026 14:30, 72 s): +1.795 seguidores, 507.060 de alcance, 1.231 compartilhamentos. Os reels do top contam uma cena, e este conta a cena do filho no jogo (52 s).",
-   "alerta": "PEÇA NOVA EM PRODUÇÃO. Reprovado pela Nicole em 02/12: áudio ruim e cenário muito repetido; ela pediu cortes de palco do Marcos. O Eddie faz uma peça nova; o vídeo abaixo é o reprovado, mantido só como histórico. VÍDEO PRONTO (50 s, 1080x1920, com trilha, som a -13,9 LUFS), cortado da live completa, sem legenda nem gráfico queimados, do início da história do jogo até \"passa ano, vira ano e ele está na mesma fase\". Toque em \"Ver vídeo\" no cartão. Conferir no áudio as palavras que a transcrição automática errou (o Editor ajustou \"presta atenção\", \"hambúrguer\", \"pinguim\").",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Fato de família citado vem da fala do próprio Marcos no corte.",
+   "legenda": "Antes de abrir o e-mail hoje, pegue um papel e escreva o que você quer construir nos próximos anos, com número: quantas pessoas na equipe, quanto de faturamento, quantas famílias você quer apoiar por mês. Com número, dá para planejar e acompanhar.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "motivo": "Reels com pergunta direta ao público já foram bem: nº 10 do TOP 15, \"Seu esposo é gato? Sua esposa é gata?\" (sáb 31/05/2025 20:11, 42 s): +12.076 seguidores, 527.998 de alcance, 1.672 compartilhamentos; este reel termina com a pergunta \"Quem tem um número?\". Outros dois com pergunta sobre a vida que o empresário constrói: \"Qual é a lógica de construir uma vida da…\" deu +13 (7.037 de alcance) e \"Você está construindo uma vida ou apenas…\" deu +8. Quinta tem a maior média de seguidores por post (5,0), com amostra pequena (n=7). Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10). Franqueza: o reel é curto (22 s) e de palco; o número do TOP 15 mostra o formato de pergunta, não garante o mesmo resultado, e não há número de campanha ligado a este tema.",
+   "alerta": "PEÇA NOVA COM TEMA NOVO. Você reprovou o M7 anterior (áudio ruim e cenário repetido) e pediu corte de palco. O tema \"a mesma fase do jogo\" não existe em nenhum corte de palco, então este reel usa o que o Marcos diz no palco (gravação SABADO 02): propósito de vida precisa ser específico e ter número. DECISÃO SUA: aprovar o tema novo (21,7 s) ou pedir outro. Foi feito como TESTE: trilha de piano, moldura REC, 4 pílulas, 1 quadro claro, legenda branca sem contorno e sem faixa preta. A capa neste cartão já é a tipo C (Layla), para não repetir o estilo do post vizinho (S3, tipo B). Também preciso da sua decisão sobre a palavra \"exemplo\" nas pílulas (hoje só a primeira traz \"exemplo\"; os números 50 funcionários, 10 milhões e 100 famílias são o exemplo que o Marcos dá na fala, não resultado da IAM). Ouça o áudio. A trilha (Einaudi, \"Experience\") depende de licença, a confirmar com você.",
+   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. VÍDEO PRONTO (21,7 s, 1080x1920, com trilha, som a -14,3 LUFS). Toque em \"Ver vídeo\" no cartão. Os números 50 funcionários, 10 milhões e 100 famílias por mês são o exemplo que o Marcos dá na fala (\"Eu quero ter...\"), conferidos na transcrição do SABADO 02; não são resultado da IAM. A legenda do feed não repete esses números; usa só as categorias (equipe, faturamento, famílias apoiadas). Copy: equipe-nf/ciclo/2026-12-07-marcos-tiago/M7-copy-nova.md, opção 1.",
    "video": "m/M7.mp4",
-   "rev": "r9",
-   "poster": "m/M7_v3_marcosfiel_2026-12-10_mesma-fase_v1_capa.jpg"
+   "rev": "r10",
+   "poster": "m/M7_v2_M7_capaC_v2_1080x1920.jpg"
   },
   {
    "id": "S3",
@@ -246,17 +246,17 @@
    "capas": [
     {
      "v": "v3",
-     "src": "m/C5_v3_marcosfiel-iamtreinamentos_2026-12-11_identidade_v1_capa.jpg",
+     "src": "m/C5_v3_C5_A_v3_ouro-E1C36D.jpg",
      "label": "Capa opção 3"
     }
    ],
    "legenda": "A frase que você repete sobre si mesmo vira identidade, e a identidade vira comportamento. Passe a declarar o que há de bom em você e limpe da mente o que polui a sua identidade. Escolha hoje a frase que você vai deixar de repetir.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Identidade converte nas duas contas: \"Ser empresário precisa de estômago\" deu +39 na Liberty e \"Você não muda os resultados da sua vida\" deu +20 na IAM. Reel curto de 30 a 45s. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 10, \"Seu esposo é gato? Sua esposa é gata?\" (sáb 31/05/2025 20:11, 42 s): +12.076 seguidores, 527.998 de alcance. Mesma duração curta (39 s); o tema é outro.",
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: mesmo ajuste dos outros reels (sem sombra preta e com animações, como nas referências); versão nova em produção (Eddie). O vídeo abaixo é a versão anterior. Corte L01_20 (39 s, o vídeo já está no cartão). A capa da opção 1 foi retirada: ela citava \"timidez\", palavra que o Marcos não diz no vídeo (ele fala \"preguiçoso, procrastinador\").",
-   "nota": "Colab com @iamtreinamentos (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (39 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão. Legenda revisada: sem travessão, sem \"não é isso, é aquilo\", sem pedir comentário e sem \"tentar\"; não repete o texto da capa.",
+   "alerta": "AJUSTE APLICADO. Você pediu em 02/12 o mesmo ajuste dos outros reels (sem sombra preta e com animações, como nas referências); a versão nova já está neste cartão (34,3 s). A trilha foi trocada (a faixa anterior estava vetada). A capa da opção 1 continua fora: ela citava \"timidez\", palavra que o Marcos não diz no vídeo (ele fala \"preguiçoso, procrastinador\"). Ouça o áudio.",
+   "nota": "Colab com @iamtreinamentos (informativo). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. VÍDEO PRONTO (34,3 s, 1080x1920, versão com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. Legenda revisada: sem travessão, sem \"não é isso, é aquilo\", sem pedir comentário e sem \"tentar\"; não repete o texto da capa.",
    "video": "m/C5.mp4",
-   "rev": "r9",
-   "poster": "m/C5_v3_marcosfiel-iamtreinamentos_2026-12-11_identidade_v1_capa.jpg"
+   "rev": "r10",
+   "poster": "m/C5_v3_C5_A_v3_ouro-E1C36D.jpg"
   },
   {
    "id": "CAR1",
@@ -269,7 +269,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/CAR1_v1_slide_01.jpg",
+     "src": "m/CAR1_v1_slide_01_ouro-E1C36D.jpg",
      "label": "Capa"
     }
    ],
@@ -283,30 +283,7 @@
    ],
    "legenda": "Na hora de colocar a casa em ordem, quase todo mundo olha primeiro para o que faz mais barulho: o caixa, o time, a meta do mês. O governo começa antes, na mente de quem decide.\n\nOlhe para a sua semana e responda com sinceridade: qual degrau recebeu a sua melhor energia? Quando a ordem está certa, a empresa acompanha.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Teste de carrossel pedido por você (\"testar carrossel, mesmo em menor quantidade\"). Nenhum carrossel está no top 15 dos 2 anos: os 15 melhores posts são 11 fotos e 4 reels. Os 196 carrosséis do feed somam 613 seguidores, com mediana de 1 por post; por isso é 1 teste na semana. O tema é governo e ordem, o mesmo do nº 5 do top 15 (\"Onde falta governo, sobra cansaço\", +230 seguidores, taxa 12,8%). Horário 18:00: 4 das 11 fotos do top 15 saíram às 18:00 (nº 1, 7, 8, 13). Fonte: /workspace/analise_top15/insights/marcosfiel_2anos/ranking.csv e top15.csv.",
-   "nota": "Entra no lugar do reel C4 [GRAVAR] de sexta 21:30, que não tem gravação (C4 foi para a reserva): a semana fica com 15 posts (8 reels, 6 estáticos, 1 carrossel), no máximo 2 por dia, salvo a quarta 09/12. 7 lâminas 1080x1440, deslize para ver todas. Só as lâminas 3 e 6 são ilustradas (escada). DECISÕES PENDENTES (suas): (1) as frases entre aspas das lâminas 2, 4 e 5 ainda não foram conferidas no áudio; (2) nos fundos claros (lâminas 3 e 6) vai só a assinatura M.F., sem o logo MARCOS FIEL; (3) dourado escurecido #8A6F2C nos detalhes dos fundos claros; (4) as fotos das lâminas 2 e 5 vêm do acervo da Liberty; (5) pergunta da lâmina 6 e gancho da capa; (6) manter a escada nas 2 lâminas ou deixar só a lâmina 3."
-  },
-  {
-   "id": "M9",
-   "data": "2026-12-12",
-   "hora": "08:15",
-   "formato": "Reel",
-   "estilo": "C",
-   "corte": null,
-   "titulo": "Reel de fé aplicada: corpo, alma e espírito",
-   "capas": [
-    {
-     "v": "v3",
-     "src": "m/M9_v3_marcosfiel_2026-12-12_corpo-alma-espirito_v1_capa.jpg",
-     "label": "Capa opção 3"
-    }
-   ],
-   "legenda": "Empresário cuida da empresa, da equipe e da família. A pergunta inclui você: que data e horário você já reservou para o corpo (treino e sono), para a alma (emoções e relacionamentos) e para o espírito (a sua conexão com Deus)?\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
-   "motivo": "Fé aplicada é o tema com melhor mediana (4 seguidores, alcance mediano 9,3 mil). Sábado tem o maior alcance mediano dos dias nos últimos 100 posts (4.211, n=13). Reel de fé com plano prático (\"Você está construindo uma vida ou apenas…\") entrou no top 15. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 6 (27 s, fé aplicada, +191 seguidores, 183.035 de alcance, taxa 21,4%). Este reel tem 36 s e traz um plano prático.",
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: outra trilha, estilo TRAP, tirar a sombra do vídeo e colocar animações; versão nova em produção (Eddie). O vídeo abaixo é a versão anterior. Corte L05_11 (130s), a partir de \"Eu quero confrontar você a ter plano de ação, nas três esferas\" até \"o seu resultado vai ser de excelência\", de 35 a 45s. Não incluir a frase anterior do corte, que é uma comparação.",
-   "nota": "CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  VÍDEO PRONTO (36 s, 1080x1920, versão com trilha, som a -14 LUFS). Toque em \"Ver vídeo\" no cartão.",
-   "video": "m/M9.mp4",
-   "rev": "r9",
-   "poster": "m/M9_v3_marcosfiel_2026-12-12_corpo-alma-espirito_v1_capa.jpg"
+   "nota": "Entra no lugar do reel C4 [GRAVAR] de sexta 21:30, que não tinha gravação (o C4 da reserva saiu do link). 7 lâminas 1080x1440, deslize para ver todas. Só as lâminas 3 e 6 são ilustradas (escada). DECISÕES PENDENTES (suas): (1) as frases entre aspas das lâminas 2, 4 e 5 ainda não foram conferidas no áudio; (2) nos fundos claros (lâminas 3 e 6) vai só a assinatura M.F., sem o logo MARCOS FIEL; (3) dourado escurecido #8A6F2C nos detalhes dos fundos claros; (4) as fotos das lâminas 2 e 5 vêm do acervo da Liberty; (5) pergunta da lâmina 6 e gancho da capa; (6) manter a escada nas 2 lâminas ou deixar só a lâmina 3."
   },
   {
    "id": "S4n",
@@ -366,7 +343,7 @@
    "legenda": "Deus acompanha quem decide. Pense na decisão que você adiou esta semana e no que continuar no mesmo lugar já está custando para a sua empresa e para a sua família.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "É o nº 1 dos 2 anos (+16.559 seguidores, 1,3 milhão de alcance, 01/03/2026). O plano prevê republicar 1 vencedor a cada 2 meses com arte nova. Aviso: nos últimos 100 posts a foto deu só 0,6 seguidor por post, e o alcance de 1,3 milhão pode ter tido impulsionamento (o export não separa pago de orgânico). É a única foto da semana, um teste. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos).",
    "alerta": "DECISÃO SUA: republicar o texto vencedor (opção 1: \"Ficar onde está custa. Mudar custa. Crescer custa.\") ou só a ideia (opções 2 e 3). Foto em preto e branco, como no post nº 1 original (decidido pela Nicole 02/12).",
-   "nota": "Foto real do Marcos no palco, do acervo (sem luz roxa; tratamento navy), texto central sem cobrir o rosto. CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  DECIDIDO pela Nicole em 02/12: cores do original (foto em preto e branco, como o nº 1 original) e dourado #D1B062. DECISÃO PENDENTE (sua): texto original ou só a ideia (alerta acima)."
+   "nota": "Foto real do Marcos no palco, do acervo (sem luz roxa; tratamento navy), texto central sem cobrir o rosto. CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar].  DECIDIDO pela Nicole em 02/12: cores do original (foto em preto e branco, como o nº 1 original) e caixa dourada em degradê do original, que não muda para #E1C36D. DECISÃO PENDENTE (sua): texto original ou só a ideia (alerta acima)."
   },
   {
    "id": "S5",
@@ -410,7 +387,7 @@
    "capas": [
     {
      "v": "A",
-     "src": "m/SFOCO_A_s_foco_v2_A.jpg",
+     "src": "m/SFOCO_A_s_foco_v2_A_ouro-E1C36D.jpg",
      "label": "Texto A (aprovado)"
     }
    ],
@@ -436,7 +413,7 @@
     },
     {
      "v": "v4",
-     "src": "m/M0_v4_M0_v4.jpg",
+     "src": "m/M0_v4_M0_v4_ouro-E1C36D.jpg",
      "label": "Capa nova v4 (foto real do Marcos)"
     }
    ],
@@ -444,9 +421,9 @@
    "motivo": "Reel de fé aplicada: mediana de 4 seguidores nos 2 anos. O plano lista esta peça em seg 07/12 08:00; ela já foi decidida no link anterior para dom 06/12 20:30, A data e o horário ficam; o que muda é o vídeo (versão nova abaixo), que precisa do seu Aprovar.",
    "video": "m/M0.mp4",
    "secao": "Versões novas propostas dos reels já agendados (M0 e M0b)",
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: os mesmos ajustes de corte pedidos nos outros reels (sem sombra preta e com animações, como nas referências); versão nova em produção (Eddie). O vídeo abaixo é a versão anterior. VERSÃO NOVA PROPOSTA do vídeo (21,6 s, 1080x1920, com trilha, no estilo novo). O reel já está agendado com o vídeo antigo e o agendado só será trocado depois do seu Aprovar. Se você não aprovar, o antigo segue como está.",
-   "nota": "Legenda: a mesma já agendada. Capa: duas opções, a do agendado (opção 1) e a nova v4 com foto real do Marcos (opção 2). A capa nova só troca a do agendado depois do seu Aprovar. A capa provisória do Editor (tipo B) foi retirada. Conferir a fala no áudio (a transcrição automática errou em alguns trechos).",
-   "rev": "r9",
+   "alerta": "AJUSTE APLICADO. Você pediu em 02/12 os mesmos ajustes de corte dos outros reels (sem sombra preta e com animações, como nas referências); a versão nova já está neste cartão (21,5 s). VERSÃO NOVA PROPOSTA do vídeo já agendado: o agendado só será trocado depois do seu Aprovar. Se você não aprovar, o antigo segue como está. DECISÃO SUA: ouvir o áudio. A trilha (fine line) depende de licença, a confirmar com você. Limitação: o corte segue no mesmo cenário do M5 (deslocado 10%, com animações próprias; não há live limpa no Drive).",
+   "nota": "Legenda: a mesma já agendada. Capa: duas opções, a do agendado (opção 1) e a nova v4 com foto real do Marcos (opção 2). A capa nova só troca a do agendado depois do seu Aprovar. A capa provisória do Editor (tipo B) foi retirada. VÍDEO PRONTO (21,5 s, 1080x1920, com trilha, som a -13,9 LUFS). Toque em \"Ver vídeo\" no cartão. Conferir a fala no áudio (a transcrição automática errou em alguns trechos).",
+   "rev": "r10",
    "poster": "m/M0_v1_p10_A_v1.jpg"
   },
   {
@@ -465,7 +442,7 @@
     },
     {
      "v": "v4",
-     "src": "m/M0b_v4_M0b_v4.jpg",
+     "src": "m/M0b_v4_M0b_v4_ouro-E1C36D.jpg",
      "label": "Capa nova v4 (foto real do Marcos)"
     }
    ],
@@ -473,9 +450,9 @@
    "motivo": "Reel: 20h às 22h tem p75 de 9 a 9,5 seguidores nos 2 anos. O horário e a legenda já foram decididos no link anterior (20:30, sem a pergunta final); o vídeo novo precisa do seu Aprovar.",
    "video": "m/M0b.mp4",
    "secao": "Versões novas propostas dos reels já agendados (M0 e M0b)",
-   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 02/12: os mesmos ajustes de corte pedidos nos outros reels (sem sombra preta e com animações, como nas referências); versão nova em produção (Eddie). O vídeo abaixo é a versão anterior. VERSÃO NOVA PROPOSTA do vídeo (22,4 s, 1080x1920, com trilha, no estilo novo). O reel já está agendado com o vídeo antigo e o agendado só será trocado depois do seu Aprovar. Se você não aprovar, o antigo segue como está.",
-   "nota": "Legenda: a mesma já agendada. Capa: duas opções, a do agendado (opção 1) e a nova v4 com foto real do Marcos (opção 2). A capa nova só troca a do agendado depois do seu Aprovar. A capa provisória do Editor (tipo B) foi retirada. Conferir a fala \"Se não tiver nada na tua agenda, tem alguma coisa errada\" no áudio.",
-   "rev": "r9",
+   "alerta": "AJUSTE APLICADO. Você pediu em 02/12 os mesmos ajustes de corte dos outros reels (sem sombra preta e com animações, como nas referências); a versão nova já está neste cartão (24,5 s). VERSÃO NOVA PROPOSTA do vídeo já agendado: o agendado só será trocado depois do seu Aprovar. Se você não aprovar, o antigo segue como está. Ouça o áudio.",
+   "nota": "Legenda: a mesma já agendada. Capa: duas opções, a do agendado (opção 1) e a nova v4 com foto real do Marcos (opção 2). A capa nova só troca a do agendado depois do seu Aprovar. A capa provisória do Editor (tipo B) foi retirada. VÍDEO PRONTO (24,5 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. Conferir a fala \"Se não tiver nada na tua agenda, tem alguma coisa errada\" no áudio.",
+   "rev": "r10",
    "poster": "m/M0b_v1_capa.jpg"
   }
  ]
