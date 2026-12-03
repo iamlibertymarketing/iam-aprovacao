@@ -1,6 +1,6 @@
 {
  "meta": {
-  "alerta": "Um único link para toda a @libertymentoria. A promessa da Imersão de Negócios foi aprovada pela Nicole em 02/12 (a imersão vai sem data até você confirmar o dia). A promessa de Inside Sales segue como SUGESTÃO para a sua aprovação (não consta na agenda). Onde aparece [a confirmar], o dado ainda não existe: horário, valor ou data. Onde aparece [LINK DO EVENTO, a definir pelo Web Designer], o link oficial ainda não existe e nenhuma URL foi inventada. Nada é agendado sem o seu Aprovar, e nada será agendado antes da sua aprovação dos quatro links. Artes novas (títulos em Cormorant Garamond Itálico) no Lote 1 (v3) e no Lote 2 (v2); os vídeos dos 3 reels da aula (L01, L04, L05) estão prontos nos cartões. As artes da Imersão de Inside Sales estão na v3, com fotos novas da Djeniffer. Decidido pela Nicole em 02/12: título dos reels da Liberty abaixo do rosto e centralizado na horizontal; local \"IAM, Americana/SP\"; link na bio \"Liberty Mentoria Empresarial\" com o subtítulo \"Eventos, imersões e mentorias online para empresários.\". Pendência de cor: o ouro dos títulos da Liberty pode diferir do dourado #D1B062; confirme qual vale para a Liberty. Link de inscrição só existe para a aula Planejamento Estratégico 2027 (https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027); para Imersão de Negócios, Inside Sales e Liderança ainda não há link, e o marcador fica no lugar. Masterclasses e Black 10 anos não aparecem nos cartões sem a sua confirmação.",
+  "alerta": "ATENÇÃO: a Nicole definiu em 02/12 que todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. A Layla está revisando as artes. As peças marcadas \"SEGURADO ATÉ A REVISÃO DA LAYLA\" ficam fora do Agendador até a nova versão chegar e você aprovar de novo. Um único link para toda a @libertymentoria. A promessa da Imersão de Negócios foi aprovada pela Nicole em 02/12 (data confirmada em 02/12: 08 e 09/12/2026, 9h às 20h; as artes seguem sem data até a revisão da Layla). A promessa de Inside Sales segue como SUGESTÃO para a sua aprovação (não consta na agenda). Onde aparece [a confirmar], o dado ainda não existe: horário, valor ou data. Onde aparece [LINK DO EVENTO, a definir pelo Web Designer], o link oficial ainda não existe e nenhuma URL foi inventada. Nada é agendado sem o seu Aprovar, e nada será agendado antes da sua aprovação dos quatro links. Artes novas (títulos em Cormorant Garamond Itálico) no Lote 1 (v3) e no Lote 2 (v2); os vídeos dos 3 reels da aula (L01, L04, L05) estão prontos nos cartões. As artes da Imersão de Inside Sales estão na v3, com fotos novas da Djeniffer. Decidido pela Nicole em 02/12: título dos reels da Liberty abaixo do rosto e centralizado na horizontal; local \"IAM, Americana/SP\"; link na bio \"Liberty Mentoria Empresarial\" com o subtítulo \"Eventos, imersões e mentorias online para empresários.\". Pendência de cor: o ouro dos títulos da Liberty pode diferir do dourado #D1B062; confirme qual vale para a Liberty. Link de inscrição só existe para a aula Planejamento Estratégico 2027 (https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027); para Imersão de Negócios, Inside Sales e Liderança ainda não há link, e o marcador fica no lugar. Masterclasses e Black 10 anos não aparecem nos cartões sem a sua confirmação.",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
   "conta": "@libertymentoria",
   "estilos": {
@@ -48,7 +48,7 @@
    "titulo": "Contagem regressiva D-4"
   },
   {
-   "alerta": "PROMESSA APROVADA (decidido pela Nicole 02/12): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fonte: fala do Marcos Fiel no palco da Imersão de Negócios de 22/09/2026 (entender se é o momento de expandir, abrir outra empresa ou mudar o modelo de negócio) e o roteiro comercial da equipe (fazer a empresa funcionar no dia em que o dono não está). A promessa não consta na agenda e a edição de dezembro pode ter outro conteúdo.",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo. PROMESSA APROVADA (decidido pela Nicole 02/12): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fonte: fala do Marcos Fiel no palco da Imersão de Negócios de 22/09/2026 (entender se é o momento de expandir, abrir outra empresa ou mudar o modelo de negócio) e o roteiro comercial da equipe (fazer a empresa funcionar no dia em que o dono não está). A promessa não consta na agenda e a edição de dezembro pode ter outro conteúdo.",
    "capas": [
     {
      "v": "v3",
@@ -62,10 +62,11 @@
    "formato": "Estático",
    "hora": "12:30",
    "id": "EV-NEG-D4",
-   "legenda": "Imersão de Negócios. Local: IAM, Americana/SP.\n\nDois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza.\n\nInformações: [CAMPO_EVENTO: data a confirmar · IAM, Americana/SP · [LINK DO EVENTO, a definir; Nicole vai fornecer]]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
+   "legenda": "Imersão de Negócios. Local: IAM, Americana/SP.\n\nDois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza.\n\nInformações: [CAMPO_EVENTO: 8 e 9 de dezembro de 2026 · 9h às 20h · IAM, Americana/SP · [LINK DO EVENTO, a definir; Nicole vai fornecer]]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Regra da Lider (26/11 e 29/11): sempre uma arte de antecipação com palestrantes, data, logo, local e promessa. Dado de apoio, de outra conta: pôster do evento com o time e as datas em destaque foi o nº 1 da @iamtreinamentos na coleta de 30/11 (165 curtidas, 4 comentários; amostra de 6 posts). Oferta e teaser vago em arte não trouxeram seguidor (Analista), por isso a arte leva pessoa real e dado concreto. Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Este é o único feed possível antes do evento: sex 04/12 12:30 é a vaga livre (L01 ocupa 18:30). Nesta rodada a Lider decidiu comunicar só nome, data, local e promessa. Prova e ambiente do evento convertem na Liberty: #4 \"1º dia de Imersão de Negócios concluído\" (14,6% de taxa, +6 seguidores).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-4 (D-14 e D-7 já passaram). Tipo: Arte de antecipação com data, logo, local e promessa. Pessoa: foto real do Marcos, sem alteração (decisão da Lider, 02/12), sem apresentador e sem horário nesta peça. Arte em preto e dourado Liberty, capa única, sem data na arte e na legenda (até você confirmar o dia). CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa foi aprovada pela Nicole em 02/12. DECIDIDO pela Nicole em 02/12: a promessa e o local \"IAM, Americana/SP\". PENDENTE (sua): o dia da Imersão de Negócios só entra na arte e na legenda quando você confirmar (08 e 09/12 no plano; 17 e 18/11 em legendas antigas); por isso a peça vai sem data. O título fica abaixo do rosto e centralizado na horizontal, como nos reels.",
-   "titulo": "Anúncio da Imersão de Negócios, no IAM, em Americana/SP (sem data)"
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-4 (D-14 e D-7 já passaram). Tipo: Arte de antecipação com data, logo, local e promessa. Pessoa: foto real do Marcos, sem alteração (decisão da Lider, 02/12), sem apresentador e sem horário nesta peça. Arte em preto e dourado Liberty, capa única, sem data na arte (a legenda já traz a data confirmada). CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa foi aprovada pela Nicole em 02/12. DECIDIDO pela Nicole em 02/12: a promessa e o local \"IAM, Americana/SP\". DATA CONFIRMADA pela Nicole em 02/12: 08 e 09/12/2026, 9h às 20h. A legenda já traz a data; a arte v3 segue sem data e entra na revisão da Layla. O título fica abaixo do rosto e centralizado na horizontal, como nos reels.",
+   "titulo": "Anúncio da Imersão de Negócios, no IAM, em Americana/SP, 8 e 9 de dezembro",
+   "rev": "r6"
   },
   {
    "capas": [
@@ -109,10 +110,11 @@
    "nota": "Pessoa: Marcos Fiel (rosto real do vídeo; capa com foto real aprovada, sem alteração). CTA: Clique no link da bio (único pedido); o botão 1 do link na bio leva a https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. Data e hora marcadas: 04/12 às 18:30. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C02 e C10. Objetivo: Convite (inscrição na aula). Vídeo: L04_17 (25 s) (corte do Marcos, fala literal da transcrição). Atenção: O corte L04_17 pode já ter ido ao ar no @marcosfiel; não consegui confirmar (os Insights do Marcos começam em 21/10 e acabam em 19/11). Conferir antes de usar. Vídeo pronto (15 s, 1080x1920, versão com trilha, som a -14 LUFS): toque em \"Ver vídeo\". Capa: arte v3. Título da capa: abaixo do rosto e centralizado na horizontal (decidido pela Nicole 02/12).",
    "titulo": "Direção: quem decide o rumo da empresa em 2027",
    "video": "m/L01.mp4",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo.",
    "poster": "m/L01_v3_L01_capa_reel_1080x1920_v3.jpg"
   },
   {
-   "alerta": "PROMESSA SUGERIDA (a aprovar): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fonte: fala do Marcos Fiel no palco da Imersão de Negócios de 22/09/2026 (entender se é o momento de expandir, abrir outra empresa ou mudar o modelo de negócio) e o roteiro comercial da equipe (fazer a empresa funcionar no dia em que o dono não está). A promessa não consta na agenda e a edição de dezembro pode ter outro conteúdo.",
+   "alerta": "PROMESSA APROVADA (decidido pela Nicole em 02/12): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fonte: fala do Marcos Fiel no palco da Imersão de Negócios de 22/09/2026 (entender se é o momento de expandir, abrir outra empresa ou mudar o modelo de negócio) e o roteiro comercial da equipe (fazer a empresa funcionar no dia em que o dono não está). A promessa não consta na agenda e a edição de dezembro pode ter outro conteúdo.",
    "capas": [
     {
      "v": "v1",
@@ -128,7 +130,7 @@
    "id": "EV-NEG-S3",
    "legenda": "Stories não têm legenda. Texto dos quadros ao lado.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Stories não contam no limite de 2 posts de feed (resposta da Lider, 02/12, até nova resposta). Sem dado (Insights de stories não exportados). Entra em stories porque o feed de sáb 05/12 já tem 2 posts (L02 e L04).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. Fundo escuro do modelo. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa é sugestão da Social Media, a aprovar. Arte ainda em produção.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-3. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. Fundo escuro do modelo. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A promessa foi aprovada pela Nicole em 02/12. A data foi confirmada pela Nicole em 02/12 (08 e 09/12/2026, 9h às 20h) e entra na arte. Arte ainda em produção (sem arte entregue até o double check de 02/12).",
    "titulo": "Faltam 3 dias para a Imersão de Negócios"
   },
   {
@@ -148,7 +150,8 @@
    "legenda": "Quem espera janeiro para planejar começa o ano tomando decisões que poderiam ter sido tomadas antes. A aula gratuita Planejamento Estratégico 2027, com Marcos Fiel, apresenta como estruturar um plano que transforma objetivos em prioridades, ações e resultados.\n\nO próximo ciclo se decide agora. Será em 07/12 às 9h, no YouTube. Inscrição gratuita, vagas limitadas. Clique no link da bio.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
    "motivo": "Foto/estático: 24 posts da conta, 19 seguidores (0,8 por post), o formato mais fraco para seguir. Meio-dia (11h a 14h) teve a maior taxa mediana entre as faixas (10,8%, 9 posts, amostra pequena). Estático de convite para aula: sem dado. Radar da Analista (02/12): @leonardoleaoof, 29,3x a mediana, título em tela com urgência e \"2027\"; é de outra conta, tema tributário e só parente do formato.",
    "nota": "Pessoa: Nenhuma pessoa na arte (objeto dourado do tema; o Marcos aparece só no nome da aula). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 05/12 às 12:30. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C10 (apoio: C07). Objetivo: Convite (inscrição na aula). Arte v3 (título em Cormorant Garamond Itálico).",
-   "titulo": "Planejar em janeiro é começar atrasado"
+   "titulo": "Planejar em janeiro é começar atrasado",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça não leva foto, mas usa o layout antigo. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -192,6 +195,7 @@
    "nota": "Pessoa: Marcos Fiel (rosto real do vídeo; capa com foto real, sem alteração). CTA: Clique no link da bio (único pedido); o botão 1 do link na bio leva a https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. Data e hora marcadas: 05/12 às 18:30. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C09. Objetivo: Convite (inscrição na aula). Vídeo: L05_17 (57 s) (corte do Marcos, fala literal da transcrição). Atenção: A fala do arquivo L05_17 refere-se à \"quinta decisão\" de uma série de lives; o corte deve começar em \"A quinta decisão é a decisão de ser executor\" e não pode prometer na legenda as \"5 decisões\". Vídeo pronto (15 s, 1080x1920, versão com trilha, som a -14 LUFS): toque em \"Ver vídeo\". Capa: arte v3. Título da capa: abaixo do rosto e centralizado na horizontal (decidido pela Nicole 02/12).",
    "titulo": "Execução: o plano precisa sair do papel",
    "video": "m/L04.mp4",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo.",
    "poster": "m/L04_v3_L04_capa_reel_1080x1920_v3.jpg"
   },
   {
@@ -215,7 +219,8 @@
     "m/L03_s2.jpg",
     "m/L03_s3.jpg"
    ],
-   "titulo": "Os 3 pilares do plano de 2027"
+   "titulo": "Os 3 pilares do plano de 2027",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto do Marcos na lâmina 1. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -238,7 +243,8 @@
     "m/L11_s2.jpg",
     "m/L11_s3.jpg"
    ],
-   "titulo": "Contagem regressiva D-1"
+   "titulo": "Contagem regressiva D-1",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Este story leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -259,6 +265,7 @@
    "nota": "Pessoa: Marcos Fiel (rosto real só no vídeo; capa com imagem do tema). CTA: Clique no link da bio (único pedido); o botão 1 do link na bio leva a https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. Data e hora marcadas: 06/12 às 18:30. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C08 (com \"apoiar\") e C05. Objetivo: Convite (inscrição na aula). Vídeo: L04_18 (17 s) (corte do Marcos, fala literal da transcrição). Atenção: O corte L04_18 foi sugerido para o @marcosfiel em 27/11; não consegui confirmar se foi publicado. Conferir antes de usar. Vídeo pronto (16 s, 1080x1920, versão com trilha, som a -14 LUFS): toque em \"Ver vídeo\". Capa: arte v3. Título da capa: abaixo do rosto e centralizado na horizontal (decidido pela Nicole 02/12). Esta capa não tem rosto (imagem do tema) e o título fica no alto; a decisão vale para capa com rosto.",
    "titulo": "Prioridade: o que entra em 2027 e o que sai",
    "video": "m/L05.mp4",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça não leva foto no cartão (a foto está só no vídeo), mas a capa usa o layout antigo. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo.",
    "poster": "m/L05_v3_L05_capa_reel_1080x1920_v3.jpg"
   },
   {
@@ -278,7 +285,8 @@
    "legenda": "A aula gratuita começa hoje, às 9h, no YouTube. Marcos Fiel, empresário há 26 anos, conduz o plano em três pilares: Direção, Prioridade e Execução.\n\nInscrição gratuita, vagas limitadas. Clique no link da bio.\n\nFaça um excelente dia.\n\n#libertymentoria #planejamento2027 #empresarios #estrategia #gestao",
    "motivo": "Lembrete de dia de evento: sem dado de Insights para este caso (sem aula anterior da conta). Publicado às 07:00, 2 h antes da aula, para chegar a quem acorda cedo.",
    "nota": "Pessoa: Marcos Fiel (foto real, sem alteração, a escolher fora das já usadas). CTA: Clique no link da bio (único pedido). Data e hora marcadas: 07/12 às 07:00. Aula confirmada: 07/12 às 9h, no YouTube. Copy base: C01. Objetivo: Convite (presença no dia). Arte v3 (título em Cormorant Garamond Itálico).",
-   "titulo": "Lembrete do dia da aula"
+   "titulo": "Lembrete do dia da aula",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -304,7 +312,7 @@
    "titulo": "Contagem regressiva D0"
   },
   {
-   "alerta": "PROMESSA APROVADA (decidido pela Nicole 02/12): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fonte: fala do Marcos Fiel no palco da Imersão de Negócios de 22/09/2026 (entender se é o momento de expandir, abrir outra empresa ou mudar o modelo de negócio) e o roteiro comercial da equipe (fazer a empresa funcionar no dia em que o dono não está). A promessa não consta na agenda e a edição de dezembro pode ter outro conteúdo.",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto do Marcos na lâmina 1. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo. PROMESSA APROVADA (decidido pela Nicole 02/12): Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza. Fonte: fala do Marcos Fiel no palco da Imersão de Negócios de 22/09/2026 (entender se é o momento de expandir, abrir outra empresa ou mudar o modelo de negócio) e o roteiro comercial da equipe (fazer a empresa funcionar no dia em que o dono não está). A promessa não consta na agenda e a edição de dezembro pode ter outro conteúdo.",
    "capas": [
     {
      "v": "v2",
@@ -318,9 +326,9 @@
    "formato": "Carrossel (5 lâminas)",
    "hora": "12:30",
    "id": "EV-NEG-D1",
-   "legenda": "Amanhã, em Americana/SP, começa a Imersão de Negócios. Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza.\n\nInformações: [CAMPO_EVENTO: data a confirmar · IAM, Americana/SP · [LINK DO EVENTO, a definir; Nicole vai fornecer]]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
+   "legenda": "Amanhã, em Americana/SP, começa a Imersão de Negócios. Dois dias para estruturar a empresa e decidir o próximo passo do negócio com clareza.\n\nInformações: [CAMPO_EVENTO: 8 e 9 de dezembro de 2026 · 9h às 20h · IAM, Americana/SP · [LINK DO EVENTO, a definir; Nicole vai fornecer]]\n\nFaça um excelente dia.\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Tipo \"como se preparar\" citado pela Lider (26/11). Prova e ambiente do evento convertem na Liberty: #4 \"1º dia de Imersão de Negócios concluído\" (14,6% de taxa, +6 seguidores). Sem dado direto de antecipação desta conta (Insights de 100 posts, 24/06 a 19/11/2026, não separam antecipação). Seg 07/12 tem L06 às 07:00; este é o 2º e último feed do dia. Sem horário, apresentador, foto ou depoimento (decisão da Lider, 02/12).",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Como se preparar. Pessoa: foto real do Marcos, sem alteração, na lâmina 1. Arte em preto e dourado Liberty, versão SEM data na arte. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A lâmina 3 é sugestão editorial. A promessa foi aprovada pela Nicole em 02/12. Lâmina 2 sem data diz \"Separe a agenda dos dois dias.\" Existem variantes com data (lâminas 2 e 5, \"08 e 09/12\") na pasta da Layla, /workspace/designer/liberty-2026-12-03-lote2-v1/EV-NEG-D1/, para trocar se a Lider quiser. Arte v2. As lâminas 2 e 5 estão SEM data na arte, e a data (08 e 09 de dezembro) ainda não foi confirmada: as versões com data estão nos anexos abaixo do cartão e não valem como definitivas. Local \"IAM, Americana/SP\": decidido pela Nicole 02/12.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Como se preparar. Pessoa: foto real do Marcos, sem alteração, na lâmina 1. Arte em preto e dourado Liberty, versão SEM data na arte. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento. A lâmina 3 é sugestão editorial. A promessa foi aprovada pela Nicole em 02/12. Lâmina 2 sem data diz \"Separe a agenda dos dois dias.\" Existem variantes com data (lâminas 2 e 5, \"08 e 09/12\") na pasta da Layla, /workspace/designer/liberty-2026-12-03-lote2-v1/EV-NEG-D1/, para trocar se a Lider quiser. Arte v2. As lâminas 2 e 5 estão SEM data na arte, e a data (08 e 09 de dezembro) foi confirmada pela Nicole em 02/12: as versões com data (pasta da Layla) entram na revisão. Local \"IAM, Americana/SP\": decidido pela Nicole 02/12.",
    "slides": [
     "m/EV-NEG-D1_s2.jpg",
     "m/EV-NEG-D1_s3.jpg",
@@ -337,7 +345,8 @@
      "label": "Lâmina 5 com data, só se você confirmar a data",
      "href": "m/EV-NEG-D1_s05_com-data_v2.png"
     }
-   ]
+   ],
+   "rev": "r6"
   },
   {
    "capas": [
@@ -355,12 +364,13 @@
    "id": "EV-NEG-S1",
    "legenda": "Stories não têm legenda.\n\nLink do último quadro: [LINK DO EVENTO, a definir; Nicole vai fornecer].\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Sem dado (Insights de stories não exportados). Lembrete de D-1 do modelo de cadência (proposta). Sem horário.",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: foto real do Marcos, sem alteração, no quadro 2; demais quadros sem pessoa. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  A promessa do Negócios foi aprovada pela Nicole em 02/12. Arte v2. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada). Não há referência de story da Liberty enviada por você: os stories derivam do Lote 1 e das 3 referências. O dia da Imersão não aparece na arte (\"Amanhã\", \"Começa hoje\"); o dia real só entra depois que você confirmar a data. Local \"IAM, Americana/SP\": decidido pela Nicole 02/12.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D-1. Tipo: Stories de contagem (modelo único). Pessoa: foto real do Marcos, sem alteração, no quadro 2; demais quadros sem pessoa. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  A promessa do Negócios foi aprovada pela Nicole em 02/12. Arte v2. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada). Não há referência de story da Liberty enviada por você: os stories derivam do Lote 1 e das 3 referências. O dia da Imersão não aparece na arte (\"Amanhã\", \"Começa hoje\"); a data foi confirmada pela Nicole em 02/12 (08 e 09/12/2026, 9h às 20h) e o dia entra na revisão da Layla. Local \"IAM, Americana/SP\": decidido pela Nicole 02/12.",
    "slides": [
     "m/EV-NEG-S1_s2.jpg",
     "m/EV-NEG-S1_s3.jpg"
    ],
-   "titulo": "Amanhã, Imersão de Negócios"
+   "titulo": "Amanhã, Imersão de Negócios",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Este story leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -378,15 +388,16 @@
    "id": "EV-NEG-S0",
    "legenda": "Stories não têm legenda.\n\nLink do último quadro: [LINK DO EVENTO, a definir; Nicole vai fornecer].\n\n#libertymentoria #empresarios #imersaodenegocios",
    "motivo": "Sem dado. O culto de 07/12 é postado no @iamtreinamentos (decisão da Lider, 02/12), então a Liberty tem vaga de feed em ter 08/12; o D0 segue só em stories porque não há horário nem foto autorizados para um post. Sem horário do evento (decisão da Lider, 02/12), por isso não há aviso de 1 hora antes.",
-   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D0. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  Foto real do Marcos, sem alteração, no quadro 1. A promessa do Negócios foi aprovada pela Nicole em 02/12. Arte v2. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada). Não há referência de story da Liberty enviada por você: os stories derivam do Lote 1 e das 3 referências. O dia da Imersão não aparece na arte (\"Amanhã\", \"Começa hoje\"); o dia real só entra depois que você confirmar a data. Local \"IAM, Americana/SP\": decidido pela Nicole 02/12.",
+   "nota": "Evento: Imersão de Negócios (agenda Liberty, página 7). Marco: D0. Tipo: Stories de contagem (modelo único). Pessoa: Sem pessoa e sem foto. CTA: link da página oficial do evento, a confirmar (campo único). O texto entre colchetes é o campo único editável do evento.  Foto real do Marcos, sem alteração, no quadro 1. A promessa do Negócios foi aprovada pela Nicole em 02/12. Arte v2. Último quadro sem figurinha de link: o link oficial do evento ainda não existe. Marcador no lugar: [LINK DO EVENTO, a definir; Nicole vai fornecer] (nenhuma URL inventada). Não há referência de story da Liberty enviada por você: os stories derivam do Lote 1 e das 3 referências. O dia da Imersão não aparece na arte (\"Amanhã\", \"Começa hoje\"); a data foi confirmada pela Nicole em 02/12 (08 e 09/12/2026, 9h às 20h) e o dia entra na revisão da Layla. Local \"IAM, Americana/SP\": decidido pela Nicole 02/12.",
    "slides": [
     "m/EV-NEG-S0_s2.jpg",
     "m/EV-NEG-S0_s3.jpg"
    ],
-   "titulo": "Começa hoje, Imersão de Negócios"
+   "titulo": "Começa hoje, Imersão de Negócios",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Este story leva foto do Marcos. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
-   "alerta": "PROMESSA SUGERIDA (a aprovar): Estruturar a venda ativa do seu time, da prospecção ao fechamento. Fonte: fala do Tiago Fiel sobre venda ativa e prospecção (sessão da manhã) e o diagnóstico comercial da Imersão de Negócios de 22/09/2026 (funil, script, tempo de resposta). O conteúdo real desta imersão não consta na agenda nem em transcrição: a Lider ou a Djeniffer validam.",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva fotos da Djeniffer no layout antigo. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo. PROMESSA SUGERIDA (a aprovar): Estruturar a venda ativa do seu time, da prospecção ao fechamento. Fonte: fala do Tiago Fiel sobre venda ativa e prospecção (sessão da manhã) e o diagnóstico comercial da Imersão de Negócios de 22/09/2026 (funil, script, tempo de resposta). O conteúdo real desta imersão não consta na agenda nem em transcrição: a Lider ou a Djeniffer validam.",
    "capas": [
     {
      "v": "v3",
@@ -414,7 +425,7 @@
    "rev": "r5"
   },
   {
-   "alerta": "PROMESSA SUGERIDA (a aprovar): Estruturar a venda ativa do seu time, da prospecção ao fechamento. Fonte: fala do Tiago Fiel sobre venda ativa e prospecção (sessão da manhã) e o diagnóstico comercial da Imersão de Negócios de 22/09/2026 (funil, script, tempo de resposta). O conteúdo real desta imersão não consta na agenda nem em transcrição: a Lider ou a Djeniffer validam.",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Esta peça leva foto da Djeniffer no layout antigo. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo. PROMESSA SUGERIDA (a aprovar): Estruturar a venda ativa do seu time, da prospecção ao fechamento. Fonte: fala do Tiago Fiel sobre venda ativa e prospecção (sessão da manhã) e o diagnóstico comercial da Imersão de Negócios de 22/09/2026 (funil, script, tempo de resposta). O conteúdo real desta imersão não consta na agenda nem em transcrição: a Lider ou a Djeniffer validam.",
    "capas": [
     {
      "v": "v3",
@@ -456,7 +467,8 @@
     "m/EV-INS-S1_s3.jpg"
    ],
    "titulo": "Amanhã, às 8h, online: Inside Sales",
-   "rev": "r5"
+   "rev": "r5",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Este story leva foto da Djeniffer no layout antigo. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -479,7 +491,8 @@
     "m/EV-INS-S0_s2.jpg"
    ],
    "titulo": "Começa em 30 minutos, Inside Sales online",
-   "rev": "r5"
+   "rev": "r5",
+   "alerta": "SEGURADO ATÉ A REVISÃO DA LAYLA (diretiva da Nicole, 02/12): todo o Liberty passa a usar o layout das 4 referências (caverna, cofre, árvore e correntes), alternando com e sem foto e Marcos e Tiago. Este story leva foto da Djeniffer no layout antigo. A peça fica fora do Agendador até a revisão chegar e você aprovar de novo."
   },
   {
    "capas": [
@@ -535,11 +548,12 @@
    "formato": "Link na bio",
    "hora": "Texto",
    "id": "LB-BOT",
-   "legenda": "BOTÃO 1 (evento da vez, hoje): \"Aula gratuita: Planejamento Estratégico 2027\". Apoio: \"07/12, às 9h, no YouTube. Inscrição gratuita.\" Destino: https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. CTA: \"Faça a sua inscrição gratuita\".\nBOTÃO 2 (próxima imersão, hoje): \"Imersão de Negócios\". Apoio: \"IAM, Americana/SP.\" Destino: [LINK DO EVENTO, a definir; Nicole vai fornecer]. A data só entra quando você confirmar. CTA: \"Conheça a Imersão de Negócios\".\nBOTÃO 3: \"Agenda Liberty 2027\" (eventos, imersões e mentorias online). Destino: [LINK DA AGENDA, a definir; Nicole vai fornecer]. CTA: \"Veja as datas\".\nBOTÃO 4: \"Conheça a Liberty\". Destino: [LINK INSTITUCIONAL, a definir; Nicole vai fornecer]. CTA: \"Saiba mais sobre a Liberty\".\nBotão com marcador de link no destino não vai ao ar até a Nicole fornecer o link; o marcador nunca aparece ao público.",
+   "legenda": "BOTÃO 1 (evento da vez, hoje): \"Aula gratuita: Planejamento Estratégico 2027\". Apoio: \"07/12, às 9h, no YouTube. Inscrição gratuita.\" Destino: https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027. CTA: \"Faça a sua inscrição gratuita\".\nBOTÃO 2 (próxima imersão, hoje): \"Imersão de Negócios\". Apoio: \"8 e 9/12 · IAM, Americana/SP.\" Destino: [LINK DO EVENTO, a definir; Nicole vai fornecer]. Data confirmada pela Nicole em 02/12 (08 e 09/12/2026, 9h às 20h). CTA: \"Conheça a Imersão de Negócios\".\nBOTÃO 3: \"Agenda Liberty 2027\" (eventos, imersões e mentorias online). Destino: [LINK DA AGENDA, a definir; Nicole vai fornecer]. CTA: \"Veja as datas\".\nBOTÃO 4: \"Conheça a Liberty\". Destino: [LINK INSTITUCIONAL, a definir; Nicole vai fornecer]. CTA: \"Saiba mais sobre a Liberty\".\nBotão com marcador de link no destino não vai ao ar até a Nicole fornecer o link; o marcador nunca aparece ao público.",
    "motivo": "Reel é o formato que traz seguidor na Liberty: 252 dos 301 (4,8 por post), e o reel termina em \"link na bio\"; por isso o botão 1 acompanha o assunto do dia. Dos 4 posts da conta sobre a Imersão de Negócios, os 2 do dia do evento trouxeram +6 cada e os 2 de convite trouxeram 0 (amostra pequena, indício). Cliques no link, visitas ao perfil e stories: sem dado. Fonte: Insights de 100 posts, 24/06 a 19/11/2026.",
    "nota": "O link do botão 1 (https://liberty.iamtreinamentos.com.br/lanc-planejamento-2027) foi conferido pelo Web Designer em 02/12 e está no ar. Os links dos destinos 2, 3 e 4 ainda não existem: ficam com marcador, sem URL inventada. Visual do bloco: capa do link na bio (LINK-BIO_capa). Título e subtítulo da capa aprovados pela Nicole em 02/12: \"Liberty Mentoria Empresarial\" e \"Eventos, imersões e mentorias online para empresários.\". Capa v2.",
    "secao": "Link na bio (texto e estrutura)",
-   "titulo": "Botões em ordem de prioridade (máximo 4)"
+   "titulo": "Botões em ordem de prioridade (máximo 4)",
+   "rev": "r6"
   },
   {
    "capas": [

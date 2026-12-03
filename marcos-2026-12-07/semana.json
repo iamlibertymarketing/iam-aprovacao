@@ -101,11 +101,12 @@
      "label": "Opção 3 (quadro provisório)"
     }
    ],
-   "legenda": "Americana/SP, no P7 Eventos. Empresários e líderes aplicando vendas, financeiro, cultura, liderança e marketing na própria empresa. O Dia 2 começa amanhã às 9h.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
+   "legenda": "Em Americana/SP, no P7 Eventos, empresários e líderes aplicaram vendas, financeiro, cultura, liderança e marketing na própria empresa. O Dia 2 começa amanhã às 9h.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Prova do evento no mesmo dia funciona nas contas: Liberty \"1º dia de Imersão de Negócios concluído\" teve 14,6% de taxa e IAM \"DIA 2 Confronto\" deu +10. Em colab com a Liberty, \"Segredo do crescimento\" deu +18 e \"Cenário econômico\" +24. Reel de negócio em colab tem 8 seguidores por post no plano do Marcos. Fonte: Insights do @marcosfiel de 30/11/2026 (21/10 a 30/11 e 2 anos). Fonte do TOP 15: /workspace/analise_top15/insights/marcosfiel_2anos/top15.csv (1.240 posts, 2 anos). Só 4 dos 15 melhores são reels (nº 3, 4, 6 e 10); 11 são fotos. Referência: nº 3 (72 s, +1.795 seguidores) para a duração de 45 a 60 s com cena do evento.",
    "alerta": "[GRAVAR] no evento, vertical, o Marcos ensinando por 45 a 60s contínuos com áudio limpo, mais 5 a 8s da sala cheia; arquivos até 20:30 do Dia 1. PLANO B publicável: se não der, sai na quarta às 08:00, ou fica no lugar o reel M5.",
    "nota": "Colab com @libertymentoria (informativo: o mesmo post aparece nas duas contas). CTA: sem CTA de comentário; link na bio só quando houver destino [a confirmar]. Evitar enquadramento com luz roxa.",
-   "video_em": "Depende da gravação do Marcos no Dia 1 da Imersão (08/12). Sem gravação, o card fica na reserva."
+   "video_em": "Depende da gravação do Marcos no Dia 1 da Imersão (08/12). Sem gravação, o card fica na reserva.",
+   "rev": "r8"
   },
   {
    "id": "M5",
@@ -326,7 +327,7 @@
    ],
    "legenda": "Crença sobre dinheiro costuma ser herdada da família e repetida por anos. Escreva a sua em uma frase e, ao lado, a frase que a Palavra de Deus oferece para essa área. Revise o texto ao longo do fim de semana.\n\n#marcosfiel #lideranca #empresarios #gestao #governar",
    "motivo": "Base: nº 11 dos 2 anos, cartão creme sobre pensamentos (qui 10/04/2025 10:00): +1.068 seguidores, 1.629.425 de alcance, 77.833 interações, 11.319 salvamentos, taxa 4,8%. Da mesma família, o nº 14 (sáb 29/03/2025 07:30) teve +824 e 2.205.740 de alcance. Horário: 18:00 para espaçar do reel das 08:15 no mesmo dia; as referências desta família saíram de manhã (07:30 a 10:39), então este horário é um teste. Fonte: Insights do @marcosfiel, 2 anos (dez/2024 a nov/2026, 1.240 posts), ranking.csv em /workspace/analise_top15/insights/marcosfiel_2anos/.",
-   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo creme #FBF3E8 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Romanos 12:2) e texto à esquerda. DECISÕES PENDENTES (suas): (1) branco ou creme? O branco segue a regra da capa B decidida em 02/12 (opção 1, principal); o creme #FBF3E8 é o da referência nº 11 e o que você definiu em 27/11 (opção 2). Escolha a opção no cartão; (2) fonte do texto: serifa Source Serif Pro (a mais próxima da referência; o post original tem fonte diferente da Agatho).",
+   "nota": "DEVOCIONAL. Versículo para a ARA: Romanos 12:2 (trecho \"transformai-vos pela renovação da vossa mente\"); a Lider confirma antes de publicar. Fundo: branco #FFFFFF na opção 1 (regra da capa B de 02/12) e creme #FBF3E8 na opção 2 (definido pela Lider em 27/11). Sem CTA de comentário. Rosto original, sem luz roxa. Aviso: foto/estático tem mediana de 2 seguidores por post nos 2 anos (385 fotos) e 0,6 nos últimos 100 posts. O ganho vem de poucos posts: 4 fotos somam 78,9% dos 36.613 seguidores de todas as fotos. Por isso o estático desta semana copia um vencedor do top 15; o alcance dos maiores pode ter tido impulsionamento (o export não separa pago de orgânico). DECIDIDO pela Nicole em 02/12: versículo na versão ARA (Romanos 12:2) e texto à esquerda. DECIDIDO pela Nicole em 02/12 às 20:21: branco x creme vira teste (a forma de executar está no alerta acima). DECISÃO PENDENTE (sua): fonte do texto: serifa Source Serif Pro (a mais próxima da referência; o post original tem fonte diferente da Agatho).",
    "ref": {
     "titulo": "Faça um bom dia!",
     "follows": 1068,
@@ -336,8 +337,8 @@
     "link": "https://www.instagram.com/p/DIRFe9bRFVF/",
     "cover": "m/ref_S4.jpg"
    },
-   "alerta": "DECISÃO SUA: branco ou creme? As duas versões estão no cartão (opção 1 branca, opção 2 creme); o texto é o mesmo e fica à esquerda.",
-   "rev": "r7"
+   "alerta": "DECIDIDO pela Nicole em 02/12 às 20:21: fazer TESTE entre branco e creme, para ver qual performa mais. As duas versões estão no cartão (opção 1 branca, opção 2 creme), com o mesmo texto à esquerda. FALTA DEFINIR (sua): como executar o teste. Proposta minha, com premissa explícita: publicar a branca neste sábado, 12/12 às 18:00, e a creme no sábado seguinte, 19/12 às 18:00, no mesmo horário, e comparar seguidores, salvamentos e alcance em 48 h. Você decide.",
+   "rev": "r8"
   },
   {
    "id": "M10",
