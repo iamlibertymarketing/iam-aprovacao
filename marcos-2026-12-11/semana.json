@@ -292,15 +292,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796942100",
      "label": "Capa"
     }
    ],
-   "video": null,
+   "video": "m/EP02.mp4?v=r3-r2-1796942100",
    "legenda": "Todo mundo conhece o cantor que lota estádio e quebra na gestão, e o gestor impecável que não consegue vender uma ideia.\n\nNeste episódio o Marcos separa o empresário em três perfis: o artista, o visionário e o gestor. Quase ninguém reúne os três, e entender qual é o seu muda quem você precisa ter do lado.\n\nSérie Respondendo perguntas de empresários, episódio 2.",
-   "alerta": "Vídeo ainda sendo montado; por enquanto só a capa e a legenda.",
+   "alerta": "Vídeo montado com a câmera que filma o rosto do Marcos.",
    "estilo": "N/A",
-   "corte": null
+   "corte": null,
+   "poster": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796942100"
   },
   {
    "id": "EP03",
