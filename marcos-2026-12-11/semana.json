@@ -7,7 +7,10 @@
   "periodo": "Qui 11/12 a Sáb 20/12/2026",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "3 posts por dia: 08:00 carrossel ou estático, 12:00 episódio da série \"Respondendo perguntas de empresários\" e 19:30 reel de chave. Cartões com aviso \"em produção\" ainda não têm arquivo final e entram aqui para você ver os 10 dias completos. Nada foi agendado.",
+  "alerta": "Tudo pronto para aprovação: 08:00 carrossel ou estático e 19:30 reel de chave, de 11 a 20/12. Os episódios da série \"Respondendo perguntas de empresários\" (12:00) estão no fim da página com a capa sendo refeita pela sua referência nova, e não contam no progresso. Nada foi agendado.",
+  "secoes": {
+   "Série Respondendo perguntas de empresários · capa em ajuste": "Série \"Respondendo perguntas de empresários\" (12:00 de 11 a 20/12). As capas estão sendo refeitas com a referência que você mandou. Fica aqui só para você ver o calendário completo e não entra na contagem do progresso."
+  },
   "estilos": {
    "N/A": "Sem estilo de capa definido"
   },
@@ -22,7 +25,7 @@
    "data": "2026-12-11",
    "hora": "08:00",
    "formato": "Carrossel",
-   "titulo": "Carrossel dos 7 pilares (feito de uma fala real do Marcos)",
+   "titulo": "Carrossel dos 7 pilares (refeito da fala real do Marcos)",
    "capas": [
     {
      "v": "v1",
@@ -35,29 +38,13 @@
     "m/M-1108_s3.jpg",
     "m/M-1108_s4.jpg",
     "m/M-1108_s5.jpg",
-    "m/M-1108_s6.jpg"
+    "m/M-1108_s6.jpg",
+    "m/M-1108_s7.jpg",
+    "m/M-1108_s8.jpg",
+    "m/M-1108_s9.jpg"
    ],
-   "legenda": "Dá para ter dinheiro e ainda sentir falta de tempo, de família, de amor, de propósito.\nProsperidade, para o Marcos, é viver os 7 pilares da vida sem sentir falta de nada.",
-   "nota": "Pronto para aprovação. Versão nova (v2), no lugar do carrossel dos 7 pilares reprovado (mesmo slot de 11/12 às 08:00). Todas as lâminas citam o Marcos na Imersão Acorde Sua Mente, Sábado 01, de 01:29:08 a 01:30:38, na ordem da fala, sem nada inventado (os únicos cortes são bordões repetidos de palco).",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP01",
-   "data": "2026-12-11",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP01 · Criar vários negócios é dom ou ansiedade?",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP01_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "legenda": "Ter ideia nova toda semana parece sinal de talento. Às vezes é. Às vezes é energia espalhada em dez frentes que nunca chegam ao caixa.\n\nNo palco do Liberty Talk, o Rafael trouxe essa dúvida para o Marcos, e a primeira resposta foi um filtro simples: qual é o seu projeto primário? Os outros só fazem sentido quando esse está de pé.\n\nSérie Respondendo perguntas de empresários, episódio 1.",
-   "alerta": "Refazendo com a câmera 1 (rosto do Marcos)",
+   "legenda": "Dá para ter dinheiro e ainda sentir falta de tempo, de família, de amor, de propósito.\nPara o Marcos, prosperar é viver os 7 pilares da vida sem sentir falta de nada.",
+   "nota": "Pronto para aprovação. Refeito do zero com os seus ajustes: capa com o Marcos sorrindo, uma ideia por lâmina, poucas palavras, na ordem exata da fala (Imersão Acorde Sua Mente, Sábado 01, 01:29:20 a 01:30:38). Saiu a frase \"riqueza é o último pilar\".",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1"
@@ -77,7 +64,7 @@
    ],
    "video": "m/R01.mp4",
    "legenda": "Faculdade, pós-graduação, empresa: tudo isso é o carro. Vale investir nele. Mas quem dirige?\n\nNo palco da Imersão Prosperar, o Marcos mostrou que, com o motorista desajustado, o casamento, a empresa e a carreira pagam o preço. Com o motorista bom, até um carro 1.0 vira uma máquina.\n\nEm qual dos dois você mais investiu até hoje?",
-   "nota": "Pronto para aprovação. Corte de palco da Imersão (5 trechos), metáfora do carro e do motorista, sem Porsche.",
+   "nota": "Pronto para aprovação. Corte de palco da Imersão (5 trechos), metáfora do carro e do motorista.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1",
@@ -98,26 +85,7 @@
     }
    ],
    "legenda": "O que aparece por fora nasce na raiz: mentalidade, emoção e relações.\nCuide da raiz e o fruto vem no tempo certo.",
-   "nota": "Pronto para aprovação. Arte no azul da identidade do Marcos com macieira cheia de maçãs (imagem gerada, sem pessoa).",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP02",
-   "data": "2026-12-12",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP02 · Os 3 perfis de empresário",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP02_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "legenda": "Todo mundo conhece o cantor que lota estádio e quebra na gestão, e o gestor impecável que não consegue vender uma ideia.\n\nNeste episódio o Marcos separa o empresário em três perfis: o artista, o visionário e o gestor. Quase ninguém reúne os três, e entender qual é o seu muda quem você precisa ter do lado.\n\nSérie Respondendo perguntas de empresários, episódio 2.",
-   "alerta": "Refazendo com a câmera 1 (rosto do Marcos)",
-   "estilo": "N/A",
+   "nota": "Pronto para aprovação. Ajustado: foto real do Marcos na porta da Mercedes (clipe lifestyle do Drive), com o preset Marcos. É a única peça da semana com carro.",
    "corte": null,
    "rev": "r1"
   },
@@ -136,7 +104,7 @@
    ],
    "video": "m/R02.mp4",
    "legenda": "Muita gente culpa a meta. O Marcos aponta o detalhe que ficou de fora: para cada meta, existe a pessoa merecedora dela.\n\nAntes de definir o que você quer alcançar, responda: quem você precisa se tornar para acessar o que ainda não acessou? E do que você precisa se despojar para chegar lá?",
-   "nota": "Pronto para aprovação. Ouça o final dos cortes antes de aprovar.",
+   "nota": "Pronto para aprovação. Ajustado: saiu o retângulo embaixo do vídeo (a legenda antiga da live foi apagada da imagem) e a capa foi refeita com sombra suave.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1",
@@ -148,6 +116,7 @@
    "hora": "08:00",
    "formato": "Estático",
    "titulo": "\"O time vai ser sempre o espelho do líder.\"",
+   "estilo": "N/A",
    "capas": [
     {
      "v": "v1",
@@ -157,26 +126,6 @@
    ],
    "legenda": "O time vai ser sempre o espelho do líder.\nOlhe para a sua equipe hoje e comece pelo que você pode ajustar em você.",
    "nota": "Pronto para aprovação. Foto de palco com a frase.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP03",
-   "data": "2026-12-13",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP03 · Dois sócios ou dois braços",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP03_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "legenda": "Tração é rara. Quem sabe fazer o negócio andar costuma achar que também precisa saber controlar cada número.\n\nA orientação do Marcos para quem é forte em criar: buscar sócios e parceiros com competências diferentes das suas. Juntos, vocês constroem o que nenhum dos dois construiria sozinho.\n\nSérie Respondendo perguntas de empresários, episódio 3.",
-   "alerta": "Refazendo com a câmera 1 (rosto do Marcos)",
-   "estilo": "N/A",
    "corte": null,
    "rev": "r1"
   },
@@ -195,7 +144,7 @@
    ],
    "video": "m/R03.mp4",
    "legenda": "A empresa cresce, a equipe cresce, o faturamento cresce. E a fundação, acompanha?\n\nUma casa sem fundação adequada cai com qualquer vento. Com a empresa acontece o mesmo quando o CEO, o dono e os líderes não investem em inteligência emocional e autoconhecimento na mesma medida em que o negócio avança.\n\nCrescimento sustentável começa por dentro.",
-   "nota": "Pronto para aprovação. Ouça o final dos cortes antes de aprovar.",
+   "nota": "Pronto para aprovação. Ajustado: capa nova com um quadro melhor (Marcos olhando para a câmera).",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1",
@@ -216,49 +165,30 @@
     }
    ],
    "legenda": "A ordem começa por dentro: primeiro a mente, depois o tempo, a casa e, então, a empresa.\nEssa é a sequência de quem governa.",
-   "nota": "Pronto para aprovação. Fundo creme, caixa dourada.",
+   "nota": "Pronto para aprovação. Ajustado: GOVERNO menor.",
    "corte": null,
    "rev": "r1"
-  },
-  {
-   "id": "EP04",
-   "data": "2026-12-14",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP04 · Quatro empresas, um caixa",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP04_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/EP04.mp4",
-   "legenda": "Quem tem mais de um CNPJ conhece a cena: uma empresa vai bem e acaba cobrindo o buraco da outra sem ninguém perceber.\n\nA resposta do Marcos começa pelo DRE de cada empresa, linha por linha, mês a mês e por caixa. Com isso, cada negócio passa a ter previsibilidade própria.\n\nSérie Respondendo perguntas de empresários, episódio 4.",
-   "nota": "Pronto para aprovação. Passa por um ajuste final de legenda; se o vídeo mudar, atualizo este mesmo link.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/EP04_v1_capa-1080x1920.jpg"
   },
   {
    "id": "R04",
    "data": "2026-12-14",
    "hora": "19:30",
    "formato": "Reel",
-   "titulo": "Palco · reel de chave (a definir o trecho)",
+   "titulo": "Palco · Olha o fruto",
    "capas": [
     {
      "v": "v1",
-     "src": "m/R04_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
+     "src": "m/R04_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
     }
    ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: reel de palco ainda não editado. Não precisa decidir agora.",
+   "video": "m/R04.mp4",
+   "legenda": "Como saber se existe um bloqueio? Olhe para o fruto.\n\nTempo, casamento, empresa: tudo o que você quer e ainda não colhe aponta para alguma coisa na raiz emocional. No palco da Imersão, o Marcos mostrou onde começar a olhar.\n\nQual fruto da sua vida está pedindo atenção na raiz?",
+   "nota": "Pronto para aprovação. Corte de palco da Imersão Acorde Sua Mente (Sábado 02): como saber se existe bloqueio emocional olhando para o fruto. A única gravação desse trecho no Drive é a versão 1080p, então a imagem é um pouco menos nítida que os cortes em 4K.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r1",
+   "poster": "m/R04_v1_capa-reel-1080x1920.jpg"
   },
   {
    "id": "P04",
@@ -266,6 +196,7 @@
    "hora": "08:00",
    "formato": "Estático",
    "titulo": "\"Governe melhor aquilo que você tem\" (estático)",
+   "estilo": "N/A",
    "capas": [
     {
      "v": "v1",
@@ -274,27 +205,7 @@
     }
    ],
    "legenda": "Começa pelo que já está na sua mão: o seu tempo, a sua casa, a sua equipe, o caixa deste mês.\nCuidar bem do que você já tem é governar a vida nos 7 pilares, e é assim que o próximo passo aparece.",
-   "nota": "Pronto para aprovação, 1080x1440 como os outros estáticos. É a versão estática do reel lifestyle que você não aprovou (mesma frase). Ocupa o slot das 08:00 de 15/12, que era do carrossel de Israel (travado por falta de fotos), e a foto é de Israel, então o dia mantém o tom de viagem.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP05",
-   "data": "2026-12-15",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP05 · A empresa que suga o lucro",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP05_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "legenda": "Empréstimo entre empresas do mesmo dono parece solução. Sem projeção de devolução, vira dreno.\n\nNa continuação da resposta, o Marcos mostra como a projeção mês a mês revela quando a empresa que recebeu pode devolver e se faz sentido manter todas abertas.\n\nSérie Respondendo perguntas de empresários, episódio 5.",
-   "alerta": "EM PRODUÇÃO: a capa e a legenda estão prontas, o vídeo ainda será editado.",
-   "estilo": "N/A",
+   "nota": "Pronto para aprovação. Ajustado: Marcos centralizado (foto de Israel).",
    "corte": null,
    "rev": "r1"
   },
@@ -303,19 +214,21 @@
    "data": "2026-12-15",
    "hora": "19:30",
    "formato": "Reel",
-   "titulo": "Reel de chave (a definir; o lifestyle reprovado saiu deste slot)",
+   "titulo": "Podcast · Saber multiplicar",
    "capas": [
     {
      "v": "v1",
-     "src": "m/R05_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
+     "src": "m/R05_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
     }
    ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: este slot era do reel lifestyle, que você reprovou e virou o estático das 08:00. Falta definir o reel de chave deste dia (palco, live ou podcast).",
+   "video": "m/R05.mp4",
+   "legenda": "Pró-labore de 50 mil, gasto de 60. Pró-labore de 100 mil, gasto de 120.\n\nQuando a escassez vira âncora emocional, o dinheiro entra e escorre. Multiplicar começa por destravar o que está dentro.",
+   "nota": "Pronto para aprovação. Corte do podcast Embaixadores: pró-labore de 50 mil, gasto de 60, e a âncora emocional da escassez.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r1",
+   "poster": "m/R05_v1_capa-reel-1080x1920.jpg"
   },
   {
    "id": "P05",
@@ -327,31 +240,12 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P05_v1_ph_prod_est.jpg",
-     "label": "Em produção"
+     "src": "m/P05_v1_estatico.jpg",
+     "label": "Arte"
     }
    ],
-   "legenda": "Legenda sai junto com a arte.",
-   "alerta": "EM PRODUÇÃO: frase literal de uma live do Marcos (conferida com a transcrição).",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP06",
-   "data": "2026-12-16",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP06 · Sócio confiável",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP06_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "legenda": "Sociedade virou assunto de todo grupo de empresário, e quase toda história de sociedade que deu errado começa com confiança dada rápido demais.\n\nO Daniel perguntou como encontrar sócios e gestores bons e confiáveis. O Marcos respondeu com benchmark e com o modelo de sócio gestor, aquele que põe a mão na massa e faz a operação acontecer.\n\nSérie Respondendo perguntas de empresários, episódio 6.",
-   "alerta": "EM PRODUÇÃO: a capa e a legenda estão prontas, o vídeo ainda será editado.",
-   "estilo": "N/A",
+   "legenda": "Inegociável é aquilo que acontece com sol, com chuva, com agenda cheia.\nEscolha os seus inegociáveis para 2027 e honre cada um deles.",
+   "nota": "Pronto para aprovação. Frase literal da live L02_03, fundo azul da identidade.",
    "corte": null,
    "rev": "r1"
   },
@@ -360,54 +254,42 @@
    "data": "2026-12-16",
    "hora": "19:30",
    "formato": "Reel",
-   "titulo": "Live · reel de chave (a definir o trecho)",
+   "titulo": "Live · Dependente de Jesus",
    "capas": [
     {
      "v": "v1",
-     "src": "m/R06_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
+     "src": "m/R06_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
     }
    ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: reel ainda não editado.",
+   "video": "m/R06.mp4",
+   "legenda": "Use o dinheiro e não deixe o dinheiro usar você. Quem vive dependente do dinheiro, amanhã vai depender da próxima novidade que sair.\n\nPara o Marcos, a dependência que sustenta a vida é Jesus. Quais dependências você precisa mudar em 2027?",
+   "nota": "Pronto para aprovação. Corte de live gravada em casa: use o dinheiro e não deixe o dinheiro usar você; a dependência que sustenta a vida é Jesus. Entrou no lugar do corte \"Não mude a decisão\", que era uma live dentro do carro e com textos da edição antiga que não saíam da imagem.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r1",
+   "poster": "m/R06_v1_capa-reel-1080x1920.jpg"
   },
   {
    "id": "P06",
    "data": "2026-12-17",
    "hora": "08:00",
    "formato": "Carrossel",
-   "titulo": "Lifestyle · sítio e família",
+   "titulo": "Lifestyle · Rotina dos sonhos",
    "capas": [
     {
      "v": "v1",
-     "src": "m/P06_v1_ph_prod_car.jpg",
-     "label": "Em produção"
+     "src": "m/P06_v1_slide-01.jpg",
+     "label": "Lâmina 1"
     }
    ],
-   "legenda": "Legenda sai junto com a arte.",
-   "alerta": "EM PRODUÇÃO: ainda não achei foto de família com o Marcos confirmado. Se não achar, este post vira só sítio.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP07",
-   "data": "2026-12-17",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP07 · Franqueado não é sócio",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP07_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
+   "slides": [
+    "m/P06_s2.jpg",
+    "m/P06_s3.jpg",
+    "m/P06_s4.jpg"
    ],
-   "legenda": "Abrir unidade atrás de unidade seduz qualquer empresário. O que sustenta a expansão são as pessoas certas ao lado.\n\nNeste episódio o Marcos explica a diferença entre franqueado e sócio, e por que caminhar junto pede tempo para enxergar se a pessoa compartilha os mesmos valores.\n\nSérie Respondendo perguntas de empresários, episódio 7.",
-   "alerta": "EM PRODUÇÃO: a capa e a legenda estão prontas, o vídeo ainda será editado.",
+   "legenda": "Meta mostra onde você quer chegar. A rotina dos sonhos mostra como você quer viver até lá.\nComo seria um dia comum da vida que você escolheu?",
+   "nota": "Pronto para aprovação. Fotos reais do Marcos em Israel e no jardim, com a fala literal da live L03_06 (\"defina a rotina dos sonhos\"). Não achei no Drive foto do Marcos com a família; se você tiver, troco uma lâmina.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1"
@@ -417,19 +299,21 @@
    "data": "2026-12-17",
    "hora": "19:30",
    "formato": "Reel",
-   "titulo": "Podcast · reel de chave (a definir o trecho)",
+   "titulo": "Podcast · Testa até dar certo",
    "capas": [
     {
      "v": "v1",
-     "src": "m/R07_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
+     "src": "m/R07_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
     }
    ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: reel ainda não editado.",
+   "video": "m/R07.mp4",
+   "legenda": "Feedback é devolução. Deu errado, ajusta e faz de novo.\n\nQuem tem o emocional forte testa até dar certo. É o pilar emocional que segura alguém no mesmo nível financeiro ou leva para o próximo.",
+   "nota": "Pronto para aprovação. Corte do podcast Embaixadores: emocional frágil desiste, emocional forte testa até dar certo.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r1",
+   "poster": "m/R07_v1_capa-reel-1080x1920.jpg"
   },
   {
    "id": "P07",
@@ -441,31 +325,12 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P07_v1_ph_prod_est.jpg",
-     "label": "Em produção"
+     "src": "m/P07_v1_estatico.jpg",
+     "label": "Arte"
     }
    ],
-   "legenda": "Legenda sai junto com a arte.",
-   "alerta": "EM PRODUÇÃO: frase literal de uma live do Marcos.",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP08",
-   "data": "2026-12-18",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP08 · O DNA do fundador",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP08_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
-   ],
-   "legenda": "Quando uma rede cresce, o que se espalha junto com a marca é o jeito de quem fundou.\n\nO Marcos conta como colocar no contrato do sócio cotista a participação obrigatória da equipe no evento de cultura, para que cada unidade conheça o DNA da empresa.\n\nSérie Respondendo perguntas de empresários, episódio 8.",
-   "alerta": "EM PRODUÇÃO: a capa e a legenda estão prontas, o vídeo ainda será editado.",
-   "estilo": "N/A",
+   "legenda": "A casa ainda está subindo e a varanda já tem luz acesa.\nConstruir e viver acontecem juntos. Viva hoje.",
+   "nota": "Pronto para aprovação. Frase literal da live L02_10; arte gerada de uma casa em construção com a varanda já iluminada.",
    "corte": null,
    "rev": "r1"
   },
@@ -474,54 +339,45 @@
    "data": "2026-12-18",
    "hora": "19:30",
    "formato": "Reel",
-   "titulo": "Palco · reel de chave (a definir o trecho)",
+   "titulo": "Palco · A gente só não tem você",
    "capas": [
     {
      "v": "v1",
-     "src": "m/R08_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
+     "src": "m/R08_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
     }
    ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: reel ainda não editado.",
+   "video": "m/R08.mp4",
+   "legenda": "\"A gente tem tudo. A gente só não tem você.\"\n\nNo palco da Imersão Prosperar, o Marcos contou a história do José: esforçado, honesto, dono de uma padaria que cresceu. No fim, revelou quem era o José.\n\nFamília e tempo são o que tem mais valor.",
+   "nota": "Pronto para aprovação. Corte de palco da Imersão Prosperar: o fim da história do José, que perde a família e o tempo.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r1",
+   "poster": "m/R08_v1_capa-reel-1080x1920.jpg"
   },
   {
    "id": "P08",
    "data": "2026-12-19",
    "hora": "08:00",
    "formato": "Carrossel",
-   "titulo": "Palco · carrossel de fotos",
+   "titulo": "Palco · Produtividade constrói riqueza",
    "capas": [
     {
      "v": "v1",
-     "src": "m/P08_v1_ph_prod_car.jpg",
-     "label": "Em produção"
+     "src": "m/P08_v1_slide-01.jpg",
+     "label": "Lâmina 1"
     }
    ],
-   "legenda": "Legenda sai junto com a arte.",
-   "alerta": "EM PRODUÇÃO: 4 a 5 fotos de palco que ainda não entraram em outros posts.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "EP09",
-   "data": "2026-12-19",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Série · EP09 · Gerar valor na mesa",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/EP09_v1_capa-1080x1920.jpg",
-     "label": "Capa"
-    }
+   "slides": [
+    "m/P08_s2.jpg",
+    "m/P08_s3.jpg",
+    "m/P08_s4.jpg",
+    "m/P08_s5.jpg",
+    "m/P08_s6.jpg",
+    "m/P08_s7.jpg"
    ],
-   "legenda": "Sentar numa mesa com pessoas que faturam muito mais do que você pode dar vontade de ficar calado.\n\nA resposta do Marcos: sempre existe algo que você pode contribuir. O que é óbvio para você pode ser um milagre para outra pessoa, e ouvir e perguntar bem já faz você sair dessa mesa mais sábio.\n\nSérie Respondendo perguntas de empresários, episódio 9.",
-   "alerta": "EM PRODUÇÃO: a capa e a legenda estão prontas, o vídeo ainda será editado.",
+   "legenda": "Espiritual, propósito, mental, emocional, relacionamento e físico.\nQuem cuida desses seis pilares vive em outra velocidade, e a riqueza chega como consequência.",
+   "nota": "Pronto para aprovação. Fotos de palco que ainda não entraram em outros posts, com a fala do Sábado 02 (00:33 a 00:34) na ordem.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1"
@@ -531,19 +387,21 @@
    "data": "2026-12-19",
    "hora": "19:30",
    "formato": "Reel",
-   "titulo": "Live · reel de chave (a definir o trecho)",
+   "titulo": "Live · 2027 vai ser um ano igual",
    "capas": [
     {
      "v": "v1",
-     "src": "m/R09_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
+     "src": "m/R09_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
     }
    ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: reel ainda não editado.",
+   "video": "m/R09.mp4",
+   "legenda": "2027 vai ter 365 dias, dias de 24 horas e muitos desafios, como qualquer outro ano. O que coloca você na frente é definir quem você precisa ser.\n\nDefina os seus objetivos para 2027 começando pela pessoa que você precisa se tornar. Quem você precisa ser em 2027?",
+   "nota": "Pronto para aprovação. Corte de live gravada em casa: 2027 tem as mesmas 24 horas e muitos desafios; quem define quem precisa ser sai na frente. Entrou no lugar do corte \"Paz e pressão\", que era uma live dentro do carro e com textos da edição antiga no meio da tela.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r1",
+   "poster": "m/R09_v1_capa-reel-1080x1920.jpg"
   },
   {
    "id": "P09",
@@ -555,12 +413,213 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P09_v1_ph_prod_est.jpg",
-     "label": "Em produção"
+     "src": "m/P09_v1_estatico.jpg",
+     "label": "Arte"
     }
    ],
-   "legenda": "Legenda sai junto com a arte.",
-   "alerta": "EM PRODUÇÃO: frase literal de uma live do Marcos.",
+   "legenda": "Sucesso, para o Marcos, é sobre viver.\nEscolha a vida que você quer e desfrute dela enquanto constrói.",
+   "nota": "Pronto para aprovação. Frase literal da live L03_04.",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "R10",
+   "data": "2026-12-20",
+   "hora": "19:30",
+   "formato": "Reel",
+   "titulo": "Palco · Cuida de você",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/R10_v1_capa-reel-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/R10.mp4",
+   "legenda": "Faz quanto tempo que você não cuida de você?\n\nA gente consegue dar aquilo que tem. Quem vive se doando sem se encher chega vazio para a família, para a empresa e para si mesmo.",
+   "nota": "Pronto para aprovação. Corte de palco da Imersão Prosperar. Este slot era lifestyle; como você vai ensinar o reel lifestyle, entrou um corte de palco.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1",
+   "poster": "m/R10_v1_capa-reel-1080x1920.jpg"
+  },
+  {
+   "id": "EP01",
+   "data": "2026-12-11",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP01 · Criar vários negócios é dom ou ansiedade?",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP01_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Ter ideia nova toda semana parece sinal de talento. Às vezes é. Às vezes é energia espalhada em dez frentes que nunca chegam ao caixa.\n\nNo palco do Liberty Talk, o Rafael trouxe essa dúvida para o Marcos, e a primeira resposta foi um filtro simples: qual é o seu projeto primário? Os outros só fazem sentido quando esse está de pé.\n\nSérie Respondendo perguntas de empresários, episódio 1.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP02",
+   "data": "2026-12-12",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP02 · Os 3 perfis de empresário",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP02_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Todo mundo conhece o cantor que lota estádio e quebra na gestão, e o gestor impecável que não consegue vender uma ideia.\n\nNeste episódio o Marcos separa o empresário em três perfis: o artista, o visionário e o gestor. Quase ninguém reúne os três, e entender qual é o seu muda quem você precisa ter do lado.\n\nSérie Respondendo perguntas de empresários, episódio 2.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP03",
+   "data": "2026-12-13",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP03 · Dois sócios ou dois braços",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP03_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Tração é rara. Quem sabe fazer o negócio andar costuma achar que também precisa saber controlar cada número.\n\nA orientação do Marcos para quem é forte em criar: buscar sócios e parceiros com competências diferentes das suas. Juntos, vocês constroem o que nenhum dos dois construiria sozinho.\n\nSérie Respondendo perguntas de empresários, episódio 3.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP04",
+   "data": "2026-12-14",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP04 · Quatro empresas, um caixa",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP04_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Quem tem mais de um CNPJ conhece a cena: uma empresa vai bem e acaba cobrindo o buraco da outra sem ninguém perceber.\n\nA resposta do Marcos começa pelo DRE de cada empresa, linha por linha, mês a mês e por caixa. Com isso, cada negócio passa a ter previsibilidade própria.\n\nSérie Respondendo perguntas de empresários, episódio 4.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP05",
+   "data": "2026-12-15",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP05 · A empresa que suga o lucro",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP05_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Empréstimo entre empresas do mesmo dono parece solução. Sem projeção de devolução, vira dreno.\n\nNa continuação da resposta, o Marcos mostra como a projeção mês a mês revela quando a empresa que recebeu pode devolver e se faz sentido manter todas abertas.\n\nSérie Respondendo perguntas de empresários, episódio 5.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP06",
+   "data": "2026-12-16",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP06 · Sócio confiável",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP06_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Sociedade virou assunto de todo grupo de empresário, e quase toda história de sociedade que deu errado começa com confiança dada rápido demais.\n\nO Daniel perguntou como encontrar sócios e gestores bons e confiáveis. O Marcos respondeu com benchmark e com o modelo de sócio gestor, aquele que põe a mão na massa e faz a operação acontecer.\n\nSérie Respondendo perguntas de empresários, episódio 6.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP07",
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP07 · Franqueado não é sócio",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP07_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Abrir unidade atrás de unidade seduz qualquer empresário. O que sustenta a expansão são as pessoas certas ao lado.\n\nNeste episódio o Marcos explica a diferença entre franqueado e sócio, e por que caminhar junto pede tempo para enxergar se a pessoa compartilha os mesmos valores.\n\nSérie Respondendo perguntas de empresários, episódio 7.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP08",
+   "data": "2026-12-18",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP08 · O DNA do fundador",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP08_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Quando uma rede cresce, o que se espalha junto com a marca é o jeito de quem fundou.\n\nO Marcos conta como colocar no contrato do sócio cotista a participação obrigatória da equipe no evento de cultura, para que cada unidade conheça o DNA da empresa.\n\nSérie Respondendo perguntas de empresários, episódio 8.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "EP09",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Série · EP09 · Gerar valor na mesa",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/EP09_v1_capa-1080x1920.jpg",
+     "label": "Capa"
+    }
+   ],
+   "legenda": "Sentar numa mesa com pessoas que faturam muito mais do que você pode dar vontade de ficar calado.\n\nA resposta do Marcos: sempre existe algo que você pode contribuir. O que é óbvio para você pode ser um milagre para outra pessoa, e ouvir e perguntar bem já faz você sair dessa mesa mais sábio.\n\nSérie Respondendo perguntas de empresários, episódio 9.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
+   "estilo": "N/A",
    "corte": null,
    "rev": "r1"
   },
@@ -570,6 +629,7 @@
    "hora": "12:00",
    "formato": "Reel",
    "titulo": "Série · EP10 · Comportamento inegociável",
+   "secao": "Série Respondendo perguntas de empresários · capa em ajuste",
    "capas": [
     {
      "v": "v1",
@@ -578,26 +638,7 @@
     }
    ],
    "legenda": "Toda empresa diz que tem valores. Poucas sabem dizer o que é inegociável e o que acontece quando alguém não cumpre.\n\nNeste episódio o Marcos fala de reuniões firmes, focadas no comportamento, e de como o líder conduz a conversa com quem chega atrasado: o comportamento é tratado como algo que não combina com quem a pessoa quer ser ali dentro.\n\nSérie Respondendo perguntas de empresários, episódio 10.",
-   "alerta": "EM PRODUÇÃO: a capa e a legenda estão prontas, o vídeo ainda será editado.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "R10",
-   "data": "2026-12-20",
-   "hora": "19:30",
-   "formato": "Reel",
-   "titulo": "Lifestyle · reel de chave (outros takes, outra trilha trap)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/R10_v1_ph_prod_reel.jpg",
-     "label": "Em produção"
-    }
-   ],
-   "legenda": "Legenda sai junto com o vídeo.",
-   "alerta": "EM PRODUÇÃO: reel ainda não editado.",
+   "alerta": "A capa da série está sendo refeita com a referência que você mandou (fonte Agatho e Respondendo empresários em destaque).",
    "estilo": "N/A",
    "corte": null,
    "rev": "r1"
