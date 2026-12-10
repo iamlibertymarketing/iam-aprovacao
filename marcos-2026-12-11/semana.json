@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "marcos-2026-12-11",
-  "rev": "r3",
+  "rev": "r4",
   "cachebust": true,
   "conta": "@marcosfiel",
   "titulo": "Marcos · 11 a 20/12",
@@ -29,26 +29,26 @@
    "titulo": "Carrossel dos 7 pilares (refeito da fala real do Marcos)",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/M-1108_v2_slide-01.jpg?v=r3-r2",
+     "v": "v3",
+     "src": "m/M-1108_v3_slide-01.jpg?v=r4-r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/M-1108_s2.jpg?v=r3-r2",
-    "m/M-1108_s3.jpg?v=r3-r2",
-    "m/M-1108_s4.jpg?v=r3-r2",
-    "m/M-1108_s5.jpg?v=r3-r2",
-    "m/M-1108_s6.jpg?v=r3-r2",
-    "m/M-1108_s7.jpg?v=r3-r2",
-    "m/M-1108_s8.jpg?v=r3-r2",
-    "m/M-1108_s9.jpg?v=r3-r2"
+    "m/M-1108_s2.jpg?v=r4-r3",
+    "m/M-1108_s3.jpg?v=r4-r3",
+    "m/M-1108_s4.jpg?v=r4-r3",
+    "m/M-1108_s5.jpg?v=r4-r3",
+    "m/M-1108_s6.jpg?v=r4-r3",
+    "m/M-1108_s7.jpg?v=r4-r3",
+    "m/M-1108_s8.jpg?v=r4-r3",
+    "m/M-1108_s9.jpg?v=r4-r3"
    ],
    "legenda": "Dá para ter dinheiro e ainda sentir falta de tempo, de família, de amor, de propósito.\nPara o Marcos, prosperar é viver os 7 pilares da vida sem sentir falta de nada.",
-   "nota": "Ajustado: a foto do Marcos na lâmina 1 estava esticada e agora está na proporção original. Da lâmina 2 em diante o texto ficou 20% menor, com quebras naturais de linha e sem palavra sozinha. Mesma fala, na mesma ordem. Seguiu as referências de carrossel do Marcos.",
+   "nota": "Ajustado pelas suas referências de carrossel: fonte Inter, texto pequeno, caixas branca e dourada empilhadas na capa (como \"Você não bate em você\") e lâminas navy e creme com texto pequeno. A lâmina 2 segue o estilo navy com texto à esquerda. Palavra-chave na caixa dourada, assinatura M.F. pequena. Mesma fala, na mesma ordem.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
   },
   {
    "id": "P01",
@@ -60,7 +60,7 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/P01_v2_post-01-estatico-fruto.jpg?v=r3-r2",
+     "src": "m/P01_v2_post-01-estatico-fruto.jpg?v=r4-r2",
      "label": "Arte"
     }
    ],
@@ -78,17 +78,17 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/R02_v2_capa-reel-1080x1920.jpg?v=r3-r2-1796941243",
+     "src": "m/R02_v2_capa-reel-1080x1920.jpg?v=r4-r2-1796941243",
      "label": "Capa"
     }
    ],
-   "video": "m/R02.mp4?v=r3-r2-1796941243",
+   "video": "m/R02.mp4?v=r4-r2-1796941243",
    "legenda": "Muita gente culpa a meta. O Marcos aponta o detalhe que ficou de fora: para cada meta, existe a pessoa merecedora dela.\n\nAntes de definir o que você quer alcançar, responda: quem você precisa se tornar para acessar o que ainda não acessou? E do que você precisa se despojar para chegar lá?",
    "nota": "Ajustado: saiu o retângulo embaixo do vídeo. Antes a legenda queimada da live era apagada da imagem e isso deixava um borrão. Agora o enquadramento usa só a parte do vídeo acima dela, sem apagar nada. Capa com sombra bem mais suave.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r2",
-   "poster": "m/R02_v2_capa-reel-1080x1920.jpg?v=r3-r2-1796941243"
+   "poster": "m/R02_v2_capa-reel-1080x1920.jpg?v=r4-r2-1796941243"
   },
   {
    "id": "R03",
@@ -99,17 +99,17 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/R03_v2_capa-reel-1080x1920.jpg?v=r3-r2-1796920547",
+     "src": "m/R03_v2_capa-reel-1080x1920.jpg?v=r4-r2-1796920547",
      "label": "Capa"
     }
    ],
-   "video": "m/R03.mp4?v=r3-r2-1796920547",
+   "video": "m/R03.mp4?v=r4-r2-1796920547",
    "legenda": "A empresa cresce, a equipe cresce, o faturamento cresce. E a fundação, acompanha?\n\nUma casa sem fundação adequada cai com qualquer vento. Com a empresa acontece o mesmo quando o CEO, o dono e os líderes não investem em inteligência emocional e autoconhecimento na mesma medida em que o negócio avança.\n\nCrescimento sustentável começa por dentro.",
    "nota": "Ajustado: capa nova com outro quadro: Marcos nítido, olhos abertos, boca natural. O vídeo não mudou.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r2",
-   "poster": "m/R03_v2_capa-reel-1080x1920.jpg?v=r3-r2-1796920547"
+   "poster": "m/R03_v2_capa-reel-1080x1920.jpg?v=r4-r2-1796920547"
   },
   {
    "id": "P02",
@@ -121,7 +121,7 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/P02_v2_post-02-estatico-governo.jpg?v=r3-r2",
+     "src": "m/P02_v2_post-02-estatico-governo.jpg?v=r4-r2",
      "label": "Arte"
     }
    ],
@@ -139,17 +139,17 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/R04_v2_capa-reel-1080x1920.jpg?v=r3-r2-1796934687",
+     "src": "m/R04_v2_capa-reel-1080x1920.jpg?v=r4-r2-1796934687",
      "label": "Capa"
     }
    ],
-   "video": "m/R04.mp4?v=r3-r2-1796934687",
+   "video": "m/R04.mp4?v=r4-r2-1796934687",
    "legenda": "Como saber se existe um bloqueio? Olhe para o fruto.\n\nTempo, casamento, empresa: tudo o que você quer e ainda não colhe aponta para alguma coisa na raiz emocional. No palco da Imersão, o Marcos mostrou onde começar a olhar.\n\nQual fruto da sua vida está pedindo atenção na raiz?",
    "nota": "Ajustado: texto da capa mais alto. O vídeo não mudou.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r2",
-   "poster": "m/R04_v2_capa-reel-1080x1920.jpg?v=r3-r2-1796934687"
+   "poster": "m/R04_v2_capa-reel-1080x1920.jpg?v=r4-r2-1796934687"
   },
   {
    "id": "P04",
@@ -161,7 +161,7 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/P04_v2_estatico.jpg?v=r3-r2",
+     "src": "m/P04_v2_estatico.jpg?v=r4-r2",
      "label": "Arte"
     }
    ],
@@ -180,7 +180,7 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/P05_v2_estatico.jpg?v=r3-r2",
+     "src": "m/P05_v2_estatico.jpg?v=r4-r2",
      "label": "Arte"
     }
    ],
@@ -197,21 +197,21 @@
    "titulo": "Lifestyle · Rotina dos sonhos",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/P06_v2_slide-01.jpg?v=r3-r2",
+     "v": "v3",
+     "src": "m/P06_v3_slide-01.jpg?v=r4-r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P06_s2.jpg?v=r3-r2",
-    "m/P06_s3.jpg?v=r3-r2",
-    "m/P06_s4.jpg?v=r3-r2"
+    "m/P06_s2.jpg?v=r4-r3",
+    "m/P06_s3.jpg?v=r4-r3",
+    "m/P06_s4.jpg?v=r4-r3"
    ],
    "legenda": "Meta mostra onde você quer chegar. A rotina dos sonhos mostra como você quer viver até lá.\nComo seria um dia comum da vida que você escolheu?",
-   "nota": "Mesma copy que você aprovou. Design refeito na referência \"Conselho pra minha filha\": foto real do Marcos cobrindo toda a lâmina, texto pequeno em barras navy e a palavra-chave na caixa dourada. A lâmina 4 agora também é foto. Ainda sem foto de família no Drive.",
+   "nota": "Mesma copy. Design refeito na referência \"Conselho pra minha filha\": foto real do Marcos cobrindo toda a lâmina, caixinhas pequenas douradas e navy com texto Inter no alto, longe do rosto. Sem degradê e sem assinatura.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
   },
   {
    "id": "P07",
@@ -223,7 +223,7 @@
    "capas": [
     {
      "v": "v2",
-     "src": "m/P07_v2_estatico.jpg?v=r3-r2",
+     "src": "m/P07_v2_estatico.jpg?v=r4-r2",
      "label": "Arte"
     }
    ],
@@ -240,24 +240,24 @@
    "titulo": "Palco · Produtividade constrói riqueza",
    "capas": [
     {
-     "v": "v2",
-     "src": "m/P08_v2_slide-01.jpg?v=r3-r2",
+     "v": "v3",
+     "src": "m/P08_v3_slide-01.jpg?v=r4-r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P08_s2.jpg?v=r3-r2",
-    "m/P08_s3.jpg?v=r3-r2",
-    "m/P08_s4.jpg?v=r3-r2",
-    "m/P08_s5.jpg?v=r3-r2",
-    "m/P08_s6.jpg?v=r3-r2",
-    "m/P08_s7.jpg?v=r3-r2"
+    "m/P08_s2.jpg?v=r4-r3",
+    "m/P08_s3.jpg?v=r4-r3",
+    "m/P08_s4.jpg?v=r4-r3",
+    "m/P08_s5.jpg?v=r4-r3",
+    "m/P08_s6.jpg?v=r4-r3",
+    "m/P08_s7.jpg?v=r4-r3"
    ],
    "legenda": "Espiritual, propósito, mental, emocional, relacionamento e físico.\nQuem cuida desses seis pilares vive em outra velocidade, e a riqueza chega como consequência.",
-   "nota": "Refeito da fala real do Marcos (Imersão Acorde Sua Mente, Sábado 02, 00:33 a 00:34), na ordem. Alterna foto de palco e fundo creme, com texto pequeno e palavra-chave na caixa dourada. Fotos de palco novas, sem esticar.",
+   "nota": "Ajustado pelas suas referências: fotos de palco cheias alternando com lâminas creme, texto pequeno em Inter, caixinhas navy e palavra-chave na caixa dourada, assinatura M.F. pequena. Mesma fala real (Sábado 02), na ordem.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
   },
   {
    "id": "EP01",
@@ -270,16 +270,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796941249",
+     "src": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796941249",
      "label": "Capa"
     }
    ],
-   "video": "m/EP01.mp4?v=r3-r2-1796941249",
+   "video": "m/EP01.mp4?v=r4-r2-1796941249",
    "legenda": "Ter ideia nova toda semana parece sinal de talento. Às vezes é. Às vezes é energia espalhada em dez frentes que nunca chegam ao caixa.\n\nNo palco do Liberty Talk, o Rafael trouxe essa dúvida para o Marcos, e a primeira resposta foi um filtro simples: qual é o seu projeto primário? Os outros só fazem sentido quando esse está de pé.\n\nSérie Respondendo perguntas de empresários, episódio 1.",
    "alerta": "Vídeo montado com a câmera que filma o rosto do Marcos.",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796941249"
+   "poster": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796941249"
   },
   {
    "id": "EP02",
@@ -292,16 +292,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796942100",
+     "src": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796942100",
      "label": "Capa"
     }
    ],
-   "video": "m/EP02.mp4?v=r3-r2-1796942100",
+   "video": "m/EP02.mp4?v=r4-r2-1796942100",
    "legenda": "Todo mundo conhece o cantor que lota estádio e quebra na gestão, e o gestor impecável que não consegue vender uma ideia.\n\nNeste episódio o Marcos separa o empresário em três perfis: o artista, o visionário e o gestor. Quase ninguém reúne os três, e entender qual é o seu muda quem você precisa ter do lado.\n\nSérie Respondendo perguntas de empresários, episódio 2.",
    "alerta": "Vídeo montado com a câmera que filma o rosto do Marcos.",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796942100"
+   "poster": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796942100"
   },
   {
    "id": "EP03",
@@ -314,7 +314,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
@@ -335,16 +335,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796921116",
+     "src": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796921116",
      "label": "Capa"
     }
    ],
-   "video": "m/EP04.mp4?v=r3-r2-1796921116",
+   "video": "m/EP04.mp4?v=r4-r2-1796921116",
    "legenda": "Quem tem mais de um CNPJ conhece a cena: uma empresa vai bem e acaba cobrindo o buraco da outra sem ninguém perceber.\n\nA resposta do Marcos começa pelo DRE de cada empresa, linha por linha, mês a mês e por caixa. Com isso, cada negócio passa a ter previsibilidade própria.\n\nSérie Respondendo perguntas de empresários, episódio 4.",
    "alerta": "Vídeo da câmera de cortes (CAM_2).",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r3-r2-1796921116"
+   "poster": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796921116"
   },
   {
    "id": "EP05",
@@ -357,7 +357,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP05_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP05_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
@@ -378,7 +378,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP06_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP06_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
@@ -399,7 +399,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP07_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP07_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
@@ -420,7 +420,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP08_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP08_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
@@ -441,7 +441,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP09_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP09_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
@@ -462,7 +462,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP10_v4_capa-v4-1080x1920.jpg?v=r3-r2",
+     "src": "m/EP10_v4_capa-v4-1080x1920.jpg?v=r4-r2",
      "label": "Capa"
     }
    ],
