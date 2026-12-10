@@ -266,20 +266,20 @@
    "formato": "Reel",
    "titulo": "Série · EP01 · Criar vários negócios é dom ou ansiedade?",
    "secao": "Série Respondendo perguntas de empresários",
-   "rev": "r2",
+   "rev": "r3",
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796941249",
+     "src": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r4-r3-1796942886",
      "label": "Capa"
     }
    ],
-   "video": "m/EP01.mp4?v=r4-r2-1796941249",
+   "video": "m/EP01.mp4?v=r4-r3-1796942886",
    "legenda": "Ter ideia nova toda semana parece sinal de talento. Às vezes é. Às vezes é energia espalhada em dez frentes que nunca chegam ao caixa.\n\nNo palco do Liberty Talk, o Rafael trouxe essa dúvida para o Marcos, e a primeira resposta foi um filtro simples: qual é o seu projeto primário? Os outros só fazem sentido quando esse está de pé.\n\nSérie Respondendo perguntas de empresários, episódio 1.",
-   "alerta": "Vídeo montado com a câmera que filma o rosto do Marcos.",
+   "alerta": "Ajustado: áudio limpo (menos ruído, voz mais clara, -14 LUFS) e abertura do quadro em motion na identidade da capa, com a pergunta escrita.",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796941249"
+   "poster": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r4-r3-1796942886"
   },
   {
    "id": "EP02",
