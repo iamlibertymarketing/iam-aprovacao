@@ -314,15 +314,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r4-r2",
+     "src": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796942748",
      "label": "Capa"
     }
    ],
-   "video": null,
+   "video": "m/EP03.mp4?v=r4-r2-1796942748",
    "legenda": "Tração é rara. Quem sabe fazer o negócio andar costuma achar que também precisa saber controlar cada número.\n\nA orientação do Marcos para quem é forte em criar: buscar sócios e parceiros com competências diferentes das suas. Juntos, vocês constroem o que nenhum dos dois construiria sozinho.\n\nSérie Respondendo perguntas de empresários, episódio 3.",
-   "alerta": "Vídeo ainda sendo montado; por enquanto só a capa e a legenda.",
+   "alerta": "Vídeo montado com a câmera que filma o rosto do Marcos.",
    "estilo": "N/A",
-   "corte": null
+   "corte": null,
+   "poster": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r4-r2-1796942748"
   },
   {
    "id": "EP04",
