@@ -1,77 +1,22 @@
 {
  "meta": {
   "slug": "iam-2026-12-10",
-  "rev": "r1",
+  "rev": "r3",
   "conta": "@iamtreinamentos",
-  "titulo": "IAM · peças pendentes (11 a 18/12)",
-  "periodo": "Sex 11/12 a Sex 18/12/2026",
+  "titulo": "IAM · ajustes para aprovar",
+  "periodo": "Sáb 12/12 a Sex 18/12/2026",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "Depoimentos saem às 20:30 em collab com @confrontoficial; cortes de palco em collab com @marcosfiel. As peças já agendadas (Você vai sair daqui transformado, Como viver o Acorde Sua Mente, O preço do sucesso é à vista e a Carta de 31/12/2027) não entram aqui. Nada foi agendado.",
+  "alerta": "Os depoimentos (substituto da Karina, Lucas, Hebert e blazer) chegam no próximo link.",
   "estilos": {
    "N/A": "Padrão IAM"
   },
   "legenda_capas": "",
   "sem_faixa": true,
-  "rotulo": "Aguardando decisão",
-  "secoes": {
-   "Conferir antes de agendar": "Depoimentos já produzidos que não constam como agendados nos meus registros. Se já estiverem no Agendador, é só ignorar. Não contam na barra de progresso.",
-   "Em produção": "Planejadas para o período, ainda sem arquivo final. Não contam na barra de progresso."
-  }
+  "rotulo": "Aguardando decisão"
  },
  "feed": [],
  "items": [
-  {
-   "id": "P05",
-   "data": "2026-12-11",
-   "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · Você só tem aquilo que tolera",
-   "capas": [
-    {
-     "v": "E",
-     "src": "m/P05_E_opcao-E.jpg",
-     "label": "Opção E (texto 50% menor, centralizado)"
-    },
-    {
-     "v": "D",
-     "src": "m/P05_D_opcao-D.jpg",
-     "label": "Opção D (fundo de plateia com lanternas)"
-    },
-    {
-     "v": "C",
-     "src": "m/P05_C_opcao-C.jpg",
-     "label": "Opção C (réplica da lâmina do baralho)"
-    }
-   ],
-   "legenda": "Uma frase do Marcos Fiel para levar para a virada do ano.\n\nO atraso que virou rotina, a conversa adiada, o número que você evita olhar. Cada coisa tolerada define quem você é hoje. Quando você decide parar de tolerar, você se torna outra pessoa antes mesmo de o resultado chegar.\n\nHoje começa a Imersão Acorde Sua Mente, em Americana e em Balneário Camboriú. Faça um excelente dia.\n\nO que você tolera hoje e já passou da hora de resolver?\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "alerta": "LAYOUT AINDA EM DECISÃO: você pediu um layout novo para esta arte e eu fui refazendo. A última versão é a E; a D e a C estão aqui para comparar. Escolha a capa e aprove.",
-   "nota": "Legenda complementa a arte, sem repetir a frase.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "P06",
-   "data": "2026-12-11",
-   "hora": "19:00",
-   "formato": "Reel",
-   "titulo": "Corte de palco · Como saber se você tem bloqueio? Olhe para o fruto",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/P06_v1_capa-feed-1080x1440.jpg",
-     "label": "Capa do feed"
-    }
-   ],
-   "video": "m/P06.mp4",
-   "legenda": "Casamento é fruto. Empresa é fruto. Dinheiro é fruto.\n\nSe o fruto que você quer ainda não veio, a resposta está na raiz. Quem muda a raiz muda o fruto. Esse é um dos trechos mais fortes do sábado da Imersão Acorde Sua Mente, que começou hoje em Americana e em Balneário Camboriú.\n\n#iamtreinamentos #acordesuamente #imersao #empresarios",
-   "nota": "Pronto para aprovação. Em collab com @marcosfiel.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/P06_v1_capa-feed-1080x1440.jpg"
-  },
   {
    "id": "P07",
    "data": "2026-12-12",
@@ -81,63 +26,21 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P07_v1_lamina-01.jpg",
+     "src": "m/P07_v1_lamina-01.jpg?v=r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P07_s2.jpg",
-    "m/P07_s3.jpg",
-    "m/P07_s4.jpg",
-    "m/P07_s5.jpg"
+    "m/P07_s2.jpg?v=r3",
+    "m/P07_s3.jpg?v=r3",
+    "m/P07_s4.jpg?v=r3",
+    "m/P07_s5.jpg?v=r3"
    ],
    "legenda": "O ambiente em que você vive define o que parece normal: o padrão de renda, o nível de exigência, a conversa que se repete à mesa e até o tamanho do que você se permite sonhar.\n\nPor isso, quem quer um 2027 diferente começa olhando para os lugares que frequenta e para as pessoas com quem divide o tempo.\n\nQuando o ambiente muda, a régua muda junto, e o que parecia distante passa a ser rotina de quem está ao seu lado.\n\nQual conversa do seu ambiente atual você precisa trocar primeiro?\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação, com o A grande na última lâmina.",
+   "nota": "Ajuste feito: tirei o A da lâmina final.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "D-Lucas",
-   "data": "2026-12-12",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · Lucas",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Lucas_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Lucas.mp4",
-   "legenda": "Ele chegou com a expectativa lá embaixo e com ideias que já tinha, mas que estavam esperando na gaveta. Saiu com elas de volta na mesa e com o caminho para colocar em prática.\n\nMuitas vezes o próximo passo é tirar da espera o plano que já existia.\n\n#iamtreinamentos #imersao #depoimento #desenvolvimentopessoal",
-   "nota": "Pronto para aprovação. Sai às 20:30 em collab com @confrontoficial.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Lucas_v1_capa-grid.jpg"
-  },
-  {
-   "id": "P10",
-   "data": "2026-12-13",
-   "hora": "19:00",
-   "formato": "Reel",
-   "titulo": "Corte de palco · Produtividade constrói riqueza",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/P10_v1_capa-feed-1080x1440.jpg",
-     "label": "Capa do feed"
-    }
-   ],
-   "video": "m/P10.mp4",
-   "legenda": "No latim, pobreza é improdutividade.\n\nQuem tem a identidade ativada, está na estrada certa, cuida do emocional, da saúde e dos relacionamentos, para de correr atrás do dinheiro. Produtividade constrói riqueza. Quando muda quem você é, o seu dia muda.\n\nTrecho do sábado da Imersão Acorde Sua Mente com Marcos Fiel.\n\n#iamtreinamentos #acordesuamente #imersao #empresarios",
-   "nota": "Pronto para aprovação. Em collab com @marcosfiel.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/P10_v1_capa-feed-1080x1440.jpg"
+   "rev": "r3"
   },
   {
    "id": "P11",
@@ -148,42 +51,21 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P11_v1_lamina-01.jpg",
+     "src": "m/P11_v1_lamina-01.jpg?v=r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P11_s2.jpg",
-    "m/P11_s3.jpg",
-    "m/P11_s4.jpg",
-    "m/P11_s5.jpg"
+    "m/P11_s2.jpg?v=r3",
+    "m/P11_s3.jpg?v=r3",
+    "m/P11_s4.jpg?v=r3",
+    "m/P11_s5.jpg?v=r3"
    ],
    "legenda": "Quando o emocional de quem lidera vai mal, a empresa sente primeiro: a decisão atrasa, a conversa difícil fica para depois e o time percebe o clima antes de ver o resultado.\n\nCuidar do emocional é uma decisão de gestão. Começa por notar o que você sente antes de reagir e por dar a si mesmo o mesmo cuidado que você dá ao patrimônio.\n\nQual foi a última decisão que você tomou no piloto automático?\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação, com o A grande na última lâmina.",
+   "nota": "Ajuste feito: tirei o A.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "D-Oliva",
-   "data": "2026-12-14",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · rapaz da camiseta oliva",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Oliva_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Oliva.mp4",
-   "legenda": "Escolhas que davam medo, um olhar honesto para onde ele se omitia e uma briga antiga com a balança que finalmente virou. Meses depois, ele fala com a segurança de quem já colheu.\n\nQuando a conversa honesta acontece por dentro, o resultado começa a aparecer por fora.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-   "nota": "Pronto para aprovação. Sai às 20:30 em collab com @confrontoficial.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Oliva_v1_capa-grid.jpg"
+   "rev": "r3"
   },
   {
    "id": "P13",
@@ -194,38 +76,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P13_v1_capa-feed-1080x1440.jpg",
+     "src": "m/P13_v1_capa-feed-1080x1440.jpg?v=r3",
      "label": "Capa do feed"
     }
    ],
-   "video": "m/P13.mp4",
+   "video": "m/P13.mp4?v=r3",
    "legenda": "Pergunte para o Giovanni, filho do Marcos, de quatro anos, e ele responde: resultado grita.\n\nQuando o Marcos decidiu treinar pessoas, ele mandava currículo, certificado, MBA. E as empresas só perguntavam onde ele tinha se formado. Faltava resultado. Quando você tem resultado, ninguém pede currículo.\n\nResultado vale mais que certificado.\n\nTrecho da Imersão Acorde Sua Mente com Marcos Fiel.\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação. Em collab com @marcosfiel.",
+   "nota": "Reel já aprovado; só confirme a nova capa com o Marcos. Em collab com @marcosfiel.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1",
-   "poster": "m/P13_v1_capa-feed-1080x1440.jpg"
-  },
-  {
-   "id": "P14",
-   "data": "2026-12-15",
-   "hora": "19:00",
-   "formato": "Reel",
-   "titulo": "Corte de palco · Dinheiro é liberdade ou prisão?",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/P14_v1_capa-feed-1080x1440.jpg",
-     "label": "Capa do feed"
-    }
-   ],
-   "video": "m/P14.mp4",
-   "legenda": "O que significa dinheiro para você?\n\nLiberdade, felicidade, ferramenta. Agora pense no que você viu em casa. Às vezes a gente quer acreditar que dinheiro é liberdade, mas o que viveu foi um pai ausente porque passava o dia fora. Quando você muda o significado, muda a sua relação com o dinheiro.\n\nTrecho da Imersão Acorde Sua Mente com Marcos Fiel.\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação. Em collab com @marcosfiel.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/P14_v1_capa-feed-1080x1440.jpg"
+   "rev": "r3",
+   "poster": "m/P13_v1_capa-feed-1080x1440.jpg?v=r3"
   },
   {
    "id": "P15",
@@ -236,84 +97,20 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P15_v1_lamina-01.jpg",
+     "src": "m/P15_v1_lamina-01.jpg?v=r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P15_s2.jpg",
-    "m/P15_s3.jpg",
-    "m/P15_s4.jpg"
+    "m/P15_s2.jpg?v=r3",
+    "m/P15_s3.jpg?v=r3",
+    "m/P15_s4.jpg?v=r3"
    ],
    "legenda": "Prosperidade tem ordem, e cada etapa sustenta a seguinte. Quando uma delas falha, o resultado trava mesmo com muito esforço, e o peso costuma cair sobre quem lidera.\n\nAntes de fechar 2026, escolha a etapa que ficou para trás e defina uma ação concreta para ela em janeiro.\n\nQual etapa vai receber a sua primeira decisão de 2027?\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação, com o A grande na última lâmina.",
+   "nota": "Ajuste feito: tirei a faixa da direita e o IAM do canto esquerdo.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "D-Robinson",
-   "data": "2026-12-16",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · Robinson",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Robinson_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Robinson.mp4",
-   "legenda": "Perdido, sem saber qual era o seu propósito, ele encontrou no primeiro treinamento os bloqueios emocionais que carregava e começou a se descobrir. Hoje é empresário, pai e esposo, e fala da própria vida com gratidão.\n\nQuem se conhece escolhe com mais clareza o que carregar e o que soltar.\n\n#iamtreinamentos #depoimento #desenvolvimentopessoal #empresarios",
-   "nota": "Pronto para aprovação. Sai às 20:30 em collab com @confrontoficial.",
-   "alerta": "CONFIRMAR A GRAFIA DO NOME: a transcrição ouviu \"Robson\" e o vídeo mostra \"ROBINSON\". Confirme com você qual é o certo antes de aprovar.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Robinson_v1_capa-grid.jpg"
-  },
-  {
-   "id": "P18",
-   "data": "2026-12-17",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Corte de palco · Você é um projeto de Deus criado para dar certo",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/P18_v1_capa-feed-1080x1440.jpg",
-     "label": "Capa do feed"
-    }
-   ],
-   "video": "m/P18.mp4",
-   "legenda": "Se você apostar tudo numa empresa, pode dar errado. Se apostar tudo no seu desenvolvimento, você investe no projeto mais valioso que existe.\n\n\"Você é um projeto de Deus criado para dar certo.\" Marcos Fiel\n\nQuem acredita nisso decide diferente.\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação. Em collab com @marcosfiel.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/P18_v1_capa-feed-1080x1440.jpg"
-  },
-  {
-   "id": "D-Bianca",
-   "data": "2026-12-17",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · Bianca",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Bianca_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Bianca.mp4",
-   "legenda": "O medo de não estar pronta quase a deixou de fora. Doze meses depois, ela conta que as âncoras que a prendiam foram arrancadas, e hoje é líder, com uma promoção.\n\nÀs vezes o próximo passo começa quando a gente para de esperar o momento perfeito.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-   "nota": "Pronto para aprovação. Sai às 20:30 em collab com @confrontoficial.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Bianca_v1_capa-grid.jpg"
+   "rev": "r3"
   },
   {
    "id": "P19",
@@ -324,21 +121,21 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P19_v1_lamina-01.jpg",
+     "src": "m/P19_v1_lamina-01.jpg?v=r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P19_s2.jpg",
-    "m/P19_s3.jpg",
-    "m/P19_s4.jpg",
-    "m/P19_s5.jpg"
+    "m/P19_s2.jpg?v=r3",
+    "m/P19_s3.jpg?v=r3",
+    "m/P19_s4.jpg?v=r3",
+    "m/P19_s5.jpg?v=r3"
    ],
    "legenda": "Ninguém vai ver as suas notas além de você, então seja honesto. Uma nota alta em um pilar costuma esconder atenção demais de um lado e descuido do outro.\n\nDepois de dar as notas, olhe para a menor e escreva uma única ação para janeiro. Uma ação pequena e concreta vale mais que uma lista de promessas de virada de ano.\n\nQual pilar ficou com a sua menor nota?\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação, com o A grande na última lâmina.",
+   "nota": "Ajuste feito: foto nova e alegre na última lâmina, sem faixa e sem logo no canto.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r3"
   },
   {
    "id": "P20",
@@ -349,122 +146,15 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/P20_v1_estatico-1080x1440.jpg",
+     "src": "m/P20_v1_estatico-1080x1440.jpg?v=r3",
      "label": "Arte"
     }
    ],
    "legenda": "A empresa, o caixa, o casamento, o tempo com a família: cada um é um fruto, e cada fruto tem uma raiz. Se algum veio amargo, procure a decisão, o hábito ou a conversa que ficou adiada lá atrás. Se veio doce, descubra o que você fez para ele nascer e proteja isso em 2027.\n\nQual fruto de 2026 mais te orgulha?\n\nFaça um excelente fim de semana.\n\n#iamtreinamentos #inteligenciaemocional #empresarios #prosperidade",
-   "nota": "Pronto para aprovação (macieira gerada, só objetos).",
+   "nota": "Ajuste feito: texto mais baixo.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "D-Hebert",
-   "data": "2026-12-18",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · Hebert",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Hebert_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Hebert.mp4",
-   "legenda": "Quando perguntam o que mudou, a primeira resposta dele não está na conta bancária. Está em casa, no jeito de conviver, de ouvir e de estar presente com quem ele ama.\n\nAlgumas conquistas não aparecem no extrato, mas a família sente todos os dias.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-   "nota": "Pronto para aprovação. Sai às 20:30 em collab com @confrontoficial.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Hebert_v1_capa-grid.jpg"
-  },
-  {
-   "id": "D-Karina",
-   "data": "2026-12-11",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · Karina",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Karina_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Karina.mp4",
-   "legenda": "Antes do Confronto, a Karina evitava olhar para o que doía. Hoje ela fala de liberdade com a calma de quem decidiu encarar.\n\nA mudança que fica não é a euforia do último dia. É o que a pessoa passa a sustentar na rotina, quando ninguém está olhando.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-   "nota": "Produzido; não consta como agendado nos meus registros. Sai às 20:30 em collab com @confrontoficial.",
-   "secao": "Conferir antes de agendar",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Karina_v1_capa-grid.jpg"
-  },
-  {
-   "id": "D-Listrado",
-   "data": "2026-12-13",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · mulher do blazer listrado",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Listrado_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Listrado.mp4",
-   "legenda": "Mais clientes chegando, uma relação melhor com o marido e com os filhos. E um detalhe que ela faz questão de contar: antes, ela não tinha coragem nem de aparecer em vídeo.\n\nA virada raramente vem de um gesto enorme. Vem do que a gente repete todo dia até virar quem a gente é.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-   "nota": "Produzido (você aceitou o fundo desfocado); não consta como agendado nos meus registros. Sai às 20:30 em collab com @confrontoficial.",
-   "secao": "Conferir antes de agendar",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Listrado_v1_capa-grid.jpg"
-  },
-  {
-   "id": "D-Natalia",
-   "data": "2026-12-15",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · Natália",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-Natalia_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-Natalia.mp4",
-   "legenda": "A Natália chegou na Imersão Acorde Sua Mente querendo descobrir o que a travava. Saiu com nome para isso, e com a decisão de ir até o fim no Confronto.\n\nNinguém resolve o que não consegue ver. Por isso o primeiro passo quase sempre é parar de fugir do espelho.\n\n#iamtreinamentos #acordesuamente #depoimento #desenvolvimentopessoal",
-   "nota": "Produzido; não consta como agendado nos meus registros. Sai às 20:30 em collab com @confrontoficial.",
-   "secao": "Conferir antes de agendar",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-Natalia_v1_capa-grid.jpg"
-  },
-  {
-   "id": "P03",
-   "data": "2026-12-10",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · Americana e Balneário Camboriú (duas cidades)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/P03_v1_ph_prod_feed.jpg",
-     "label": "Em produção"
-    }
-   ],
-   "legenda": "Legenda sai junto com a peça.",
-   "alerta": "EM PRODUÇÃO: as lâminas das duas cidades esperam a arte dos palestrantes. Sem elas esta peça não pode ir.",
-   "secao": "Em produção",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1"
+   "rev": "r3"
   }
  ]
 }
