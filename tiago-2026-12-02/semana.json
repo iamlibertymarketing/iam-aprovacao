@@ -1,6 +1,6 @@
 {
  "meta": {
-  "alerta": "REVISÃO 03/12 (horário de Brasília), com as suas decisões das 21:52 de 02/12. Os 5 reprovados voltam como PEÇAS NOVAS (T2n, T5n, T7n, T1n e o cartão de roteiros), cada uma com tema, estilo e hook diferentes; as artes finais já estão nos cartões. T3 e T4P já estão neste link com a versão animada com voz que você pediu (T3, 27,7 s, sexta 04/12 18:30; T4P, 18,6 s, sábado 05/12 16:30). T6 não mudou ([GRAVAR]). O T1n saiu de 02/12 (horário já passou) para qua 09/12 18:30. Nada será agendado antes da sua aprovação dos quatro links.",
+  "alerta": "Decisões da Nicole em 03/12 (horário de Brasília), registradas neste spec, ainda sem republicar o link. Aprovados (3): T6 (ainda [GRAVAR], aguardando gravação), T7n e RT (roteiros para o Tiago). Em ajuste (4), com o pedido dela em cada cartão: T2n, T3, T4P e T5n. Reprovado (1): T1n (\"Não gostei do conteúdo\"); uma peça nova substitui, sem reaproveitar a reprovada. Nada entra no Agendador além do que ela marcou Aprovado, em sessões de até 3 posts; T6 espera a gravação. T2n, T3, T4P e T5n não devem ser agendados nesta versão.",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
   "conta": "@tiagofiel",
   "estilos": {
@@ -19,12 +19,12 @@
  "feed": [],
  "items": [
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v6, 1080x1440), conferida contra a referência: fonte, cor e posição medidas. Estilo desta peça: NAVY COM PALAVRA SERIFADA GIGANTE, sem foto (ref-idv-tiago_1, estático 1, levado para carrossel).",
+   "alerta": "v4 refeita depois da reprovação da v3 (acabamento): blocos de notas com textura de papel, luz e sombra nos furos; fotos com grão, degradê, flare e luz de recorte; lâmina 03 trocada (DSC09831, blazer azul, look diferente); layout do 04 diferente do 02 (cartão tipo post-it). Copy e legenda iguais às já aprovadas. Precisa de reaprovação hoje para postar 18:30. O Tiago ainda confirma o texto \"filho, filha do Criador\" antes de publicar. Não agendar antes da sua reaprovação.",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/T2n_v1_T2n_01.jpg",
-     "label": "Capa"
+     "v": "v4",
+     "src": "m/T2n_v4_T2n_v4_01.jpg",
+     "label": "Capa v4, foto real do Tiago"
     }
    ],
    "corte": null,
@@ -35,18 +35,19 @@
    "id": "T2n",
    "legenda": "Conversando com líderes, percebo que cada um tem um lado em que se sente mais à vontade. Um domina o relacionamento e a cultura, o outro domina o caixa e o processo. A empresa precisa dos dois lados funcionando juntos.\n\nQual lado você mais adia? Escolha uma decisão parada nele e resolva até sexta.\n\nFé aplicada aos negócios.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Modelo: carrossel #13 do top 15 do @tiagofiel, \"Quando penso em glorificar\" (14/10, fé vivida): alcance 326, 41 interações, taxa 12,6%, +1 seguidor (insights.csv). A taxa mediana do top 15 é 10,3%, contra 7,7% da conta toda. Aviso honesto: n=1, alcance pequeno e só +1 seguidor. Foto de frase sem rosto e sem história foi 11 dos 15 piores posts (0 seguidor), por isso a capa é uma pergunta e o miolo ensina em vez de repetir uma frase solta. Quinta: 1,1 seguidor por post em 9 posts, taxa mediana 7,1%.",
-   "nota": "Substitui T2 (carrossel \"governar a mente, a família e a empresa\", reprovado). Tema: fé e negócio: propósito e estrutura (humanas e exatas). Hook: pergunta direta ao empresário. Premissa: o Tiago diz \"você é filho, filha do Criador\" no palco; como a mensagem é dele, ele só confirma o texto antes de publicar. Sem versículo, para não haver risco de texto e referência de versículos diferentes. Fonte da copy: Sessão da manhã do Tiago (transcrição, Segundo Cérebro): /tmp/sc-rot/01 Fontes/Palestras/Transcrições/Sessão da manhã do Tiago — transcrição.md · trecho \"Negócio e propósito: humanas e exatas\" (00:57:06 a 00:58:36) e \"Primeiro pilar\" (líderes precisam ser bons nas duas coisas). CTA: sem CTA de comentário.",
-   "rev": "r1",
+   "nota": "v4 (03/12, gate g2 da Stella: passa com ressalvas, relatório em gate/T2n_v4-g2-stella.md). v3 reprovada no gate por V10 (blocos lisos). v2 devolvida pela Nicole em 03/12 07:40 (violão, fotos repetidas, pediu foto / bloco / foto / bloco). Não agendar esta versão antes da reaprovação. Substitui T2 (carrossel \"governar a mente, a família e a empresa\", reprovado). Tema: fé e negócio: propósito e estrutura (humanas e exatas). Hook: pergunta direta ao empresário. Premissa: o Tiago diz \"você é filho, filha do Criador\" no palco; como a mensagem é dele, ele só confirma o texto antes de publicar. Sem versículo, para não haver risco de texto e referência de versículos diferentes. Fonte da copy: Sessão da manhã do Tiago (transcrição, Segundo Cérebro): /tmp/sc-rot/01 Fontes/Palestras/Transcrições/Sessão da manhã do Tiago — transcrição.md · trecho \"Negócio e propósito: humanas e exatas\" (00:57:06 a 00:58:36) e \"Primeiro pilar\" (líderes precisam ser bons nas duas coisas). CTA: sem CTA de comentário.",
+   "rev": "r4",
    "slides": [
     "m/T2n_s2.jpg",
     "m/T2n_s3.jpg",
     "m/T2n_s4.jpg",
     "m/T2n_s5.jpg"
    ],
-   "titulo": "Carrossel: você é de humanas ou de exatas? (negócio e propósito)"
+   "titulo": "Carrossel: você é de humanas ou de exatas? (negócio e propósito)",
+   "lock": "v4 aguardando reaprovação da Nicole hoje · posta 03/12 18:30"
   },
   {
-   "alerta": "AJUSTE APLICADO. Você pediu o reel animado com voz; a versão nova já está neste cartão (27,7 s, \"Princípio antes da tática\"). Não há mais duas opções neste cartão: a v1 com a voz do palco (\"Táticas vão mudar\") e a v3 animada sem voz saíram do link. Sexta 04/12 às 18:30, 1 post no dia. O corte \"Primeiro a dor\" está no sábado, cartão logo abaixo. Ouça o áudio. Ressalva leve: o clique de efeito que acompanhava \"Vocês,\" por volta de 11,7 s continua e agora cai na entrada de \"Existe a diferença de\".",
+   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 03/12: \"Está quase. Essas letras de fundo sem um blur e maiores ficam soltas. As animações estão muito fofinhas. Precisar estar mais tecológicas, mais modernas. Como esse: https://pin.it/4nezqvfgc\". O vídeo deste cartão não deve ser agendado. O Eddie refaz T3 e T4P.",
    "capas": [
     {
      "v": "v5",
@@ -62,7 +63,7 @@
    "id": "T3",
    "legenda": "Antes da tática, o princípio. O digital é um meio, a base está em entender as pessoas, e o propósito vem de Deus.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Número: reel do @tiagofiel dá 2,2 seguidores por post, contra 1,0 da foto (Insights 13/08 a 28/11/2026, 86 posts, 141 seguidores). Os 5 melhores posts, todos de vida real, somam 82 dos 141; este corte é animado a partir da palestra, não de vida real, e entra por decisão sua. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar.",
-   "nota": "VÍDEO PRONTO (27,7 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. A legenda é a desta versão (princípio antes da tática). CTA: sem CTA de comentário. Frase de riqueza removida (você pediu em 02/12). A trilha vem da biblioteca e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar.",
+   "nota": "AJUSTE PEDIDO PELA NICOLE EM 03/12 (texto dela no alerta). Não agendar esta versão. VÍDEO PRONTO (27,7 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. A legenda é a desta versão (princípio antes da tática). CTA: sem CTA de comentário. Frase de riqueza removida (você pediu em 02/12). A trilha vem da biblioteca e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar.",
    "rev": "r7",
    "titulo": "Reel de sexta: princípio antes da tática",
    "video": "m/T3.mp4",
@@ -70,7 +71,7 @@
    "poster": "m/T3_v5_tiagofiel_2026-12-04_principio-antes-da-tatica-voz_v5_capa.jpg"
   },
   {
-   "alerta": "AJUSTE APLICADO. Você pediu o reel animado com voz; a versão nova já está neste cartão (18,6 s). O corte antigo (Tiago de perfil, 18 s) saiu do link. Escolhido por você em 02/12; falta apertar Aprovar neste cartão. Sábado 05/12 às 16:30. Ouça o áudio.",
+   "alerta": "AJUSTE PEDIDO PELA NICOLE EM 03/12: \"Está quase. Essas letras de fundo sem um blur e maiores ficam soltas. As animações estão muito fofinhas. Precisar estar mais tecológicas, mais modernas. Como esse: https://pin.it/4nezqvfgc\". O vídeo deste cartão não deve ser agendado. O Eddie refaz T3 e T4P.",
    "capas": [
     {
      "v": "v4",
@@ -86,7 +87,7 @@
    "id": "T4P",
    "legenda": "Antes de criar o produto, entenda a dor real de quem vai comprar. Quanto mais você entende de pessoas, mais impacto você gera na vida delas.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Número: reel do @tiagofiel dá 2,2 seguidores por post, contra 1,0 da foto (Insights 13/08 a 28/11/2026, 86 posts, 141 seguidores). Os 5 melhores posts, todos de vida real, somam 82 dos 141; este corte é animado a partir da palestra, não de vida real, e entra por decisão sua. A trilha vem da biblioteca da Lider e não há comprovante de licença salvo. Conferência auditiva de trilha e efeitos ainda é humana, a confirmar. Frase de riqueza: conferi e ela não aparece neste corte (a fala termina em \"eu vou impactar tanta gente\"). Nada a tirar aqui.",
-   "nota": "VÍDEO PRONTO (18,6 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. Escolha de conteúdo aprovada por você em 02/12 (\"sim, publicar\"); a aprovação final é o botão neste cartão. Nada foi agendado. CTA: sem CTA de comentário. A trilha vem da biblioteca e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Frase de riqueza: conferi e ela não aparece neste corte.",
+   "nota": "AJUSTE PEDIDO PELA NICOLE EM 03/12 (texto dela no alerta). Não agendar esta versão. VÍDEO PRONTO (18,6 s, 1080x1920, com trilha, som a -14,0 LUFS). Toque em \"Ver vídeo\" no cartão. Escolha de conteúdo aprovada por você em 02/12 (\"sim, publicar\"); a aprovação final é o botão neste cartão. Nada foi agendado. CTA: sem CTA de comentário. A trilha vem da biblioteca e não há comprovante de licença salvo: para reel orgânico ela entra pela biblioteca do Instagram; para anúncio, a confirmar. Frase de riqueza: conferi e ela não aparece neste corte.",
    "rev": "r6",
    "roteiro": "Versão animada com voz, pedida em 02/12. Abre a partir da fala do Tiago: \"Você começa a criar produtos pensando na dor da pessoa, não em criar o produto para depois procurar a pessoa\". Duração 18,6 s.",
    "titulo": "Sábado: reel \"Primeiro a dor, depois o produto\"",
@@ -94,7 +95,7 @@
    "poster": "m/T4P_v4_tiagofiel_2026-12-05_primeiro-a-dor-voz_v4_capa.jpg"
   },
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v5, 1080x1440), conferida contra o carrossel B: fonte, cor, posição e rosto original medidos. Estilo desta peça: CAPA COM FOTO DE PALCO + LÂMINAS BRANCAS + 1 LÂMINA DE FOTO (carrossel B da Nicole). Fotos do acervo de agosto/2026 (provisórias). Duas dúvidas para você: o texto das lâminas brancas em navy #2A3451 (como o B4 e o B5) ou preto #000000 (como o B2); e a pílula da capa em degradê dourado (como o A1) ou dourado chapado (como o B1).",
+   "alerta": "v2 refeita após o pedido de 03/12 (\"No final coloca uma foto de evento mostrando as pessoas pra entender o \\\"na IAM\\\"\"): as lâminas 1 a 6 são as mesmas da versão que você viu (idênticas byte a byte) e a lâmina 7 é uma foto real de evento da Imersão de Negócios, com a plateia. O carrossel passa de 6 para 7 imagens; a legenda não muda. Precisa da sua nova aprovação antes de agendar (dom 06/12 18:30). Três pontos para você decidir: a foto é do acervo da IAM e o telão mostra \"Imersão de Negócios\", mas a data do arquivo (14/10/2025 pelos metadados) não confirma que é da edição de dezembro; há pessoas de costas e dois rostos pequenos e desfocados (um palestrante ao fundo, que não é o Marcos nem o Tiago, e uma mulher de perfil na borda); e a foto ainda não tem autorização de imagem do público registrada.",
    "capas": [
     {
      "v": "v1",
@@ -105,24 +106,26 @@
    "corte": null,
    "data": "2026-12-06",
    "estilo": "N/A",
-   "formato": "Carrossel (6 lâminas)",
+   "formato": "Carrossel (7 lâminas)",
    "hora": "18:30",
    "id": "T5n",
    "legenda": "Quando o público está claro, a empresa deixa de olhar para o concorrente e passa a olhar para a pessoa que quer servir. É nela que a comunicação, a oferta e a venda se conectam, pelos valores e pela cultura do negócio.\n\nReserve meia hora esta semana para preencher esse perfil do seu cliente. O próximo anúncio e a próxima conversa de venda mudam a partir dele.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Modelo da capa: carrossel #12 do top 15, palco da Missão Governar (28/11): alcance 476, 77 interações, taxa 16,2%, +1 seguidor (capa com foto real do Tiago no palco). Referência de layout: carrossel B da Nicole. Aviso honesto: o tema (marketing e público) é o mais fraco da conta. \"Hoje foi dia de marketing\" (28/08): alcance 2.601, 117 interações (4,5%), 0 seguidor. E domingo é o pior dia em taxa (6,2%) e dá 1,4 seguidor por post em 12 posts. Se você preferir um dia melhor, o sugerido é segunda 14/12 18:30 (segunda dá 3,9 seguidores por post), já fora desta semana. É teste, não formato validado.",
-   "nota": "Substitui T5 (carrossel \"estratégico, tático e operacional\", reprovado). Tema: público: o primeiro pilar da atração. Hook: afirmação provocativa (frase do palco). Premissa: usei a fala literal do Tiago na sessão da manhã (\"quem fala com todo mundo não vende pra ninguém\"), com \"para\" no lugar de \"pra\" (carrossel em tom formal) e \"servir\" no lugar de \"ajudar\". Fotos do acervo Liberty/Tiago de agosto/2026 (blazer azul, rosto original). Fonte da copy: Sessão da manhã do Tiago (transcrição, Segundo Cérebro): /tmp/sc-rot/01 Fontes/Palestras/Transcrições/Sessão da manhã do Tiago — transcrição.md · trecho \"Primeiro pilar: quem você quer ajudar\" (01:00:07 a 01:04:39) e \"Ferramenta de público\" (revista a cada dois anos). CTA: sem CTA de comentário.",
-   "rev": "r1",
+   "nota": "v2 (03/12, gate g2 da Stella: passa com ressalvas, relatório em gate/T5n_v2-g2-stella.md). AJUSTE PEDIDO PELA NICOLE EM 03/12 (texto dela no alerta). Não agendar esta versão. Substitui T5 (carrossel \"estratégico, tático e operacional\", reprovado). Tema: público: o primeiro pilar da atração. Hook: afirmação provocativa (frase do palco). Premissa: usei a fala literal do Tiago na sessão da manhã (\"quem fala com todo mundo não vende pra ninguém\"), com \"para\" no lugar de \"pra\" (carrossel em tom formal) e \"servir\" no lugar de \"ajudar\". Fotos do acervo Liberty/Tiago de agosto/2026 (blazer azul, rosto original). Fonte da copy: Sessão da manhã do Tiago (transcrição, Segundo Cérebro): /tmp/sc-rot/01 Fontes/Palestras/Transcrições/Sessão da manhã do Tiago — transcrição.md · trecho \"Primeiro pilar: quem você quer ajudar\" (01:00:07 a 01:04:39) e \"Ferramenta de público\" (revista a cada dois anos). CTA: sem CTA de comentário.",
+   "rev": "r2",
    "slides": [
     "m/T5n_s2.jpg",
     "m/T5n_s3.jpg",
     "m/T5n_s4.jpg",
     "m/T5n_s5.jpg",
-    "m/T5n_s6.jpg"
+    "m/T5n_s6.jpg",
+    "m/T5n_s7.jpg"
    ],
-   "titulo": "Carrossel: quem fala com todo mundo não vende para ninguém"
+   "titulo": "Carrossel: quem fala com todo mundo não vende para ninguém",
+   "lock": "v2 aguardando nova aprovação da Nicole · posta dom 06/12 18:30"
   },
   {
-   "alerta": "Você gostou desta ideia. Os 3 roteiros para enviar ao Tiago gravar estão no cartão \"Roteiros para o Tiago gravar\", logo abaixo da semana. O primeiro roteiro é este reel, da véspera da Imersão.",
+   "alerta": "APROVADO PELA NICOLE EM 03/12. Continua [GRAVAR]: ainda não há vídeo. O roteiro para o Tiago está em /workspace/equipe-nf/ciclo/2026-12-07-marcos-tiago/agendamento/T6-roteiro-gravacao.md. O material precisa chegar para edição até sáb 05/12 (horário de Brasília), para o reel sair seg 07/12 às 18:30. O cartão RT, aprovado no mesmo dia, tem 3 roteiros diferentes e não inclui este da véspera. Plano B publicável, se ele não gravar: a foto real, com a mesma legenda.",
    "capas": [
     {
      "v": "v1",
@@ -138,12 +141,13 @@
    "id": "T6",
    "legenda": "Governar a mente, a família e a empresa. Amanhã começa a Imersão de Negócios, em Americana/SP, e eu sirvo empresários ao lado do Marcos.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Segunda é o melhor dia dele: 58 seguidores em 15 posts, vindos de 2 posts, o #1 (+21, reel) e o #4 (+30, carrossel). Reel com cena real é o formato de maior retenção (18s no #1). Aviso: o número da segunda vem de 2 posts. Fonte: Insights do @tiagofiel de 13/08 a 28/11/2026 (86 posts, 141 seguidores ganhos).",
-   "nota": "Mudou: roteiro do reel escrito (falas literais, onde gravar, roupa, duração). O vídeo só existe depois que o Tiago gravar. Plano B publicável: a foto real. CTA: sem CTA de comentário; link na bio só se a inscrição estiver aberta [a confirmar].",
+   "nota": "APROVADO PELA NICOLE EM 03/12 (horário de Brasília). Continua [GRAVAR]. O vídeo só existe depois que o Tiago gravar. CTA: sem CTA de comentário; link na bio só se a inscrição estiver aberta [a confirmar]. Plano B publicável: a foto real.",
    "titulo": "[GRAVAR] Reel de vida real, véspera da Imersão de Negócios",
-   "video_em": "Vídeo depende da gravação do Tiago (roteiros no cartão abaixo)"
+   "video_em": "Vídeo depende da gravação do Tiago (roteiros no cartão abaixo)",
+   "lock": "Aprovado pela Nicole em 03/12 · aguardando gravação"
   },
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v6, 1080x1440), conferida contra a referência: fonte, cor, posição e rosto original medidos. Estilo desta peça: FOTO COM FAIXA NAVY CRUZANDO A IMAGEM (ref-idv-tiago_1, estático 2), uma foto diferente por lâmina. Fotos do acervo de agosto/2026 (provisórias); se a captação enviar fotos do Dia 1 até ter 08/12 às 15h, a Layla troca. ATENÇÃO, decisão sua sobre o horário: a capa diz \"Hoje começa a Imersão de Negócios\", mas o post está marcado para 08/12 às 18:30, quando o dia 1 (9h às 20h) já está nas últimas horas. Recomendo mover para 08/12 de manhã, ou trocar a capa para \"Hoje tem a Imersão de Negócios\".",
+   "alerta": "APROVADO PELA NICOLE EM 03/12, arte v6 (única opção no cartão). RESSALVA que já estava neste cartão e ela não comentou: a capa diz \"Hoje começa a Imersão de Negócios\", mas o post está marcado para 08/12 às 18:30, quando o dia 1 (9h às 20h) já está nas últimas horas. Recomendo mover para 08/12 de manhã, ou trocar a capa para \"Hoje tem a Imersão de Negócios\". Fotos do acervo de agosto/2026 (provisórias); se a captação enviar fotos do Dia 1 até ter 08/12 às 15h, a Layla troca.",
    "capas": [
     {
      "v": "v1",
@@ -159,7 +163,7 @@
    "id": "T7n",
    "legenda": "Parar a operação para olhar o negócio de cima é raro na rotina de quem empreende. Quando o dono enxerga a empresa de fora, decide com mais clareza o que mudar primeiro.\n\nServir quem constrói empresa com princípio e método é o motivo de estarmos juntos nestes dias.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Modelo: carrossel #12 do top 15, palco da Missão Governar (taxa 16,2%, 476 de alcance) e reel #9, colab Imersão de Negócios com a Liberty (17/11): alcance 741, 76 interações, taxa 10,3%, +4 seguidores. Aviso honesto: terça dá 0,9 seguidor por post (13 posts, taxa mediana 8,1%). Carrossel que explica evento informa quem já está na sala; o ganho de seguidor esperado é baixo, o valor é prova e autoridade no dia do evento. Fotos de palco do acervo de agosto/2026 são provisórias.",
-   "nota": "Substitui T7 (carrossel de 5 fotos do Dia 1 da Imersão de Negócios, reprovado). Tema: evento: o que a Imersão de Negócios entrega, por fase. Hook: anúncio do dia, com número de fases. Premissa: a peça pode ser feita agora, sem esperar as fotos do evento. Se a captação enviar fotos do Dia 1 até 08/12 às 15h, a Layla troca as 6 fotos (rosto original). Se não enviar, sai com as fotos do acervo e a legenda continua verdadeira. Sem preço, sem número de vidas impactadas (as fontes divergem) e sem link de inscrição (a Nicole ainda vai providenciar os links dos eventos). Fonte da copy: Apresentação oficial da Imersão de Negócios: /workspace/imersao-de-negocios-apresentacao.pdf (páginas 3 a 8: \"dividida em 4 fases\", Fundação, Construção, Geração de receita, Organização e escala) e /workspace/imersao-de-negocios-briefing.md. Datas e local: 08 e 09/12/2026, 9h às 20h, P7 Eventos, Americana/SP (confirmado pela Nicole em 02/12). CTA: sem CTA de comentário.",
+   "nota": "APROVADO PELA NICOLE EM 03/12 (horário de Brasília), arte v6 (1080x1440). Substitui T7 (carrossel de 5 fotos do Dia 1 da Imersão de Negócios, reprovado). Tema: evento: o que a Imersão de Negócios entrega, por fase. Hook: anúncio do dia, com número de fases. Premissa: a peça pode ser feita agora, sem esperar as fotos do evento. Se a captação enviar fotos do Dia 1 até 08/12 às 15h, a Layla troca as 6 fotos (rosto original). Se não enviar, sai com as fotos do acervo e a legenda continua verdadeira. Sem preço, sem número de vidas impactadas (as fontes divergem) e sem link de inscrição (a Nicole ainda vai providenciar os links dos eventos). Fonte da copy: Apresentação oficial da Imersão de Negócios: /workspace/imersao-de-negocios-apresentacao.pdf (páginas 3 a 8: \"dividida em 4 fases\", Fundação, Construção, Geração de receita, Organização e escala) e /workspace/imersao-de-negocios-briefing.md. Datas e local: 08 e 09/12/2026, 9h às 20h, P7 Eventos, Americana/SP (confirmado pela Nicole em 02/12). CTA: sem CTA de comentário.",
    "rev": "r1",
    "slides": [
     "m/T7n_s2.jpg",
@@ -168,10 +172,11 @@
     "m/T7n_s5.jpg",
     "m/T7n_s6.jpg"
    ],
-   "titulo": "Carrossel: Imersão de Negócios, as quatro fases (Dia 1)"
+   "titulo": "Carrossel: Imersão de Negócios, as quatro fases (Dia 1)",
+   "lock": "Aprovado pela Nicole em 03/12 · aguardando agendamento"
   },
   {
-   "alerta": "PEÇA NOVA (não é ajuste da reprovada). ARTE FINAL (v6, 1080x1440), conferida contra a referência: fonte, cor e posição medidas. Estilo desta peça: CARTÃO BRANCO ARREDONDADO SOBRE NAVY, sem foto (ref-idv-tiago_2, estático 1 \"Lembrete\"). Confirmação do Tiago da história de 2021 antes de publicar.",
+   "alerta": "REPROVADO PELA NICOLE EM 03/12: \"Não gostei do conteúdo\". Esta versão não entra no Agendador e não será reaproveitada (nem o tema, nem a copy, nem a arte). Uma PEÇA NOVA (outro tema, capa, copy e arte) substitui este cartão na qua 09/12 18:30, só depois da sua aprovação de tema, capa, legenda e CTA. As opções de tema estão em /workspace/equipe-nf/ciclo/2026-12-07-marcos-tiago/T1n-substituto-opcoes.md.",
    "capas": [
     {
      "v": "v1",
@@ -187,7 +192,7 @@
    "id": "T1n",
    "legenda": "Nós, empresários, vivemos por dentro do negócio e, às vezes, achamos que o cliente já sabe de tudo. Foi o que aprendemos naquele lançamento.\n\nAntes de abrir qualquer venda, escreva a entrega em duas frases: o que a pessoa recebe depois da compra, quando e como. Se alguém da sua equipe não consegue repetir essa resposta, a oferta ainda não está pronta.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
    "motivo": "Modelo: carrossel #2 do top 15, \"Quando a gente começou\" (26/08, bastidor): alcance 1.938, 255 interações, taxa 13,2%, +8 seguidores (insights.csv). Aviso honesto: n=1 e o formato é bastidor de negócio, não história pessoal (o seu critério CA7 pede história pessoal do Tiago só quando você pedir; aqui o tema é a empresa). Quarta: taxa mediana 9,9% (a maior dos dias), 1,3 seguidor por post em 10 posts.",
-   "nota": "Substitui T1 (carrossel \"a Starbucks voltou a crescer\", reprovado, horário de 02/12 20:30 já passou). Tema: história de negócio: clareza na entrega da oferta. Hook: bastidor em primeira pessoa do plural. Premissa de data: 02/12 20:30 já passou e a semana já tem 1 post por dia (03/12 a 08/12). O próximo dia livre do Tiago no plano é quarta 09/12 18:30 (a quinta 10/12 é o reel C3 do palco). Alternativa: quinta 03/12 20:30 como segundo post do dia, o que quebra a regra de 1 post por dia e a arte não fica pronta a tempo. Fato: a fala do lançamento de 2021 é do próprio Tiago na sessão; o nome do sócio (\"o Marco\") ficou de fora da arte e da legenda, e o Tiago confirma a história antes de publicar. Fonte da copy: Sessão da manhã do Tiago (transcrição, Segundo Cérebro): /tmp/sc-rot/01 Fontes/Palestras/Transcrições/Sessão da manhã do Tiago — transcrição.md · trecho \"Clareza na entrega\" (02:19:10 a 02:20:43): lançamento online de 2021, link de compra, perguntas sobre a entrega. CTA: sem CTA de comentário.",
+   "nota": "REPROVADO PELA NICOLE EM 03/12 (horário de Brasília): \"Não gostei do conteúdo\". Não agendar. Não reaproveitar esta arte, este tema (o lançamento de 2021 e a entrega que ninguém explicou) nem esta copy. A peça nova substitui. A confirmação do Tiago da história de 2021 deixa de valer para este cartão, porque o conteúdo sai.",
    "rev": "r1",
    "slides": [
     "m/T1n_s2.jpg",
@@ -196,10 +201,11 @@
     "m/T1n_s5.jpg",
     "m/T1n_s6.jpg"
    ],
-   "titulo": "Carrossel: o lançamento de 2021 e a entrega que ninguém explicou"
+   "titulo": "Carrossel: o lançamento de 2021 e a entrega que ninguém explicou",
+   "lock": "Reprovado pela Nicole em 03/12 · peça nova substitui"
   },
   {
-   "alerta": "REFEITO em formato curto (4 falas por reel, 25 a 30 s, um por linha de raciocínio): atenção, urgência verdadeira e marca pessoal. Não repete o T3 (táticas), o T4P (dor do produto) nem o T6 (véspera da Imersão). As falas partem do que o Tiago disse na sessão da manhã; ele ajusta com as palavras dele.",
+   "alerta": "APROVADO PELA NICOLE EM 03/12. Material interno, não é post: pode enviar os 3 roteiros ao Tiago. Arquivo para envio: /workspace/equipe-nf/ciclo/2026-12-07-marcos-tiago/roteiros-tiago-3-reels-v2.md. Estes 3 reels não repetem o T3, o T4P nem o T6 (véspera da Imersão). As falas partem do que ele disse na sessão da manhã; ele ajusta com as palavras dele.",
    "anexos": [
     {
      "label": "Baixar os 3 roteiros (texto para enviar ao Tiago)",
@@ -221,7 +227,7 @@
    "id": "RT",
    "legenda": "Material interno, não é post. Aprovar significa: pode enviar os roteiros ao Tiago.",
    "motivo": "Pedido da Nicole em 02/12: roteiros para enviar ao Tiago gravar. Reel de vida real do Tiago é o formato de maior retenção (18 s no #1, +21 seguidores); estes três são de ensino e servem à semana de 09 a 13/12, quando o T6 e o C3 já estarão gravados. Fonte: Insights do @tiagofiel (13/08 a 28/11/2026, 86 posts).",
-   "nota": "Mudou: de 4 lâminas longas com colchetes para 3 roteiros curtos e prontos para gravar, sem campo a preencher. Nenhum número ou fato novo; o \"50\" do reel 2 é o exemplo dito pelo Tiago.",
+   "nota": "APROVADO PELA NICOLE EM 03/12 (horário de Brasília). Material para o Tiago, não entra no Agendador como post. Mudou: de 4 lâminas longas com colchetes para 3 roteiros curtos e prontos para gravar, sem campo a preencher. Nenhum número ou fato novo; o \"50\" do reel 2 é o exemplo dito pelo Tiago.",
    "rev": "r2",
    "roteiro": "Para enviar ao Tiago. Cada reel tem 4 falas curtas, de 25 a 30 segundos. As falas partem do que ele mesmo disse na sessão da manhã; ele ajusta com as palavras dele e confirma antes de gravar.\nComo gravar: selfie vertical (9:16), câmera na altura dos olhos, luz de janela de frente, roupa azul ou branca, áudio limpo. Um take por fala, com 1 segundo de silêncio antes e depois. Terminar sempre com \"Faça um excelente dia.\"\n\nEstes 3 reels não repetem o que já está na semana: não falam de táticas e princípios (T3), de começar pela dor (T4P) nem da véspera da Imersão (T6).\n\n## Reel 1 · Atenção: os três primeiros segundos\n- Duração: 25 a 30 s.\n- Falas:\n  - (0 a 3 s) \"Hoje, o ativo mais valioso de um negócio é a atenção.\"\n  - (3 a 12 s) \"O próprio Instagram diz que os três primeiros segundos de um vídeo definem se a pessoa continua assistindo.\"\n  - (12 a 24 s) \"Por isso, antes de gravar, pense no que acontece nos três primeiros segundos e nos dez seguintes. A atenção se conquista com roteiro.\"\n  - (24 a 28 s) \"Antes do seu próximo vídeo, escreva a primeira frase. Ela decide o resto. Faça um excelente dia.\"\n- Origem: Sessão da manhã, 00:23:49 a 00:26:49. A afirmação sobre o Instagram é dita por ele no palco: o Tiago confirma antes de gravar.\n\n## Reel 2 · Urgência verdadeira: a 51ª unidade\n- Duração: 25 a 30 s.\n- Falas:\n  - (0 a 3 s) \"Se você anunciou 50 unidades, a 51ª não se vende.\"\n  - (3 a 14 s) \"Escassez e urgência funcionam quando são verdadeiras. Passou do limite que você mesmo anunciou, vender mais vai contra um valor seu.\"\n  - (14 a 24 s) \"E ainda ensina o seu time, por dentro e por fora, que o limite tem jeitinho.\"\n  - (24 a 28 s) \"Use a escassez e a urgência só com a verdade. Faça um excelente dia.\"\n- Origem: Sessão da manhã, 02:22:13 (exemplo das 50 unidades). O 50 é o exemplo dito por ele, não um dado da IAM.\n\n## Reel 3 · Pessoas se conectam com pessoas\n- Duração: 25 a 30 s.\n- Falas:\n  - (0 a 3 s) \"Pessoas se conectam com pessoas.\"\n  - (3 a 14 s) \"A marca pessoal transfere autoridade para a empresa, e a empresa transfere autoridade para a pessoa.\"\n  - (14 a 24 s) \"Conteúdo que parece panfletagem não atrai nem retém. Precisa ser interessante para as pessoas se interessarem por você.\"\n  - (24 a 28 s) \"Mostre quem está por trás da empresa esta semana. Faça um excelente dia.\"\n- Origem: Sessão da manhã, 00:26:49. Sem exemplos de terceiros (o Tiago citou empresários na palestra; não usar nomes).",
    "secao": "Material para o Tiago",
@@ -230,7 +236,8 @@
     "m/RT_s3.jpg",
     "m/RT_s4.jpg"
    ],
-   "titulo": "Roteiros para o Tiago gravar (3 reels)"
+   "titulo": "Roteiros para o Tiago gravar (3 reels)",
+   "lock": "Aprovado pela Nicole em 03/12 · material para o Tiago"
   }
  ]
 }

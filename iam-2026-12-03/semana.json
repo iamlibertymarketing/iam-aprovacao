@@ -1,10 +1,10 @@
 {
  "meta": {
   "slug": "iam-2026-12-03",
-  "rev": "r4",
+  "rev": "r6",
   "conta": "@iamtreinamentos",
   "titulo": "Ciclo da IAM: culto de agradecimento",
-  "periodo": "Seg 07/12 a Ter 08/12/2026",
+  "periodo": "Seg 07/12 a Dom 13/12/2026",
   "fuso": "Horário de Brasília",
   "estilos": {
    "N/A": "IAM"
@@ -14,7 +14,7 @@
   "sem_faixa": true,
   "rotulo": "Aguardando decisão",
   "secoes": {},
-  "alerta": "Um único link para toda a @iamtreinamentos neste ciclo. Artes no gate da Social Media: IC01, IC03 e IC04 em v4; IC02 L1 e L5 em v4 e L9 em v5 (cor do fechamento corrigida). Fotos ainda são de arquivo, provisórias, até o material do culto de 07/12. Neste link entram só lâminas finais da pasta principal: nada de marcador, nada de modelo provisório, nada do roteiro interno do IC03. Pendências suas, explícitas em cada cartão: frase da organização sobre o ano nas legendas do IC02 e do IC03 (o colchete não é texto final e não vai ao feed); escolha de 1 das 3 capas do IC03; texto vertical da aba do IC02 (\"IAM TREINAMENTOS\" ou o nome do evento); se o nome público \"IAM CONTROL\" e a abreviação \"2K26\" voltam à arte; Superline Italic sintético ou o arquivo; formato 1080x1920 a partir da fatia 1440; autorizações e fotos de 07/12. Nada será agendado antes da sua aprovação dos quatro links."
+  "alerta": "Decisões da Nicole em 03/12 (07:26) registradas; respostas de 07:40 aplicadas. IC01 (pauta) e IC04 (stories) reprovadas. IC02 e IC03 ajustados: copy e data fechadas pela Social Media, sem frase da organização. A semana toda da @iamtreinamentos (7 posts, 1 por dia, sem stories, sem link por enquanto) está em plano-semana-iam-07a13.md. Nada republicado, nada agendado."
  },
  "feed": [],
  "items": [
@@ -38,10 +38,12 @@
     "m/IC01_s3.jpg",
     "m/IC01_s4.jpg"
    ],
-   "legenda": "Pauta de gravação, não é post. Tema: empresários agradecendo o ano. Perguntas: \"Pelo que você agradece este ano na sua empresa e na sua vida?\" e \"O que você leva de 2026 para 2027?\". Enquadramento: vertical, cintura para cima, luz de frente, lapela, 1 a 1,5 m. 12 planos (entrada, palco, mãos, oração, abraço, 3 a 5 depoimentos, Libertys dizendo \"Gratidão\", letra projetada, retratos, grupo, sala cheia). Só rostos autorizados. Arquivos até seg 07/12 22:00.",
-   "motivo": "Bastidor e prova do evento no mesmo dia aparecem entre as melhores da Liberty (#4 \"1º dia de Imersão de Negócios concluído\", 14,6% de taxa, +6; #14, 16,5% de taxa, +2). Culto de fim de ano como tema: sem dado. Radar da Analista (02/12): @dr.josesilvaoficial, 3,4x a mediana, só música, planos cinematográficos; @amandabrossmann_, 6,4x; são de outras contas e só parentes do formato.",
-   "nota": "Pessoa: só quem autorizar a imagem; Libertys presentes; Marcos e Tiago só com foto ou fala original. CTA: nenhum nos vídeos de captação. Quem grava: a confirmar. Conta de publicação: @iamtreinamentos (decidido pela Lider). As fotos desta pauta são de arquivo, provisórias, até o material de 07/12.",
-   "alerta": "ARTE v4 (4 lâminas 1080x1440), gate da Social Media passou. Não é post: é a pauta de quem grava. Foto de arquivo provisória."
+   "legenda": "REPROVADO. A pauta de captação não vai ao feed e não é mais proposta. No lugar entra o plano de conteúdo da semana inteira (7 posts, 1 por dia), em /workspace/equipe-nf/ciclo/2026-12-03-aula-liberty-e-culto/plano-semana-iam-07a13.md.",
+   "motivo": "Texto da Nicole (03/12 às 07:26 (Brasília)): \"Não pedi pauta de captação. Pedi ideias de conteúdo.\"",
+   "nota": "REPROVADO PELA NICOLE EM 03/12 (03/12 às 07:26 (Brasília)). Texto dela: \"Não pedi pauta de captação. Pedi ideias de conteúdo.\" Não republicar, não agendar.",
+   "alerta": "REPROVADO. Não é post e não foi o que a Lider pediu.",
+   "lock": "Reprovado pela Nicole em 03/12 · peça descartada",
+   "rev": "r5"
   },
   {
    "id": "IC04",
@@ -62,10 +64,12 @@
     "m/IC04_s2.jpg",
     "m/IC04_s3.jpg"
    ],
-   "legenda": "Stories. Sem enquete e sem pedido de engajamento. Não há legenda de feed.",
-   "motivo": "Sem dado (Insights de stories não exportados).",
-   "nota": "Pessoa: só rostos autorizados. Quem publica: pessoa indicada pela Lider (sem login novo); a Social Media confirma se o Agendador aceita Story. Conta: @iamtreinamentos. Fotos de arquivo, provisórias, até o material de 07/12.",
-   "alerta": "ARTE v4 (1080x1920), gate da Social Media passou. Neste link só os 3 quadros finais da pasta principal: 1 (CULTO DE AGRADECIMENTO DE FIM DE ANO.), 2 (GRATIDÃO POR 2026.) e 5 (FAÇA UM EXCELENTE DIA.). Os quadros 3 e 4 (depoente e Libertys) ficam fora: estão só em marcador e em modelo provisório, e não vão ao feed até haver pessoa ou grupo autorizado. O botão \"COMENTA AQUI\" do modelo e qualquer texto de instrução não entram na arte."
+   "legenda": "REPROVADO. Stories não fazem parte do plano da @iamtreinamentos. Regra: 1 post por dia no feed, sem stories.",
+   "motivo": "Texto da Nicole (03/12 às 07:26 (Brasília)): \"Não pedi stories.\" Regra geral da conta (vale também para a Liberty): sem stories; 1 post por dia no feed.",
+   "nota": "REPROVADO PELA NICOLE EM 03/12 (03/12 às 07:26 (Brasília)). Texto dela: \"Não pedi stories.\" Regra geral da conta: sem stories; 1 post por dia no feed. Não republicar, não agendar.",
+   "alerta": "REPROVADO. Sem stories.",
+   "lock": "Reprovado pela Nicole em 03/12 · sem stories nesta conta",
+   "rev": "r5"
   },
   {
    "id": "IC02",
@@ -86,15 +90,17 @@
     "m/IC02_s2.jpg",
     "m/IC02_s3.jpg"
    ],
-   "legenda": "Tem noite que a gente só vê o caminho quando para no fim dele. Esta foi uma dessas noites.\n\nFaça um excelente dia.",
-   "motivo": "Prova do evento no mesmo dia aparece entre as melhores da Liberty (#4 e #14, taxas de 14,6% e 16,5%, Insights de 100 posts). Culto de fim de ano: sem dado. Carrossel conceitual sem pessoa vai mal (7 do bottom 15, 0 seguidores); este usa só fotos reais de pessoas autorizadas.",
-   "nota": "Pessoa: depoentes e Libertys autorizados; fotos do dia 07 (chegam até 22:00). CTA: nenhum (se a Lider quiser: link na bio). Conta: @iamtreinamentos (decidido pela Lider, 02/12 16:37). Ilustração: nenhuma. As 6 lâminas com colchete (2, 3, 4, 6, 7 e 8) não entram neste link: estão só em modelo provisório, e não vão ao feed até as fotos e os textos autorizados de 07/12.",
-   "alerta": "ARTE: L1 e L5 em v4, L9 em v5 (fechamento em #F2F2F2), gate da Social Media passou. Só as 3 lâminas finais da pasta principal. PENDÊNCIA SUA na legenda: falta a frase da organização sobre o ano (campo [CAMPO_FRASE_DA_ORGANIZACAO_SOBRE_O_ANO]). Esse colchete não é texto final e não deve ir ao feed. Escreva a frase, ou diga que a legenda segue sem ela, antes de aprovar para agendar. Hashtags da conta também à sua escolha. Outras pendências suas neste cartão: texto vertical da aba (\"IAM TREINAMENTOS\" ou o nome do evento); se \"IAM CONTROL\" e \"2K26\" voltam; Superline Italic sintético ou o arquivo; fotos e autorizações de 07/12."
+   "legenda": "Dez anos de IAM não cabem em uma foto, então ficam aqui algumas do culto de agradecimento do dia 07/12.\n\nEm dezembro de 2016, tudo começou com uma imersão. Antes de abrir a agenda de 2027, a gente se reuniu para agradecer o que 2026 trouxe. Fica o convite para você fazer o mesmo hoje.\n\nFaça um excelente dia.\n\n#iamtreinamentos #mentalidade #emocional",
+   "motivo": "Texto da Nicole (03/12 às 07:26): \"Copy fraca.\" Copy nova decidida pela Social Media: opção A (dez anos). Textos novos da arte: L1 \"DEZ ANOS E MUITO A AGRADECER\", L5 \"2016: UMA IMERSÃO. / 2026: GRATIDÃO.\", L9 \"Obrigado por 10 anos. / Faça um excelente dia.\" Base: a própria conta publicou \"10 anos de IAM\" em 01/12 e a história começou em dezembro de 2016 (site oficial). Publicação: ter 08/12 18:30.",
+   "nota": "Nicole em 03/12 07:26: \"Copy fraca.\" Aplicado: opção A, sem o parágrafo da frase da organização, hashtags do padrão da conta (post de 01/12). Sem CTA de link. Fotos do culto: a social media entrega até seg 07/12 22:00. Não republicar, não agendar até a arte nova passar no gate g2.",
+   "alerta": "Copy fechada. Falta só a arte da Layla com o texto novo e as fotos do culto (07/12).",
+   "lock": "Ajuste \"Copy fraca\" aplicado (opção A, dez anos) · arte com o texto novo em produção, não agendar",
+   "rev": "r6"
   },
   {
    "id": "IC03",
-   "data": "2026-12-08",
-   "hora": "20:30",
+   "data": "2026-12-13",
+   "hora": "12:30",
    "formato": "Reel",
    "estilo": "N/A",
    "corte": null,
@@ -116,11 +122,12 @@
      "label": "Opção 3: Quem agradece o ano entra em 2027 com direção. (frame de arquivo, provisório)"
     }
    ],
-   "legenda": "Um recorte da noite, em cenas curtas, para guardar o que não cabe num único quadro.\n\nFaça um excelente dia.",
-   "motivo": "Radar da Analista (02/12): @dr.josesilvaoficial, 2,4 mi views, 3,4x a mediana, círculo de oração de empresários, só música; @amandabrossmann_, 802,3 mil views, 6,4x; são de outras contas, de set/2026, e só parentes do formato. Reel de pessoa real é o formato que mais traz seguidor na Liberty (252 de 301). Culto de fim de ano: sem dado.",
-   "nota": "Pessoa: só rostos autorizados; Libertys presentes. CTA: nenhum (valor sem convite). Conta: @iamtreinamentos. Se os arquivos chegarem depois de seg 07/12 22:00, publicar qua 09/12 18:30 (o 12:30 de quarta é da colab C2 com o Marcos). Fotos de arquivo, provisórias, até o material de 07/12. A opção 3 ainda mostra uma pessoa diante de telão com rosto ao fundo: na foto final, evitar fragmento de rosto de terceiros.",
-   "alerta": "ARTE v4 das 3 capas, gate da Social Media passou. PENDÊNCIA SUA: escolha 1 das 3 capas. O roteiro de 30 s é interno e não entra neste link (não vai ao feed). O vídeo é montado pelo Eddie com os arquivos de 07/12. PENDÊNCIA SUA na legenda: falta a frase da organização sobre o ano (campo [CAMPO_FRASE_DA_ORGANIZACAO_SOBRE_O_ANO]). Esse colchete não é texto final e não deve ir ao feed. Escreva a frase, ou diga que a legenda segue sem ela, antes de aprovar para agendar. Hashtags da conta também à sua escolha.",
-   "rev": "r4"
+   "legenda": "Algumas cenas do culto de agradecimento do dia 07/12, para guardar o que uma foto só não pega.\n\nFaça um excelente dia.\n\n#iamtreinamentos #mentalidade #emocional",
+   "motivo": "Texto da Nicole (03/12 às 07:26): \"Cadê o restante da semana? Só tem coisa do culto.\" Aplicado: o reel entra como 1 das 7 peças da semana (1 post por dia no feed), em dom 13/12 12:30; ter 08/12 fica com o carrossel IC02. Capa decidida: opção 2 \"Empresários agradecendo o ano.\" (a opção 3 mostra fragmento de rosto de terceiro).",
+   "nota": "Nicole em 03/12 07:26: \"Cadê o restante da semana? Só tem coisa do culto.\" Aplicado: dom 13/12 12:30, sem a frase da organização, hashtags do padrão da conta. Arquivos do culto: social media até seg 07/12 22:00; montagem do Eddie. Não republicar, não agendar.",
+   "alerta": "Data e legenda fechadas. Falta o material do culto (07/12).",
+   "rev": "r6",
+   "lock": "Ajuste \"restante da semana\" aplicado · reel em dom 13/12 12:30, não agendar"
   }
  ]
 }
