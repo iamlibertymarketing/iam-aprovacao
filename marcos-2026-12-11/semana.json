@@ -56,13 +56,11 @@
      "label": "Capa"
     }
    ],
-   "video": "m/EP01.mp4",
    "legenda": "Ter ideia nova toda semana parece sinal de talento. Às vezes é. Às vezes é energia espalhada em dez frentes que nunca chegam ao caixa.\n\nNo palco do Liberty Talk, o Rafael trouxe essa dúvida para o Marcos, e a primeira resposta foi um filtro simples: qual é o seu projeto primário? Os outros só fazem sentido quando esse está de pé.\n\nSérie Respondendo perguntas de empresários, episódio 1.",
-   "nota": "Pronto para aprovação. Estrutura: gancho, motion com o nome da série, resto da resposta e fecho com logo.",
+   "alerta": "Refazendo com a câmera 1 (rosto do Marcos)",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1",
-   "poster": "m/EP01_v1_capa-1080x1920.jpg"
+   "rev": "r1"
   },
   {
    "id": "R01",
@@ -117,13 +115,11 @@
      "label": "Capa"
     }
    ],
-   "video": "m/EP02.mp4",
    "legenda": "Todo mundo conhece o cantor que lota estádio e quebra na gestão, e o gestor impecável que não consegue vender uma ideia.\n\nNeste episódio o Marcos separa o empresário em três perfis: o artista, o visionário e o gestor. Quase ninguém reúne os três, e entender qual é o seu muda quem você precisa ter do lado.\n\nSérie Respondendo perguntas de empresários, episódio 2.",
-   "nota": "Pronto para aprovação. Está passando por um último ajuste de legenda; se o vídeo mudar, eu atualizo este mesmo link.",
+   "alerta": "Refazendo com a câmera 1 (rosto do Marcos)",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1",
-   "poster": "m/EP02_v1_capa-1080x1920.jpg"
+   "rev": "r1"
   },
   {
    "id": "R02",
@@ -178,13 +174,11 @@
      "label": "Capa"
     }
    ],
-   "video": "m/EP03.mp4",
    "legenda": "Tração é rara. Quem sabe fazer o negócio andar costuma achar que também precisa saber controlar cada número.\n\nA orientação do Marcos para quem é forte em criar: buscar sócios e parceiros com competências diferentes das suas. Juntos, vocês constroem o que nenhum dos dois construiria sozinho.\n\nSérie Respondendo perguntas de empresários, episódio 3.",
-   "nota": "Pronto para aprovação. Atenção: a imagem de fundo desta fonte é plateia escura, sem rosto do Marcos. Passa por ajuste final de legenda; se mudar, atualizo este link.",
+   "alerta": "Refazendo com a câmera 1 (rosto do Marcos)",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1",
-   "poster": "m/EP03_v1_capa-1080x1920.jpg"
+   "rev": "r1"
   },
   {
    "id": "R03",
