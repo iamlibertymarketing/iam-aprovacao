@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "marcos-2026-12-11",
-  "rev": "r8",
+  "rev": "r9",
   "cachebust": true,
   "conta": "@marcosfiel",
   "titulo": "Marcos · 11 a 20/12",
@@ -30,19 +30,19 @@
    "capas": [
     {
      "v": "v5",
-     "src": "m/M-1108_v5_slide-01.jpg?v=r8-r5",
+     "src": "m/M-1108_v5_slide-01.jpg?v=r9-r5",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/M-1108_s2.jpg?v=r8-r5",
-    "m/M-1108_s3.jpg?v=r8-r5",
-    "m/M-1108_s4.jpg?v=r8-r5",
-    "m/M-1108_s5.jpg?v=r8-r5",
-    "m/M-1108_s6.jpg?v=r8-r5",
-    "m/M-1108_s7.jpg?v=r8-r5",
-    "m/M-1108_s8.jpg?v=r8-r5",
-    "m/M-1108_s9.jpg?v=r8-r5"
+    "m/M-1108_s2.jpg?v=r9-r5",
+    "m/M-1108_s3.jpg?v=r9-r5",
+    "m/M-1108_s4.jpg?v=r9-r5",
+    "m/M-1108_s5.jpg?v=r9-r5",
+    "m/M-1108_s6.jpg?v=r9-r5",
+    "m/M-1108_s7.jpg?v=r9-r5",
+    "m/M-1108_s8.jpg?v=r9-r5",
+    "m/M-1108_s9.jpg?v=r9-r5"
    ],
    "legenda": "Dá para ter dinheiro e ainda sentir falta de tempo, de família, de amor, de propósito.\nPara o Marcos, prosperar é viver os 7 pilares da vida sem sentir falta de nada.",
    "nota": "Ajustado como você pediu: fonte 30% maior que a versão anterior e linhas mais longas, com menos quebras (a lâmina 2, por exemplo, caiu de 4 para 2 linhas). Mesma fala, na mesma ordem, mesmas fotos e mesmo estilo da referência \"Conselho pra minha filha\".",
@@ -59,14 +59,14 @@
    "capas": [
     {
      "v": "v6",
-     "src": "m/P06_v6_slide-01.jpg?v=r8-r6",
+     "src": "m/P06_v6_slide-01.jpg?v=r9-r6",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/P06_s2.jpg?v=r8-r6",
-    "m/P06_s3.jpg?v=r8-r6",
-    "m/P06_s4.jpg?v=r8-r6"
+    "m/P06_s2.jpg?v=r9-r6",
+    "m/P06_s3.jpg?v=r9-r6",
+    "m/P06_s4.jpg?v=r9-r6"
    ],
    "legenda": "Meta mostra onde você quer chegar. A rotina dos sonhos mostra como você quer viver até lá.\nComo seria um dia comum da vida que você escolheu?",
    "nota": "Ajustado como você orientou: fonte mais 10% maior e linhas quebradas onde fica mais elegante e dentro da margem. Palavra-chave na caixa dourada, no estilo da referência. Mesma copy e mesmas fotos. A última lâmina continua provisória até chegar a foto de família.",
@@ -81,20 +81,20 @@
    "formato": "Reel",
    "titulo": "Série · EP01 · Criar vários negócios é dom ou ansiedade?",
    "secao": "Série Respondendo perguntas de empresários",
-   "rev": "r6",
+   "rev": "r9",
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r8-r6-1796949435",
+     "src": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r9-r9-1796955055",
      "label": "Capa"
     }
    ],
-   "video": "m/EP01.mp4?v=r8-r6-1796949435",
+   "video": "m/EP01.mp4?v=r9-r9-1796955055",
    "legenda": "Ter ideia nova toda semana parece sinal de talento. Às vezes é. Às vezes é energia espalhada em dez frentes que nunca chegam ao caixa.\n\nNo palco do Liberty Talk, o Rafael trouxe essa dúvida para o Marcos, e a primeira resposta foi um filtro simples: qual é o seu projeto primário? Os outros só fazem sentido quando esse está de pé.\n\nSérie Respondendo perguntas de empresários, episódio 1.",
-   "alerta": "Ajustado: áudio limpo (menos ruído, voz mais clara, -14 LUFS) e abertura do quadro em motion na identidade da capa, com a pergunta escrita. Gancho agora começa na frase completa da pergunta (\"Como eu sei se isso é...\"), com respiro antes, e a legenda do gancho ficou mais baixa, fora do rosto.",
+   "alerta": "Ajustado (para sua aprovação antes de aplicar nos outros episódios): a animação do quadro agora é a própria capa v4 ganhando vida, no papel creme, com a mesma fonte, cores e caixa azul: as palavras sobem uma a uma, a caixa azul se desenha e recebe \"empresários\", o selo EP 01 se contorna, a pergunta entra letra a letra, a câmera recua devagar até parar exatamente no quadro da capa, e a caixa azul cresce e abre para o vídeo. O nome do quadro no topo, o selo EP 01 e o fecho também seguem a capa. Legenda do gancho corrigida palavra por palavra (\"Como eu sei se isso é uma característica da visão de vendedora ou se é uma fuga emocional, algum tipo de ansiedade?\"). Áudio limpo, -14 LUFS, respiro em todos os cortes.",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r8-r6-1796949435"
+   "poster": "m/EP01_v4_capa-v4-1080x1920.jpg?v=r9-r9-1796955055"
   },
   {
    "id": "EP02",
@@ -107,16 +107,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r8-r6-1796949383",
+     "src": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r9-r6-1796949383",
      "label": "Capa"
     }
    ],
-   "video": "m/EP02.mp4?v=r8-r6-1796949383",
+   "video": "m/EP02.mp4?v=r9-r6-1796949383",
    "legenda": "Todo mundo conhece o cantor que lota estádio e quebra na gestão, e o gestor impecável que não consegue vender uma ideia.\n\nNeste episódio o Marcos separa o empresário em três perfis: o artista, o visionário e o gestor. Quase ninguém reúne os três, e entender qual é o seu muda quem você precisa ter do lado.\n\nSérie Respondendo perguntas de empresários, episódio 2.",
    "alerta": "Ajustado: áudio limpo e abertura do quadro em motion na identidade da capa, com a pergunta escrita. Emendas com respiro: \"O artista.\" no gancho e a entrada de \"Está faltando quem para ele?\" sem a sobra \"região\"; depois de \"visionário,\" a fala segue até \"a sua marca vai para o mundo.\" antes do próximo corte.",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r8-r6-1796949383"
+   "poster": "m/EP02_v4_capa-v4-1080x1920.jpg?v=r9-r6-1796949383"
   },
   {
    "id": "EP03",
@@ -129,16 +129,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r8-r6-1796949390",
+     "src": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r9-r6-1796949390",
      "label": "Capa"
     }
    ],
-   "video": "m/EP03.mp4?v=r8-r6-1796949390",
+   "video": "m/EP03.mp4?v=r9-r6-1796949390",
    "legenda": "Tração é rara. Quem sabe fazer o negócio andar costuma achar que também precisa saber controlar cada número.\n\nA orientação do Marcos para quem é forte em criar: buscar sócios e parceiros com competências diferentes das suas. Juntos, vocês constroem o que nenhum dos dois construiria sozinho.\n\nSérie Respondendo perguntas de empresários, episódio 3.",
    "alerta": "Ajustado: áudio limpo e abertura do quadro em motion na identidade da capa, com a pergunta escrita. \"Não precisa ser meu sócio\" agora entra com respiro antes do \"Não\".",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r8-r6-1796949390"
+   "poster": "m/EP03_v4_capa-v4-1080x1920.jpg?v=r9-r6-1796949390"
   },
   {
    "id": "EP04",
@@ -151,16 +151,16 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r8-r2-1796921116",
+     "src": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r9-r2-1796921116",
      "label": "Capa"
     }
    ],
-   "video": "m/EP04.mp4?v=r8-r2-1796921116",
+   "video": "m/EP04.mp4?v=r9-r2-1796921116",
    "legenda": "Quem tem mais de um CNPJ conhece a cena: uma empresa vai bem e acaba cobrindo o buraco da outra sem ninguém perceber.\n\nA resposta do Marcos começa pelo DRE de cada empresa, linha por linha, mês a mês e por caixa. Com isso, cada negócio passa a ter previsibilidade própria.\n\nSérie Respondendo perguntas de empresários, episódio 4.",
    "alerta": "Vídeo da câmera de cortes (CAM_2).",
    "estilo": "N/A",
    "corte": null,
-   "poster": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r8-r2-1796921116"
+   "poster": "m/EP04_v4_capa-v4-1080x1920.jpg?v=r9-r2-1796921116"
   },
   {
    "id": "EP05",
@@ -173,7 +173,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP05_v4_capa-v4-1080x1920.jpg?v=r8-r2",
+     "src": "m/EP05_v4_capa-v4-1080x1920.jpg?v=r9-r2",
      "label": "Capa"
     }
    ],
@@ -194,7 +194,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP06_v4_capa-v4-1080x1920.jpg?v=r8-r2",
+     "src": "m/EP06_v4_capa-v4-1080x1920.jpg?v=r9-r2",
      "label": "Capa"
     }
    ],
@@ -215,7 +215,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP07_v4_capa-v4-1080x1920.jpg?v=r8-r2",
+     "src": "m/EP07_v4_capa-v4-1080x1920.jpg?v=r9-r2",
      "label": "Capa"
     }
    ],
@@ -236,7 +236,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP08_v4_capa-v4-1080x1920.jpg?v=r8-r2",
+     "src": "m/EP08_v4_capa-v4-1080x1920.jpg?v=r9-r2",
      "label": "Capa"
     }
    ],
@@ -257,7 +257,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP09_v4_capa-v4-1080x1920.jpg?v=r8-r2",
+     "src": "m/EP09_v4_capa-v4-1080x1920.jpg?v=r9-r2",
      "label": "Capa"
     }
    ],
@@ -278,7 +278,7 @@
    "capas": [
     {
      "v": "v4",
-     "src": "m/EP10_v4_capa-v4-1080x1920.jpg?v=r8-r2",
+     "src": "m/EP10_v4_capa-v4-1080x1920.jpg?v=r9-r2",
      "label": "Capa"
     }
    ],
