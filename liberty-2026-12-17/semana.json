@@ -1,0 +1,431 @@
+{
+ "meta": {
+  "slug": "liberty-2026-12-17",
+  "rev": "r1",
+  "cachebust": true,
+  "conta": "@libertymentoria",
+  "titulo": "Liberty · 17 a 23/12",
+  "periodo": "Qui 17/12 a Qua 23/12/2026 (continuação até 06/01/2027)",
+  "fuso": "Horário de Brasília",
+  "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
+  "alerta": "1 post por dia às 12:00, sem collab, sem dois carrosséis em dias próximos. 17/12 já tem estático na agenda. As peças prontas da Lider (3 carrosséis, Estáticos, 8 reels da Imersão, 5 Chaves) estão só no Mac e aparecem como \"aguardando arquivo\". Tema em alta: Estadão 16/12, endividamento e crédito como maiores riscos para empresas em 2027 (pesquisa IBGC). Atenção: o carrossel de 18/12 \"Capital parado não é lucro\" pode repetir o tema do C1 de 13/12 (\"É o capital parado\"). Nada foi agendado.",
+  "estilos": {
+   "N/A": "Sem estilo de capa definido"
+  },
+  "legenda_capas": "",
+  "sem_faixa": true,
+  "rotulo": "Aguardando decisão"
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "17_E",
+   "data": "2026-12-17",
+   "hora": "12:00",
+   "formato": "Estático (já na agenda)",
+   "titulo": "17/12: estático já na agenda da Liberty",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/17_E_v1_1-primeiro-voce-confia.jpg?v=r1-r1",
+     "label": "Estático 1"
+    },
+    {
+     "v": "v2",
+     "src": "m/17_E_v2_2-velocidade-com-paciencia.jpg?v=r1-r1",
+     "label": "Estático 2"
+    },
+    {
+     "v": "v3",
+     "src": "m/17_E_v3_3-cresceu-7.jpg?v=r1-r1",
+     "label": "Estático 3"
+    }
+   ],
+   "legenda": "Já na agenda. Legenda não alterada.",
+   "nota": "Só informativo: este dia já tem estático na agenda (trabalho anterior). As 3 artes são os estáticos Liberty de 10/12; não sei qual delas ficou em 14/12 e qual em 17/12, e não consegui conferir o Agendador. Nada foi alterado.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "18_C2",
+   "data": "2026-12-18",
+   "hora": "12:00",
+   "formato": "Carrossel",
+   "titulo": "Carrossel: Capital parado não é lucro",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/18_C2_v1_ph-carrossel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Carrossel pronto da Lider. Último carrossel antes dele: C1 em 13/12 (5 dias). Atenção: o C1 termina com \"Não é a casa. É o capital parado.\"; se for o mesmo tema, sugiro trocar com \"Sociedade - Antes do sócio, a visão\". Tema em alta: capital de giro é o principal desafio financeiro das PMEs (Optacred, 03/11/2026) e endividamento/crédito lideram os riscos de 2027 (Estadão, 16/12/2026). Conferir medidas 1080x1440 e referências Liberty.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "19_R1",
+   "data": "2026-12-19",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r1-formar-gente",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/19_R1_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Checar: RV14, RV15 (margem ≥120 ms), RV17, RV18 se for corte do Marcos, áudio −14 LUFS / TP ≤ −1,5 dBTP, legendas palavra a palavra, 4K.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "20_R2",
+   "data": "2026-12-20",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r2",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/20_R2_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Nome exato de r2 não confirmado (entre r1-formar-gente e r8-crescer-ou-morrer). Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "21_C3",
+   "data": "2026-12-21",
+   "hora": "12:00",
+   "formato": "Carrossel",
+   "titulo": "Carrossel: Sociedade - Antes do sócio, a visão",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/21_C3_v1_ph-carrossel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. 3 dias depois do carrossel de 18/12. Conferir medidas, referências Liberty e possível repetição de tema.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "22_R3",
+   "data": "2026-12-22",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r3",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/22_R3_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "23_R4",
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/23_R4_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "24_C4",
+   "data": "2026-12-24",
+   "hora": "12:00",
+   "formato": "Carrossel",
+   "titulo": "Carrossel: Controla ou governa",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/24_C4_v1_ph-carrossel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. 3 dias depois do carrossel de 21/12.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "25_E1",
+   "data": "2026-12-25",
+   "hora": "12:00",
+   "formato": "Estático",
+   "titulo": "Estático da pasta Estáticos (nº 1), Natal",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/25_E1_v1_ph-estatico.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Quantidade de estáticos na pasta desconhecida.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "26_R5",
+   "data": "2026-12-26",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r5",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/26_R5_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "27_K1",
+   "data": "2026-12-27",
+   "hora": "12:00",
+   "formato": "Vídeo (Chaves)",
+   "titulo": "Vídeo Chaves 1",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/27_K1_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Legenda em \"Legendas - Chaves.md\". Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "28_R6",
+   "data": "2026-12-28",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r6",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/28_R6_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "29_E2",
+   "data": "2026-12-29",
+   "hora": "12:00",
+   "formato": "Estático",
+   "titulo": "Estático da pasta Estáticos (nº 2)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/29_E2_v1_ph-estatico.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "30_R7",
+   "data": "2026-12-30",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r7",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/30_R7_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "31_K2",
+   "data": "2026-12-31",
+   "hora": "12:00",
+   "formato": "Vídeo (Chaves)",
+   "titulo": "Vídeo Chaves 2",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/31_K2_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "01_R8",
+   "data": "2027-01-01",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão: r8-crescer-ou-morrer (virada do ano)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/01_R8_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Mesmas checagens de vídeo.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "02_E3",
+   "data": "2027-01-02",
+   "hora": "12:00",
+   "formato": "Estático",
+   "titulo": "Estático da pasta Estáticos (nº 3)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/02_E3_v1_ph-estatico.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "03_K3",
+   "data": "2027-01-03",
+   "hora": "12:00",
+   "formato": "Vídeo (Chaves)",
+   "titulo": "Vídeo Chaves 3",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/03_K3_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "04_K4",
+   "data": "2027-01-04",
+   "hora": "12:00",
+   "formato": "Vídeo (Chaves)",
+   "titulo": "Vídeo Chaves 4",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/04_K4_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "05_E4",
+   "data": "2027-01-05",
+   "hora": "12:00",
+   "formato": "Estático",
+   "titulo": "Estático da pasta Estáticos (nº 4, se houver)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/05_E4_v1_ph-estatico.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação. Se não houver, o dia recebe outro vídeo e o restante anda.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "06_K5",
+   "data": "2027-01-06",
+   "hora": "12:00",
+   "formato": "Vídeo (Chaves)",
+   "titulo": "Vídeo Chaves 5",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/06_K5_v1_ph-reel.jpg?v=r1-r1",
+     "label": "Aguardando arquivo"
+    }
+   ],
+   "legenda": "Legenda: a da Lider no arquivo Legendas correspondente (Legendas.md, \"Legendas - Reels.md\" ou \"Legendas - Chaves.md\"), no Mac. Aguardando arquivo.",
+   "nota": "AGUARDANDO ARQUIVO. Peça pronta da Lider, hoje só no Mac (/Users/nini/Documents/LIBERTY). Não está nos Google Drives. Continuação.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  }
+ ]
+}
