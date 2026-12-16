@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "slug": "tiago-2026-12-17",
+  "rev": "r1",
+  "cachebust": true,
+  "conta": "@tiagofiel",
+  "titulo": "Tiago · 17 a 23/12",
+  "periodo": "Qui 17/12 a Qua 23/12/2026",
+  "fuso": "Horário de Brasília",
+  "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
+  "alerta": "7 posts, 1 por dia às 12:30, alternando post com foto e post com fundo: 3 carrosséis (foto e caderno alternados), 3 estáticos e 1 foto com frase. Tema de fim de ano (IAM 10 anos, Natal) e tema em alta (sucessão, R7 15/12). Todas as falas do Tiago saem de transcrição. Nada foi agendado.",
+  "estilos": {
+   "N/A": "Sem estilo de capa definido"
+  },
+  "legenda_capas": "",
+  "sem_faixa": true,
+  "rotulo": "Aguardando decisão"
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "17_C1",
+   "data": "2026-12-17",
+   "hora": "12:30",
+   "formato": "Carrossel (6 lâminas)",
+   "titulo": "Carrossel: a primeira Imersão tinha uma cortina e duas TVs (IAM 10 anos)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/17_C1_v1_slide-01.jpg?v=r1-r1",
+     "label": "Lâmina 1"
+    }
+   ],
+   "slides": [
+    "m/17_C1_s2.jpg?v=r1-r1",
+    "m/17_C1_s3.jpg?v=r1-r1",
+    "m/17_C1_s4.jpg?v=r1-r1",
+    "m/17_C1_s5.jpg?v=r1-r1",
+    "m/17_C1_s6.jpg?v=r1-r1"
+   ],
+   "legenda": "Neste mês de dezembro, a IAM completa 10 anos.\n\nQuando olho as fotos da primeira Imersão, em março de 2017, vejo o que a gente tinha: uma cortina no fundo e duas TVs, uma delas um pouco torta. Só percebemos depois, olhando as fotos. Naquele ano fizemos três Imersões: março, agosto e dezembro.\n\nAntes disso vieram 2014, a empresa que faliu e muitas manhãs pedindo direção a Deus. A resposta chegou num café com o meu irmão.\n\nO começo raramente se parece com o que Deus está construindo.\n\nFé aplicada aos negócios.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #gestao #lideranca #fe",
+   "nota": "Pronto para aprovação. Fim de ano: a IAM faz 10 anos neste dezembro (fundada em dez/2016). Tudo da fala do Tiago no Missão Governar (D2 manhã): empresa falida em 2014, o café com o Marcos, a primeira Imersão com uma cortina e duas TVs de 32. A transcrição é automática e precisa ser conferida no áudio antes de agendar. O título 'Tudo começou com uma oração' já saiu antes; aqui o ângulo novo é a primeira Imersão e os 10 anos.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "18_E1",
+   "data": "2026-12-18",
+   "hora": "12:30",
+   "formato": "Estático (tweet branco)",
+   "titulo": "Estático tweet: A verdadeira riqueza está em aprender a entender os outros",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/18_E1_v1_slide-01.jpg?v=r1-r1",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "Num treinamento, eu falei de um erro comum: criar um produto para ganhar dinheiro e só depois procurar para quem vender.\n\nO caminho que eu ensino começa do outro lado. Primeiro, entender qual é a dor real que a pessoa tem. Depois, criar o produto pensando nela.\n\nQuando você entende as pessoas, o seu negócio passa a servir de verdade.\n\nFaça um excelente dia.\n\n#tiagofiel #empresarios #negocios #proposito #fe",
+   "nota": "Pronto para aprovação. Frase literal do Tiago (Sessão da manhã, 00:17:45). Estático tweet branco, igual à referência do Tiago.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "19_C2",
+   "data": "2026-12-19",
+   "hora": "12:30",
+   "formato": "Carrossel (6 lâminas)",
+   "titulo": "Carrossel: quem vai continuar o que você está construindo? (tema em alta: sucessão, R7 15/12)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/19_C2_v1_slide-01.jpg?v=r1-r1",
+     "label": "Lâmina 1"
+    }
+   ],
+   "slides": [
+    "m/19_C2_s2.jpg?v=r1-r1",
+    "m/19_C2_s3.jpg?v=r1-r1",
+    "m/19_C2_s4.jpg?v=r1-r1",
+    "m/19_C2_s5.jpg?v=r1-r1",
+    "m/19_C2_s6.jpg?v=r1-r1"
+   ],
+   "legenda": "Uma pesquisa publicada pelo R7 nesta semana me chamou atenção: mais da metade dos gestores do agro não confia totalmente que os sucessores estejam preparados para assumir.\n\nEu comecei aos 12 anos na loja do meu irmão e fui crescendo junto com ele. Aos 17, ele fechou a assistência técnica e deixou o negócio comigo. Comecei num quartinho no fundo da casa da minha mãe.\n\nPreparar quem vem depois pede convivência, confiança e responsabilidade de verdade.\n\nFé aplicada aos negócios.\n\nFaça um excelente dia.\n\nPesquisa \"A Verdade Sobre o Agro\", WMcCANN Agro, divulgada pelo R7 em 15/12/2026.\n\n#tiagofiel #sucessao #legado #empresafamiliar #fe",
+   "nota": "Pronto para aprovação. Tema em alta: a pesquisa do R7 de 15/12 sobre sucessão (WMcCANN Agro, 189 famílias). Ligado à história real do Tiago, que começou aos 12 anos com o Marcos. Atenção: a história de ter sido 'demitido' pelo irmão já foi contada no post 'Fui demitido pelo meu irmão'; aqui ela entra com o ângulo novo de sucessão.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "20_E2",
+   "data": "2026-12-20",
+   "hora": "12:30",
+   "formato": "Estático (versículo navy)",
+   "titulo": "Estático versículo: Provérbios 16:9",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/20_E2_v1_slide-01.jpg?v=r1-r1",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "Nesta época do ano, muita gente monta as metas do ano que vem. Planejar faz parte.\n\nEm 2014, eu acordava todos os dias perguntando a Deus o que fazer. Aprendi ali que o plano é meu, e a direção vem dEle. A gente segue agindo pela fé.\n\nProvérbios 16:9\n\nFaça um excelente dia.\n\n#tiagofiel #fe #planejamento #proposito #empresarios",
+   "nota": "Pronto para aprovação. Versículo Provérbios 16:9 (ARA), conferido. Estático navy com palavra serifada ao fundo, como na referência.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "21_C3",
+   "data": "2026-12-21",
+   "hora": "12:30",
+   "formato": "Carrossel (6 lâminas)",
+   "titulo": "Carrossel: em Dubai, até um prédio conta a sua história",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/21_C3_v1_slide-01.jpg?v=r1-r1",
+     "label": "Lâmina 1"
+    }
+   ],
+   "slides": [
+    "m/21_C3_s2.jpg?v=r1-r1",
+    "m/21_C3_s3.jpg?v=r1-r1",
+    "m/21_C3_s4.jpg?v=r1-r1",
+    "m/21_C3_s5.jpg?v=r1-r1",
+    "m/21_C3_s6.jpg?v=r1-r1"
+   ],
+   "legenda": "Das duas vezes que fui a Dubai, o que mais me marcou foi o cuidado com a história de cada lugar. No Burj Khalifa, você sai da visita passando por um corredor com a ideia, as fundações e a maquete do prédio.\n\nNa IAM, a gente faz isso de forma intencional: você conhece um pouco da história de cada palestrante que sobe ao palco. Isso gera conexão.\n\nO seu cliente sabe por que o seu negócio existe?\n\nFé aplicada aos negócios.\n\nFaça um excelente dia.\n\n#tiagofiel #marketing #negocios #historia #fe",
+   "nota": "Pronto para aprovação. Viagem a Dubai com fotos do Drive. Fala literal da Sessão da manhã (02:03 a 02:07): o Burj Khalifa e a ideia de que a tua história precisa ser contada.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "22_E3",
+   "data": "2026-12-22",
+   "hora": "12:30",
+   "formato": "Estático (Lembrete navy)",
+   "titulo": "Estático Lembrete: o ativo mais valioso é conquistar atenção",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/22_E3_v1_slide-01.jpg?v=r1-r1",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "O próprio Instagram diz que os três primeiros segundos de um vídeo definem se a pessoa continua assistindo. Por isso, conteúdo precisa ser roteirizado e pensado: o que acontece nos três primeiros segundos e o que vem nos próximos dez.\n\nRede social faz parte da estratégia do seu negócio.\n\nFaça um excelente dia.\n\n#tiagofiel #marketing #conteudo #negocios #empresarios",
+   "nota": "Pronto para aprovação. Frase literal do Tiago (Sessão da manhã, 00:23:49). Estático Lembrete, como na referência.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "23_E4",
+   "data": "2026-12-23",
+   "hora": "12:30",
+   "formato": "Estático (foto com frase)",
+   "titulo": "Estático foto: a matemática às vezes não vai fechar (Natal)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/23_E4_v1_slide-01.jpg?v=r1-r1",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "Existe a lei do plantio e da colheita: você planta um grão de milho e colhe espigas com centenas de grãos.\n\nE existe outro nível, o favor de Deus, que não segue conta nenhuma. Eu já vivi isso, num tempo em que eu não tinha de onde tirar. Em Israel, conversando com amigos, ouvi histórias parecidas.\n\nQue neste Natal você enxergue o favor de Deus na sua casa e no seu negócio.\n\nFaça um excelente dia.\n\n#tiagofiel #fe #natal #proposito #empresarios",
+   "nota": "Pronto para aprovação. Véspera de Natal. Foto em Israel. Frase da arte resume, sem aspas, a fala do Tiago sobre o favor de Deus (Missão Governar D2, 00:15 a 00:20).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  }
+ ]
+}
