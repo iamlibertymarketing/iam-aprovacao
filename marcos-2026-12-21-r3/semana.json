@@ -1,0 +1,208 @@
+{
+ "meta": {
+  "slug": "marcos-2026-12-21-r3",
+  "rev": "r3",
+  "cachebust": true,
+  "conta": "@marcosfiel",
+  "titulo": "Marcos · 21 a 23/12",
+  "periodo": "Seg 21/12 a Qua 23/12/2026",
+  "fuso": "Horário de Brasília",
+  "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
+  "alerta": "Revisão r3 só do R13, depois do parecer do filtro sobre a r2. No R13, a troca ampla de olhos da r2 foi desfeita. Agora só os quadros das piscadas fechadas foram trocados por olhos abertos de quadros vizinhos da mesma fala, com borda suave e sem cobrir as sobrancelhas. As pálpebras baixas naturais, como no olhar para baixo, ficaram como na gravação. Capa, barra, legenda e áudio do R13 não mudaram. R11, R12 e D04 são os mesmos da r2, aprovados no filtro. Os episódios da série ainda dependem da câmera do Marcos (CAM_3). Nada foi agendado.",
+  "secoes": [
+   "Reservado (depende dos devocionais D01 a D03)",
+   "Pendente (material de câmera)"
+  ],
+  "estilos": {
+   "N/A": "Sem estilo de capa definido"
+  },
+  "legenda_capas": "",
+  "sem_faixa": true,
+  "rotulo": "Aguardando decisão"
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "21_R11",
+   "data": "2026-12-21",
+   "hora": "19:30",
+   "formato": "Reel (palco)",
+   "titulo": "Reel de chave: sucessão não significa familiar (tema em alta)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/21_R11_v1_capa-reel-1080x1920.jpg?v=r3-r3-1797482076",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/21_R11.mp4?v=r3-r3-1797482076",
+   "legenda": "Estudo da WMcCANN divulgado pelo R7 em 15/12 ouviu 189 famílias do agro: 86% dos sucessores priorizam a preservação do legado.\n\nNo palco da Imersão Acorde Sua Mente, o Marcos leva a conversa para qualquer empresa: crescer com gente talentosa ao lado é o que devolve tempo ao fundador e garante que o que ele começou continue de pé.\n\nHoje, quem estaria pronto para assumir o seu lugar?",
+   "nota": "r2: tela com e tem a SUCESSÃO, só que, e principalmente o emocional e porque o emocional ele, conforme o áudio (104 palavras na tela e no áudio, 0 diferenças); barra RV18 fixa no alto durante todo o reel. Fala literal do Marcos na Imersão Acorde Sua Mente (SÁBADO 01, 24:18 a 25:02), conferida em duas transcrições do áudio. Gancho: \"sucessão não significa familiar, sucessão significa quem vai sentar na minha cadeira depois de mim\". Liga com a pesquisa do R7 de 15/12 (sucessão no agro, 189 famílias). Fonte em 1080p (o original desse dia é 1080p, não existe 4K).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/21_R11_v1_capa-reel-1080x1920.jpg?v=r3-r3-1797482076"
+  },
+  {
+   "id": "22_R12",
+   "data": "2026-12-22",
+   "hora": "19:30",
+   "formato": "Reel (podcast)",
+   "titulo": "Reel de chave: quando os recursos chegaram no limite",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/22_R12_v1_capa-reel-1080x1920.jpg?v=r3-r3-1797482078",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/22_R12.mp4?v=r3-r3-1797482078",
+   "legenda": "Conhecimento, esforço e dinheiro levam um negócio até certo ponto.\n\nQuando o Marcos chegou nesse ponto, foi no emocional que ele encontrou o que a lógica não resolvia.\n\nNa sua empresa, qual problema você ainda quer resolver só com planilha?",
+   "nota": "r2: o corte entra em 20,95 s da fonte, antes de não é. Corte do podcast Embaixadores (16, Minha virada de chave). Fala literal, conferida em duas transcrições. A legenda queimada do vídeo original fica fora do recorte.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/22_R12_v1_capa-reel-1080x1920.jpg?v=r3-r3-1797482078"
+  },
+  {
+   "id": "23_D04",
+   "data": "2026-12-23",
+   "hora": "08:00",
+   "formato": "Estático (devocional)",
+   "titulo": "Devocional de Natal: Isaías 9:6",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/23_D04_v1_D04_estatico-1080x1440.jpg?v=r3-r3",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "Antes da ceia, separe alguns minutos com a família para agradecer, um por um, o que Deus fez neste ano.\n\nFaça um excelente dia.\n\n#marcosfiel #lideranca #empresarios #devocional",
+   "nota": "Mesmo formato do \"Entregue a agenda da semana a Deus\" (fundo branco, texto à esquerda). Isaías 9:6 (ARA), conferido em bibliaonline.com.br. Versículo novo, sem repetir os já usados.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
+  },
+  {
+   "id": "23_R13",
+   "data": "2026-12-23",
+   "hora": "19:30",
+   "formato": "Reel (live)",
+   "titulo": "Reel de chave: que adianta ganhar o mundo inteiro",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/23_R13_v1_capa-reel-1080x1920.jpg?v=r3-r3-1797482079",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/23_R13.mp4?v=r3-r3-1797482079",
+   "legenda": "Dezembro aperta a agenda e enche a mesa da família ao mesmo tempo.\n\nAntes de fechar as metas de 2026, olhe para quem vai estar sentado ao seu lado na ceia. Resultado nenhum compensa chegar ao fim do ano longe de quem você ama.",
+   "nota": "r3: só as piscadas fechadas foram trocadas por olhos abertos de quadros vizinhos da mesma fala (31 quadros), com borda suave e sem cobrir as sobrancelhas; as pálpebras baixas naturais ficaram como na gravação. A capa segue com olhos abertos, título da capa dentro da barra navy, barra 100% opaca. Live #20 (gravada em casa). Fala literal: \"Que adianta, cara, que adianta o homem, a mulher ganhar o mundo inteiro e perder o que mais importa.\" Reel curto (cerca de 9 s): as pausas longas da live foram encurtadas. A legenda queimada do vídeo original fica fora do recorte.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/23_R13_v1_capa-reel-1080x1920.jpg?v=r3-r3-1797482079"
+  },
+  {
+   "id": "21_P02",
+   "data": "2026-12-21",
+   "hora": "08:00",
+   "formato": "Estático (já aprovado)",
+   "titulo": "P02 \"Controle é diferente de governo\" (mudança de data)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/21_P02_v1_post-02-estatico-governo.jpg?v=r3-r3",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "A ordem começa por dentro: primeiro a mente, depois o tempo, a casa e, então, a empresa.\nEssa é a sequência de quem governa.",
+   "secao": "Reservado (depende dos devocionais D01 a D03)",
+   "nota": "Você já aprovou esta peça. Ela só vem para 21/12 às 08:00 se os devocionais D01 a D03 forem aprovados.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
+  },
+  {
+   "id": "22_P05",
+   "data": "2026-12-22",
+   "hora": "08:00",
+   "formato": "Estático (já aprovado)",
+   "titulo": "P05 \"Inegociável\" (mudança de data)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/22_P05_v1_estatico.jpg?v=r3-r3",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "Inegociável é aquilo que acontece com sol, com chuva, com agenda cheia.\nEscolha os seus inegociáveis para 2027 e honre cada um deles.",
+   "secao": "Reservado (depende dos devocionais D01 a D03)",
+   "nota": "Você já aprovou esta peça. Ela só vem para 22/12 às 08:00 se os devocionais D01 a D03 forem aprovados.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
+  },
+  {
+   "id": "21_EP04",
+   "data": "2026-12-21",
+   "hora": "12:00",
+   "formato": "Reel (série)",
+   "titulo": "EP04 · 4 empresas: como uma não atropela a outra? (capa e legenda; vídeo pendente)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/21_EP04_v1_capa-v4.jpg?v=r3-r3",
+     "label": "Capa v4"
+    }
+   ],
+   "legenda": "Uma empresária com quatro CNPJs em segmentos diferentes perguntou como impedir que uma empresa atropele a outra no caixa.\n\nA resposta do Marcos começa pelo DRE de cada empresa, linha por linha, mês a mês e por caixa. Com isso, cada negócio passa a ter previsibilidade própria.\n\nSérie Respondendo perguntas de empresários, episódio 4.",
+   "secao": "Pendente (material de câmera)",
+   "nota": "Ideia aprovada com ajustes pelo Lider NF. O vídeo precisa da CAM_3 (rosto do Marcos de frente): o arquivo da câmera baixado do Drive está incompleto no disco (só parte do C0066 e nada do C0067), e os quadros disponíveis mostram falhas de imagem. O vídeo será montado em 4K com a cor bruta e legenda RV18 quando o material completo estiver disponível, e volta para você antes de agendar. Previsão do vídeo: sem horário definido, porque o download da CAM_3 no Drive continua bloqueado pela cota do Drive.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
+  },
+  {
+   "id": "22_EP06",
+   "data": "2026-12-22",
+   "hora": "12:00",
+   "formato": "Reel (série)",
+   "titulo": "EP06 · Como encontrar um sócio confiável? (capa e legenda; vídeo pendente)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/22_EP06_v1_capa-v4.jpg?v=r3-r3",
+     "label": "Capa v4"
+    }
+   ],
+   "legenda": "Um empresário que está começando perguntou como encontrar sócios e gestores bons e confiáveis sem ter caixa para pagar salários altos.\n\nO Marcos respondeu com benchmark e com o modelo de sócio gestor, aquele que põe a mão na massa e faz a operação acontecer.\n\nSérie Respondendo perguntas de empresários, episódio 6.",
+   "secao": "Pendente (material de câmera)",
+   "nota": "Ideia aprovada com ajustes pelo Lider NF. O vídeo precisa da CAM_3 (rosto do Marcos de frente): o arquivo da câmera baixado do Drive está incompleto no disco (só parte do C0066 e nada do C0067), e os quadros disponíveis mostram falhas de imagem. O vídeo será montado em 4K com a cor bruta e legenda RV18 quando o material completo estiver disponível, e volta para você antes de agendar. Previsão do vídeo: sem horário definido, porque o download da CAM_3 no Drive continua bloqueado pela cota do Drive.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
+  },
+  {
+   "id": "23_EP07",
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "formato": "Reel (série)",
+   "titulo": "EP07 · Franqueado não é sócio (capa e legenda; vídeo pendente)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/23_EP07_v1_capa-v4.jpg?v=r3-r3",
+     "label": "Capa v4"
+    }
+   ],
+   "legenda": "Abrir unidade atrás de unidade seduz qualquer empresário. O que sustenta a expansão são as pessoas certas ao lado.\n\nNeste episódio o Marcos explica a diferença entre franqueado e sócio, e por que caminhar junto pede um crivo para enxergar se a pessoa compartilha os mesmos valores.\n\nSérie Respondendo perguntas de empresários, episódio 7.",
+   "secao": "Pendente (material de câmera)",
+   "nota": "Ideia aprovada com ajustes pelo Lider NF. O vídeo precisa da CAM_3 (rosto do Marcos de frente): o arquivo da câmera baixado do Drive está incompleto no disco (só parte do C0066 e nada do C0067), e os quadros disponíveis mostram falhas de imagem. O vídeo será montado em 4K com a cor bruta e legenda RV18 quando o material completo estiver disponível, e volta para você antes de agendar. Previsão do vídeo: sem horário definido, porque o download da CAM_3 no Drive continua bloqueado pela cota do Drive.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
+  }
+ ]
+}
