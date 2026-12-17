@@ -1,14 +1,14 @@
 {
  "meta": {
   "slug": "liberty-2026-12-21",
-  "rev": "r1",
+  "rev": "r2",
   "cachebust": true,
   "conta": "@libertymentoria",
   "titulo": "Liberty · 21 a 23/12",
   "periodo": "Seg 21/12 a Qua 23/12/2026",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "Peças originais produzidas para o ciclo 21 a 23/12 às 12:00 (sem collab), a partir de falas reais transcritas do Marcos Fiel na Imersão de Negócios 09 (22/09/2026) e fotos inéditas do acervo. A pasta LIBERTY do Mac não foi subida no Drive até 17/12. Nada foi agendado.",
+  "alerta": "Revisão r2: encaixa o reel pronto da Lider \"01 - r1-formar-gente.mp4\" (sem reedição, com a legenda exata de Legendas - Reels.md) em Ter 22/12 às 12:00, mantendo Carrossel Liberty em 21/12 e Estático Majesta em 23/12 (alternância completa: Carrossel → Reel → Estático, 1 post/dia às 12:00, sem collab). Nada foi agendado.",
   "estilos": {
    "N/A": "Padrão Liberty (Majesta / Growth / Our Approach)"
   },
@@ -27,45 +27,47 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/21_C1_v1_C1_s01.jpg?v=r1-r1",
+     "src": "m/21_C1_v1_C1_s01.jpg?v=r2-r2",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/21_C1_s2.jpg?v=r1-r1",
-    "m/21_C1_s3.jpg?v=r1-r1",
-    "m/21_C1_s4.jpg?v=r1-r1",
-    "m/21_C1_s5.jpg?v=r1-r1",
-    "m/21_C1_s6.jpg?v=r1-r1",
-    "m/21_C1_s7.jpg?v=r1-r1"
+    "m/21_C1_s2.jpg?v=r2-r2",
+    "m/21_C1_s3.jpg?v=r2-r2",
+    "m/21_C1_s4.jpg?v=r2-r2",
+    "m/21_C1_s5.jpg?v=r2-r2",
+    "m/21_C1_s6.jpg?v=r2-r2",
+    "m/21_C1_s7.jpg?v=r2-r2"
    ],
    "legenda": "Muitos empresários passam anos dentro da operação achando que dedicação é sinônimo de liderança. Quando cada setor depende da sua presença física para andar, a empresa cresce até o limite das suas horas, não até o limite do mercado.\n\nNa Imersão de Negócios, Marcos Fiel mostra que sair do controle para entrar no governo começa por uma virada prática: trocar microgerenciamento por clareza de indicadores e responsabilidade definida. Quem olha os números de cima enxerga o próximo passo antes da urgência chegar.",
    "nota": "7 lâminas 1080x1440 (G8). Fala real transcrita do Marcos Fiel na Imersão de Negócios 09 (D2 manhã, 22/09/2026, 00:04 a 00:06). Foto inédita na capa (CONFRONTO60_DIA2__IMG_6283.jpg), inteira e sem recorte (ES11), grade quente preto e ouro. Cartões de vidro e anéis luminosos (CA9 / Majesta, Growth, Our Approach). Logo Liberty dourado oficial. Zero CTA na lâmina 7 e na legenda (CP5).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   },
   {
-   "id": "22_E1",
+   "id": "22_R1",
    "data": "2026-12-22",
    "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · O empresário que governa a mente toma decisão",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão · Formar gente (Sabe por que você não tem tempo?)",
    "capas": [
     {
      "v": "v1",
-     "src": "m/22_E1_v1_E1_estatico.jpg?v=r1-r1",
-     "label": "Arte"
+     "src": "m/22_R1_v1_R1_capa.jpg?v=r2-r2-1797547195",
+     "label": "Capa"
     }
    ],
-   "legenda": "Adiar uma conversa difícil custa mais caro do que enfrentá-la hoje. Empresas travam raramente por falta de conhecimento técnico; na maioria das vezes, travam por decisões que o dono sabe que precisa tomar e continua empurrando para o mês seguinte.\n\nClareza emocional precede clareza estratégica. Quando o empresário firma a própria mente, a empresa inteira ganha direção.",
-   "nota": "1080x1440 (G8). Fala real transcrita do Marcos Fiel na Imersão de Negócios 09 (D2 manhã, 22/09/2026, 00:00). Foto inédita e inteira do Marcos sem recorte (CONFRONTO60_DIA2__IMG_6357.jpg, ES11), rosto livre, cartão de vidro Growth sobre preto e ouro, logo Liberty dourado oficial (ES8). Zero CTA (CP5).",
+   "video": "m/22_R1.mp4?v=r2-r2-1797547195",
+   "legenda": "Sabe por que você não tem tempo? Porque o empresário que está atolado dentro da empresa entendeu errado o próprio papel.\n\nNão é sobre crescer negócios. É sobre formar gente. Quando você forma gente, os negócios crescem, e você pode crescer tranquilo, porque vai ter quem toque esses negócios.\n\nO capital mais valioso de todos é gente. Quando a oportunidade aparecer, você vai ter gente.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Liderança #Gestão",
+   "nota": "Vídeo pronto da Lider (01 - r1-formar-gente.mp4, 1080x1920, 30 fps, 45,4 s, MD5 005dcb836e655e5dec4a244e927f99a4), mantido sem reedição. Legenda exata do arquivo \"Legendas - Reels.md\" (item 01. Formar gente), conferida sem palavras proibidas e sem CTA. Capa extraída do próprio vídeo em t=25,0 s (Marcos com olhos abertos, título completo e logo Liberty). Loudness original medido em -11,5 LUFS (não alterado por ser peça pronta da Lider).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2",
+   "poster": "m/22_R1_v1_R1_capa.jpg?v=r2-r2-1797547195"
   },
   {
-   "id": "23_E2",
+   "id": "23_E1",
    "data": "2026-12-23",
    "hora": "12:00",
    "formato": "Estático",
@@ -73,15 +75,15 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/23_E2_v1_E2_estatico.jpg?v=r1-r1",
+     "src": "m/23_E1_v1_E2_estatico.jpg?v=r2-r2",
      "label": "Arte"
     }
    ],
    "legenda": "Vender mais em cima de uma estrutura desorganizada apenas amplia o tamanho do problema. Antes de acelerar o comercial, o empresário maduro abre o DRE, observa a margem real e identifica qual engrenagem interna está drenando o caixa.\n\nCada fase do negócio exige atenção em um setor específico. Crescimento sustentável nasce de diagnóstico frio e ajuste preciso.",
-   "nota": "1080x1440 (G8). Fala real transcrita do Marcos Fiel na Imersão de Negócios 09 (D1 manhã parte 1, 22/09/2026, 00:05). Composição Majesta distinta de 22/12: tipografia Agatho ouro degradê + objeto 3D rei de xadrez dourado sobre preto + logo Liberty dourado oficial (ES8). Zero CTA (CP5).",
+   "nota": "1080x1440 (G8). Fala real transcrita do Marcos Fiel na Imersão de Negócios 09 (D1 manhã parte 1, 22/09/2026, 00:05). Composição Majesta: tipografia Agatho ouro degradê + objeto 3D rei de xadrez dourado sobre preto + logo Liberty dourado oficial (ES8). Zero CTA (CP5).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   }
  ]
 }
