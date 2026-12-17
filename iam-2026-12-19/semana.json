@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "iam-2026-12-19",
-  "rev": "r1",
+  "rev": "r2",
   "conta": "@iamtreinamentos",
   "titulo": "IAM · 19 a 23/12 para aprovar",
   "periodo": "Sáb 19/12 a Qua 23/12/2026",
@@ -37,10 +37,10 @@
     "m/C1_s6.jpg"
    ],
    "legenda": "Dezembro costuma vir com lista de metas pronta e pouca reflexão sobre o ano que está acabando. O resultado é conhecido: a mesma promessa reaparece em janeiro com outra data.\n\nFechar bem um ano começa por olhar com honestidade para o que aconteceu, sem drama e sem desculpa. O que deu fruto merece ser repetido. O que travou precisa de nome, porque só se corrige aquilo que se enxerga.\n\nReserve uma hora sem celular, de preferência longe da rotina, e anote. A clareza que você ganha agora economiza meses de 2027.\n\n#iamtreinamentos #inteligenciaemocional #planejamento2027 #empresarios #fimdeano",
-   "nota": "Padrão baralho limpo. Citação do Marcos conferida no áudio (SEXTA 01).",
+   "nota": "Padrão baralho limpo. Citação do Marcos conferida no áudio (SEXTA 01). Fundo da lâmina 3 trocado por foto inédita.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   },
   {
    "id": "S1",
@@ -59,36 +59,14 @@
    "nota": "Tema de fim de ano com fonte: Ciesp-Campinas, 01/12/2026.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
-  },
-  {
-   "id": "D-c016",
-   "data": "2026-12-20",
-   "hora": "20:30",
-   "formato": "Reel",
-   "titulo": "Depoimento · homem de blazer (mudança de cargo e transição de carreira)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/D-c016_v1_capa-grid.jpg",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D-c016.mp4",
-   "legenda": "Mudar de cargo e subir de nível parecem conquistas externas. No depoimento dele, a mudança começou antes, quando ele percebeu que tinha habilidades às quais não conseguia ter acesso.\n\nOs bloqueios estavam na cabeça, e foi ali que o processo agiu. Hoje ele fala com segurança sobre a transição de carreira e sobre viver de educação financeira, a área que mais ama.\n\nÀs vezes, o próximo passo da carreira depende de uma trava que ninguém vê.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-   "nota": "Padrão Beatrice v5, sai às 20:30 em collab com @confrontoficial. A abertura em motion azul foi incluída a pedido; se preferir a versão sem abertura usada em 10/12, é só pedir.",
-   "alerta": "Depoimentos de 19, 21, 22 e 23/12 estão bloqueados: não há no acervo pessoa nova que passe no critério de apresentação (PE1).",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r1",
-   "poster": "m/D-c016_v1_capa-grid.jpg"
+   "rev": "r2"
   },
   {
    "id": "C2",
    "data": "2026-12-21",
    "hora": "12:00",
    "formato": "Carrossel",
-   "titulo": "Carrossel · 37% querem mais tempo em família em 2027",
+   "titulo": "Carrossel · 37% querem mais tempo com a família (meta para 2026)",
    "capas": [
     {
      "v": "v1",
@@ -102,18 +80,18 @@
     "m/C2_s4.jpg",
     "m/C2_s5.jpg"
    ],
-   "legenda": "Muita gente chega à ceia cansada, com a cabeça na empresa e o celular na mão. A família percebe, mesmo quando ninguém comenta.\n\nEstar bem consigo mesmo é o que permite chegar inteiro para quem está ao redor: quem chega esgotado não consegue oferecer presença. Por isso o descanso, a pausa e a organização da agenda antes do dia 24 também são formas de amor.\n\nQue este Natal tenha menos pressa e mais conversa olho no olho.\n\nFonte do dado: pesquisa Datafolha sobre metas para 2027, publicada pelo BRA1 em 08/12/2026.\n\n#iamtreinamentos #natal #familia #inteligenciaemocional #prosperidade",
-   "nota": "Fonte: Datafolha, 08/12/2026. Citação do Marcos conferida no áudio (DOMINGO).",
+   "legenda": "As festas de fim de ano juntam gerações diferentes na mesma sala: avós, filhos, sobrinhos, amigos de longa data. São poucos dias no calendário, e cada conversa dessas vira lembrança para o ano inteiro.\n\nVale chegar a esses encontros com curiosidade genuína pela história de cada um, perguntar como foi o ano, ouvir as crianças, registrar uma foto sem pressa. São esses momentos simples que a família guarda.\n\nQue o seu Natal seja lembrado pelas histórias contadas à mesa.\n\nFonte do dado da capa: pesquisa Datafolha sobre as metas dos brasileiros para 2026, divulgada pela Folha em 27/12/2025. https://www1.folha.uol.com.br/mercado/2025/12/economizar-e-a-principal-meta-do-brasileiro-para-2026-a-frente-de-passar-tempo-com-familia-diz-datafolha.shtml\n\n#iamtreinamentos #natal #familia #inteligenciaemocional #prosperidade",
+   "nota": "Fonte: pesquisa Datafolha sobre metas para 2026, divulgada pela Folha em 27/12/2025. Citação do Marcos conferida no áudio (DOMINGO).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   },
   {
    "id": "S2",
    "data": "2026-12-22",
    "hora": "12:00",
    "formato": "Estático",
-   "titulo": "Estático · 44% querem economizar dinheiro em 2027",
+   "titulo": "Estático · 44% querem economizar dinheiro (meta para 2026)",
    "capas": [
     {
      "v": "v1",
@@ -121,11 +99,11 @@
      "label": "Arte"
     }
    ],
-   "legenda": "Guardar dinheiro está entre as resoluções mais repetidas a cada virada de ano, segundo pesquisa Datafolha. E quase sempre esbarra no mesmo ponto: o hábito do dia a dia.\n\nA planilha mostra para onde o dinheiro vai. A decisão de mudar o destino dele acontece antes, na forma como cada um lida com impulso, ansiedade e recompensa. Por isso, quem trata a vida financeira só como conta costuma repetir o ano.\n\nProsperidade envolve os 7 pilares da vida, e o emocional sustenta todos eles.\n\nFonte: pesquisa Datafolha sobre metas para 2027, publicada pelo BRA1 em 08/12/2026.\n\n#iamtreinamentos #educacaofinanceira #metas2027 #inteligenciaemocional #prosperidade",
-   "nota": "Fonte: Datafolha, 08/12/2026.",
+   "legenda": "Guardar dinheiro está entre as resoluções mais repetidas a cada virada de ano, segundo pesquisa Datafolha. E quase sempre esbarra no mesmo ponto: o hábito do dia a dia.\n\nA planilha mostra para onde o dinheiro vai. A decisão de mudar o destino dele acontece antes, na forma como cada um lida com impulso, ansiedade e recompensa. Por isso, quem trata a vida financeira só como conta costuma repetir o ano.\n\nProsperidade envolve os 7 pilares da vida, e o emocional sustenta todos eles.\n\nFonte: pesquisa Datafolha sobre as metas dos brasileiros para 2026, divulgada pela Folha em 27/12/2025. https://www1.folha.uol.com.br/mercado/2025/12/economizar-e-a-principal-meta-do-brasileiro-para-2026-a-frente-de-passar-tempo-com-familia-diz-datafolha.shtml\n\n#iamtreinamentos #educacaofinanceira #metas #inteligenciaemocional #prosperidade",
+   "nota": "Fonte: pesquisa Datafolha sobre metas para 2026, divulgada pela Folha em 27/12/2025.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   },
   {
    "id": "C3",
@@ -147,10 +125,10 @@
     "m/C3_s5.jpg"
    ],
    "legenda": "Abrir empresa em 2027 está nos planos de mais da metade dos brasileiros, segundo levantamento da Verisure divulgado em dezembro. Quatro em cada dez preferem começar do zero, e as franquias aparecem logo depois.\n\nA vontade é boa notícia. O risco está em começar com pressa e sem referência. Antes do produto, do ponto e do marketing, vem a forma como o dono lida com pressão, dinheiro e decisão, porque é isso que a empresa vai refletir.\n\nAprender com quem já percorreu o caminho encurta anos de erro caro.\n\nFonte: estudo Verisure sobre empreendedorismo em 2027, publicado pelo Portal Varejo em 07/12/2026.\n\n#iamtreinamentos #empreendedorismo #empresarios #inteligenciaemocional #2027",
-   "nota": "Fonte: Verisure, 07/12/2026. Citação do Marcos conferida no áudio e ajustada para o texto literal.",
+   "nota": "Fonte: Verisure, 07/12/2026. Citação do Marcos conferida no áudio e ajustada para o texto literal. Capa nova: mulher de blazer branco, brincos e relógio, rosto inteiro.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   }
  ]
 }
