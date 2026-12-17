@@ -8,7 +8,7 @@
   "periodo": "Seg 21/12 a Qua 23/12/2026",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "Revisão r2 dos reels de chave R11, R12 e R13 depois do parecer do filtro. R11: legenda na tela com e tem a SUCESSÃO e só que, barra RV18 fixa no alto, legenda do post com a fonte WMcCANN/R7 15/12, áudio perto de -14 LUFS. R12: o corte agora começa antes de não é. R13: olhos abertos nos quadros e na capa, título da capa dentro da barra navy, barra 100% opaca. D04 aprovado, sem alteração. Os episódios da série ainda dependem da câmera do Marcos (CAM_3). Nada foi agendado.",
+  "alerta": "Revisão r2 dos reels de chave R11, R12 e R13 depois do parecer do filtro. R11: legenda na tela com e tem a SUCESSÃO, só que e os dois artigos o antes de emocional, barra RV18 fixa no alto, legenda do post com a fonte WMcCANN/R7 15/12, áudio perto de -14 LUFS. R12: o corte agora começa antes de não é. R13: olhos abertos nos quadros da fala e na capa, título da capa dentro da barra navy, barra 100% opaca. D04 aprovado, sem alteração. Os episódios da série ainda dependem da câmera do Marcos (CAM_3). Nada foi agendado.",
   "secoes": [
    "Reservado (depende dos devocionais D01 a D03)",
    "Pendente (material de câmera)"
@@ -31,17 +31,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/21_R11_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797476992",
+     "src": "m/21_R11_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797480054",
      "label": "Capa"
     }
    ],
-   "video": "m/21_R11.mp4?v=r2-r2-1797476992",
+   "video": "m/21_R11.mp4?v=r2-r2-1797480054",
    "legenda": "Estudo da WMcCANN divulgado pelo R7 em 15/12 ouviu 189 famílias do agro: 86% dos sucessores priorizam a preservação do legado.\n\nNo palco da Imersão Acorde Sua Mente, o Marcos leva a conversa para qualquer empresa: crescer com gente talentosa ao lado é o que devolve tempo ao fundador e garante que o que ele começou continue de pé.\n\nHoje, quem estaria pronto para assumir o seu lugar?",
-   "nota": "r2: tela com e tem a SUCESSÃO e só que, conforme o áudio; barra RV18 fixa no alto durante todo o reel. Fala literal do Marcos na Imersão Acorde Sua Mente (SÁBADO 01, 24:18 a 25:02), conferida em duas transcrições do áudio. Gancho: \"sucessão não significa familiar, sucessão significa quem vai sentar na minha cadeira depois de mim\". Liga com a pesquisa do R7 de 15/12 (sucessão no agro, 189 famílias). Fonte em 1080p (o original desse dia é 1080p, não existe 4K).",
+   "nota": "r2: tela com e tem a SUCESSÃO, só que, e principalmente o emocional e porque o emocional ele, conforme o áudio (104 palavras na tela e no áudio, 0 diferenças); barra RV18 fixa no alto durante todo o reel. Fala literal do Marcos na Imersão Acorde Sua Mente (SÁBADO 01, 24:18 a 25:02), conferida em duas transcrições do áudio. Gancho: \"sucessão não significa familiar, sucessão significa quem vai sentar na minha cadeira depois de mim\". Liga com a pesquisa do R7 de 15/12 (sucessão no agro, 189 famílias). Fonte em 1080p (o original desse dia é 1080p, não existe 4K).",
    "estilo": "N/A",
    "corte": null,
    "rev": "r2",
-   "poster": "m/21_R11_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797476992"
+   "poster": "m/21_R11_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797480054"
   },
   {
    "id": "22_R12",
@@ -92,17 +92,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/23_R13_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797476995",
+     "src": "m/23_R13_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797480055",
      "label": "Capa"
     }
    ],
-   "video": "m/23_R13.mp4?v=r2-r2-1797476995",
+   "video": "m/23_R13.mp4?v=r2-r2-1797480055",
    "legenda": "Dezembro aperta a agenda e enche a mesa da família ao mesmo tempo.\n\nAntes de fechar as metas de 2026, olhe para quem vai estar sentado ao seu lado na ceia. Resultado nenhum compensa chegar ao fim do ano longe de quem você ama.",
-   "nota": "r2: olhos abertos nos quadros e na capa, título da capa dentro da barra navy, barra 100% opaca. Live #20 (gravada em casa). Fala literal: \"Que adianta, cara, que adianta o homem, a mulher ganhar o mundo inteiro e perder o que mais importa.\" Reel curto (cerca de 9 s): as pausas longas da live foram encurtadas. A legenda queimada do vídeo original fica fora do recorte.",
+   "nota": "r2: olhos abertos nos quadros da fala e na capa (região dos olhos trocada por quadros de olhos abertos da mesma fala), título da capa dentro da barra navy, barra 100% opaca. Live #20 (gravada em casa). Fala literal: \"Que adianta, cara, que adianta o homem, a mulher ganhar o mundo inteiro e perder o que mais importa.\" Reel curto (cerca de 9 s): as pausas longas da live foram encurtadas. A legenda queimada do vídeo original fica fora do recorte.",
    "estilo": "N/A",
    "corte": null,
    "rev": "r2",
-   "poster": "m/23_R13_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797476995"
+   "poster": "m/23_R13_v1_capa-reel-1080x1920.jpg?v=r2-r2-1797480055"
   },
   {
    "id": "21_P02",
