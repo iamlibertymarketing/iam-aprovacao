@@ -1,14 +1,14 @@
 {
  "meta": {
   "slug": "liberty-2026-12-18-ajustes",
-  "rev": "r4",
+  "rev": "r5",
   "cachebust": true,
   "conta": "@libertymentoria",
-  "titulo": "Liberty · 4 Peças Ajustadas (19/12 a 01/01)",
-  "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (4 peças ajustadas · 12:00)",
+  "titulo": "Liberty · 2 Peças Ajustadas (Natal e Ano Novo)",
+  "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (2 peças ajustadas · 12:00)",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "r4 com somente as 4 peças ajustadas após aprovação e agendamento de 04_E2 (28/12): 23_C2 (L1 com foto enviada pela Lider de Marcos e Tiago de smoking no tapete vermelho + L6 com foto real da Imersão 205), 25_NAT (100% IDV oficial Liberty escuro #080808 + dourado + manjedoura de Belém + Isaías 9:6), 30_C4 (7 lâminas com fontes aumentadas e bloco de texto elevado para leitura limpa no celular) e 01_ANO (100% IDV oficial Liberty escuro + dourado + destaque 2027 O Ano da Excelência). Nada foi agendado.",
+  "alerta": "r5 com somente as 2 peças restantes: 25_NAT (Natal) e 01_ANO (Ano Novo), refeitas seguindo estritamente a composição e a hierarquia das referências da Lider, na IDV Liberty (preto #080808, dourado metálico, creme e logo oficial). 23_C2 (19/12) e 30_C4 (31/12) foram aprovados pela Lider e saíram deste link. Nada foi agendado.",
   "estilos": {
    "N/A": "Padrão Liberty"
   },
@@ -19,32 +19,6 @@
  "feed": [],
  "items": [
   {
-   "id": "23_C2",
-   "data": "2026-12-19",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel 02 · Sociedade: Antes do sócio, a visão",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/23_C2_v1_01.jpg?v=r4-r4",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/23_C2_s2.jpg?v=r4-r4",
-    "m/23_C2_s3.jpg?v=r4-r4",
-    "m/23_C2_s4.jpg?v=r4-r4",
-    "m/23_C2_s5.jpg?v=r4-r4",
-    "m/23_C2_s6.jpg?v=r4-r4"
-   ],
-   "legenda": "O erro mais comum de quem abre uma sociedade: cada sócio entra com a sua competência. \"Eu sei dar treinamento, você sabe fazer marketing, vamos ser sócios?\" Parece que combina. Foi assim que eu e o Tiago começamos.\n\nNo começo funciona. Mas e quando a empresa crescer? A divisão técnica não acompanha o crescimento. Com o tempo, quem fazia a parte técnica é substituído por um time.\n\nExistem duas palavras que parecem iguais, mas não são: visão e pensamento. Visão é onde a empresa vai chegar, e ela tem que ser igual. Pensamento é o caminho para chegar lá, e ele pode ser diferente.\n\nUm sócio quer vender a empresa daqui a três anos, o outro não quer vender nunca. Isso não é problema de estratégia. É problema de visão.\n\nAntes de assinar o contrato, alinhe três respostas: onde vamos chegar, o que cada um pode fazer e como será a divisão quando a empresa crescer.\n\nSociedade não se constrói sobre competências. Se constrói sobre visão.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n#Liberty #MentoriaDeNegócios #Empresários #Sociedade #Sócios",
-   "nota": "r3: L1 refeita com a foto enviada pela Lider de Marcos e Tiago de smoking no tapete vermelho, 100% colorida e natural (sem filtro monocromático/sépia), pílulas elevadas acima da cabeça sem cortes e degradê escuro suave apenas na base atrás do título. L2 a L5 mantidas com a numeração corrigida 02 / 06 a 05 / 06 (r2). r4: L6 refeita somente na foto, com Marcos Fiel (careca, barba cheia, colete e camisa branca) na Imersão 205 (205 - MEU IMERSÃO / IMG_4158.jpg), mantendo o padrão editorial Liberty e numeração 06 / 06.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r4"
-  },
-  {
    "id": "25_NAT",
    "data": "2026-12-25",
    "hora": "12:00",
@@ -53,42 +27,15 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/25_NAT_v1_25_NAT.jpg?v=r4-r4",
+     "src": "m/25_NAT_v1_25_NAT.jpg?v=r5-r5",
      "label": "Arte Natal"
     }
    ],
    "legenda": "Hoje é dia de pausar a correria da empresa, olhar para a própria mesa e agradecer por quem sustenta cada passo da nossa jornada.\n\nAntes de qualquer meta de faturamento ou plano de expansão, existe a gratidão por quem governa todas as coisas e dá sentido ao que construímos ao longo do ano.\n\nFeliz Natal para você, sua família e todo o seu time.\n\nFaça um excelente dia.",
-   "nota": "r3: 100% adaptado à IDV oficial da Liberty (1080x1440): fundo escuro #080808, logo oficial dourado Liberty no topo central, dourado metálico (#C8A96A/#DFC9A4), tipografia Agatho + off-white/creme quente, estrelas douradas sutis, versículo Isaías 9:6 em português e manjedoura/berço de Belém cinematográfico iluminado com luz quente dourada integrado ao fundo escuro.",
+   "nota": "r5: refeita seguindo estritamente a composição, a proporção e a hierarquia da referência de Natal da Lider. Título enorme e dominante: \"Feliz\" em script dourado metálico sobre \"Natal\" em Agatho creme, ocupando a largura central. Subtexto do versículo em Inter peso médio, 40 px, caixa alta limpa, creme, nas mesmas 3 linhas da referência, legível no celular. Mantidos o kicker \"Desejamos a você um\", a manjedoura de Belém na base e \"Isaías 9:6\". Paleta traduzida para a IDV Liberty: fundo preto #080808, dourado metálico, creme e logo oficial Liberty.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r4"
-  },
-  {
-   "id": "30_C4",
-   "data": "2026-12-31",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel 04 · O ditado diz o olho do dono, não o corpo do dono",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/30_C4_v1_01.jpg?v=r4-r4",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/30_C4_s2.jpg?v=r4-r4",
-    "m/30_C4_s3.jpg?v=r4-r4",
-    "m/30_C4_s4.jpg?v=r4-r4",
-    "m/30_C4_s5.jpg?v=r4-r4",
-    "m/30_C4_s6.jpg?v=r4-r4",
-    "m/30_C4_s7.jpg?v=r4-r4"
-   ],
-   "legenda": "Muitos empresários passam anos dentro da operação achando que dedicação é sinônimo de liderança. Quando cada setor depende da sua presença física para andar, a empresa cresce até o limite das suas horas, não até o limite do mercado.\n\nNa Imersão de Negócios, Marcos Fiel mostra que sair do controle para entrar no governo começa por uma virada prática: trocar microgerenciamento por clareza de indicadores e responsabilidade definida. Quem olha os números de cima enxerga o próximo passo antes da urgência chegar.",
-   "nota": "r3: mantido o padrão visual Liberty já aprovado nas 7 lâminas (1080x1440, #080808, barra dourada, Agatho, marca d'água do leão, fotos inéditas 3J6A0543/0580/0520/0577), com aumento visível do tamanho de todas as fontes (títulos, barras, corpo, quadros CONTROLE vs GOVERNO e lista 1-2-3) e elevação completa dos blocos de texto para margem inferior generosa e leitura confortável no celular.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r4"
+   "rev": "r5"
   },
   {
    "id": "01_ANO",
@@ -99,15 +46,15 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/01_ANO_v1_01_ANO.jpg?v=r4-r4",
+     "src": "m/01_ANO_v1_01_ANO.jpg?v=r5-r5",
      "label": "Arte Ano Novo"
     }
    ],
    "legenda": "2027 começa com um convite simples e exigente: menos improviso, mais visão clara e mais governo.\n\nOs próximos doze meses vão recompensar quem decide com clareza, sustenta princípios firmes na rotina e prepara pessoas para crescer junto com a empresa.\n\nFeliz Ano Novo.\n\nFaça um excelente dia.",
-   "nota": "r3: 100% adaptado à IDV oficial da Liberty (1080x1440): fundo escuro luxuoso #080808 / preto acetinado com reflexos e fogos line-art dourados sutis, logo oficial dourado Liberty no topo central, lettering dourado metálico \"FELIZ Ano Novo\", \"2027\" em Agatho off-white e destaque oficial em barra dourada Liberty \"O ANO DA EXCELÊNCIA\" + frase de visão clara, governo e excelência.",
+   "nota": "r5: refeita seguindo estritamente a composição, a proporção e a hierarquia da referência de Ano Novo da Lider. Título enorme: \"FELIZ\" pequeno junto ao floreio e \"Ano Novo\" em script dourado metálico dominante, em duas linhas como na referência. Abaixo, \"2027\" grande em Agatho creme e a barra dourada Liberty \"O ANO DA EXCELÊNCIA\", mantendo o tema \"2027, o ano da excelência\". Subtexto em Inter peso médio, 40 px, creme, limpo e legível no celular. Paleta Liberty: fundo preto #080808, fogos line-art dourados e logo oficial Liberty.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r4"
+   "rev": "r5"
   }
  ]
 }
