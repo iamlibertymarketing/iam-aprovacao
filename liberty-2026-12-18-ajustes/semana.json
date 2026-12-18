@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "liberty-2026-12-18-ajustes",
-  "rev": "r1",
+  "rev": "r2",
   "cachebust": true,
   "conta": "@libertymentoria",
   "titulo": "Liberty · 5 Peças Ajustadas (19/12 a 01/01)",
@@ -27,22 +27,22 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/23_C2_v1_01.jpg?v=r1-r1",
+     "src": "m/23_C2_v1_01.jpg?v=r2-r2",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/23_C2_s2.jpg?v=r1-r1",
-    "m/23_C2_s3.jpg?v=r1-r1",
-    "m/23_C2_s4.jpg?v=r1-r1",
-    "m/23_C2_s5.jpg?v=r1-r1",
-    "m/23_C2_s6.jpg?v=r1-r1"
+    "m/23_C2_s2.jpg?v=r2-r2",
+    "m/23_C2_s3.jpg?v=r2-r2",
+    "m/23_C2_s4.jpg?v=r2-r2",
+    "m/23_C2_s5.jpg?v=r2-r2",
+    "m/23_C2_s6.jpg?v=r2-r2"
    ],
    "legenda": "O erro mais comum de quem abre uma sociedade: cada sócio entra com a sua competência. \"Eu sei dar treinamento, você sabe fazer marketing, vamos ser sócios?\" Parece que combina. Foi assim que eu e o Tiago começamos.\n\nNo começo funciona. Mas e quando a empresa crescer? A divisão técnica não acompanha o crescimento. Com o tempo, quem fazia a parte técnica é substituído por um time.\n\nExistem duas palavras que parecem iguais, mas não são: visão e pensamento. Visão é onde a empresa vai chegar, e ela tem que ser igual. Pensamento é o caminho para chegar lá, e ele pode ser diferente.\n\nUm sócio quer vender a empresa daqui a três anos, o outro não quer vender nunca. Isso não é problema de estratégia. É problema de visão.\n\nAntes de assinar o contrato, alinhe três respostas: onde vamos chegar, o que cada um pode fazer e como será a divisão quando a empresa crescer.\n\nSociedade não se constrói sobre competências. Se constrói sobre visão.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n#Liberty #MentoriaDeNegócios #Empresários #Sociedade #Sócios",
-   "nota": "Ajustado conforme pedido da Lider: removida a antiga L3 (\"10 mil -> 200 mil / divisão técnica\"), deixando 6 lâminas totalmente coesas; na lâmina final (L6), substituída a foto da Gislaine por foto forte e nítida de Marcos Fiel e Tiago Fiel juntos no palco da Liberty (IMG_4718.jpg), mantendo 100% a identidade visual e tipografia Agatho do carrossel.",
+   "nota": "Ajustado conforme pedido da Lider: removida a antiga L3 (\"10 mil -> 200 mil / divisão técnica\"), deixando 6 lâminas totalmente coesas; na lâmina final (L6), substituída a foto da Gislaine por foto forte e nítida de Marcos Fiel e Tiago Fiel juntos no palco da Liberty (IMG_4718.jpg), mantendo 100% a identidade visual e tipografia Agatho do carrossel. r2: numeração das lâminas 2 a 5 corrigida para 02 / 06, 03 / 06, 04 / 06 e 05 / 06, com os mesmos dígitos, fonte, cor e posição originais; o restante de cada lâmina ficou idêntico ao pixel.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r1"
+   "rev": "r2"
   },
   {
    "id": "25_NAT",
@@ -53,7 +53,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/25_NAT_v1_25_NAT.jpg?v=r1-r1",
+     "src": "m/25_NAT_v1_25_NAT.jpg?v=r2-r1",
      "label": "Arte Natal"
     }
    ],
@@ -72,7 +72,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/04_E2_v1_04_E2.jpg?v=r1-r1",
+     "src": "m/04_E2_v1_04_E2.jpg?v=r2-r1",
      "label": "Arte Estático"
     }
    ],
@@ -91,17 +91,17 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/30_C4_v1_01.jpg?v=r1-r1",
+     "src": "m/30_C4_v1_01.jpg?v=r2-r1",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/30_C4_s2.jpg?v=r1-r1",
-    "m/30_C4_s3.jpg?v=r1-r1",
-    "m/30_C4_s4.jpg?v=r1-r1",
-    "m/30_C4_s5.jpg?v=r1-r1",
-    "m/30_C4_s6.jpg?v=r1-r1",
-    "m/30_C4_s7.jpg?v=r1-r1"
+    "m/30_C4_s2.jpg?v=r2-r1",
+    "m/30_C4_s3.jpg?v=r2-r1",
+    "m/30_C4_s4.jpg?v=r2-r1",
+    "m/30_C4_s5.jpg?v=r2-r1",
+    "m/30_C4_s6.jpg?v=r2-r1",
+    "m/30_C4_s7.jpg?v=r2-r1"
    ],
    "legenda": "Muitos empresários passam anos dentro da operação achando que dedicação é sinônimo de liderança. Quando cada setor depende da sua presença física para andar, a empresa cresce até o limite das suas horas, não até o limite do mercado.\n\nNa Imersão de Negócios, Marcos Fiel mostra que sair do controle para entrar no governo começa por uma virada prática: trocar microgerenciamento por clareza de indicadores e responsabilidade definida. Quem olha os números de cima enxerga o próximo passo antes da urgência chegar.",
    "nota": "Refeito do zero (7 lâminas em 1080x1440) seguindo exatamente o sistema visual dos carrosséis aprovados da Liberty (23_C2 e 27_C3): fundo #080808, barra preta + barra dourada metálica gradiente (#A29372/#DFC9A4/#A99675), tipografia Agatho/AgathoCAPS, marca d'água do leão alado, comparação CONTROLE vs GOVERNO, lista numerada 1-2-3 e logo LIBERTY no canto inferior direito. Fotos reais inéditas do acervo Liberty (Imersão de Negócios, 3J6A0543/0580/0520/0577).",
@@ -118,7 +118,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/01_ANO_v1_01_ANO.jpg?v=r1-r1",
+     "src": "m/01_ANO_v1_01_ANO.jpg?v=r2-r1",
      "label": "Arte Ano Novo"
     }
    ],
