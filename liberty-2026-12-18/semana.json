@@ -1,14 +1,14 @@
 {
  "meta": {
   "slug": "liberty-2026-12-18",
-  "rev": "r2",
+  "rev": "r3",
   "cachebust": true,
   "conta": "@libertymentoria",
-  "titulo": "Liberty · 18/12 a 07/01 (21 dias + Natal e Ano Novo)",
-  "periodo": "Sex 18/12/2026 a Qui 07/01/2027 (21 posts · 1/dia às 12:00)",
+  "titulo": "Liberty · 18/12 a 04/01 (18 dias + Natal e Ano Novo)",
+  "periodo": "Sex 18/12/2026 a Seg 04/01/2027 (18 posts · 1/dia às 12:00)",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "Pacote completo de 21 dias (18/12 a 07/01, 1 post/dia às 12:00, sem collab): 8 Reels prontos da Imersão + 5 Reels prontos da série Chaves (todos com player funcional) + 3 Carrosséis prontos do Mac + 1 Carrossel Majesta 1080x1440 + 2 Estáticos Majesta + peças autorais de Natal (25/12) e Ano Novo (01/01). Carrosséis espaçados em 19/12, 23/12, 27/12 e 30/12 (nunca juntos ou em dias vizinhos). Pontos de atenção G8/G5/CP5/PE2 sinalizados nas notas de cada peça pronta. Nada foi agendado.",
+  "alerta": "Pacote r3 de 18 dias (18/12 a 04/01, 1 post/dia às 12:00, sem collab), depois da auditoria do feed @libertymentoria. Removidos por já terem sido publicados: 18_R1 Formar gente (18/11/2026), 19_C1 Capital parado não é lucro (13/12/2026) e 03_K3 Chaves Os olhos em Jesus (capa \"Quando que o MEDO invade o coração?\"). O Reel de 19/11 \"Não faz sentido você ter uma empresa, apenas pelo dinheiro!\" não corresponde a nenhum corte pronto da Imersão; 26_R5 ficou, por ser outro corte (tema próximo, fala e enquadramento diferentes). Carrosséis espaçados em 19/12, 26/12 e 31/12 (nunca juntos ou em dias vizinhos). Natal fixo em 25/12 e Ano Novo fixo em 01/01. Nada foi agendado.",
   "estilos": {
    "N/A": "Padrão Liberty (Majesta / Prontos da Lider)"
   },
@@ -19,52 +19,52 @@
  "feed": [],
  "items": [
   {
-   "id": "18_R1",
+   "id": "21_R2",
    "data": "2026-12-18",
    "hora": "12:00",
    "formato": "Reel",
-   "titulo": "Reel da Imersão 01 · Formar gente (Sabe por que você não tem tempo?)",
+   "titulo": "Reel da Imersão 02 · Visão ou líder (O funcionário não troca de empresa)",
    "capas": [
     {
      "v": "v1",
-     "src": "m/18_R1_v1_18_R1.jpg?v=r2-r2-1797551298",
+     "src": "m/21_R2_v1_21_R2.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/18_R1.mp4?v=r2-r2-1797551298",
-   "legenda": "Sabe por que você não tem tempo? Porque o empresário que está atolado dentro da empresa entendeu errado o próprio papel.\n\nNão é sobre crescer negócios. É sobre formar gente. Quando você forma gente, os negócios crescem, e você pode crescer tranquilo, porque vai ter quem toque esses negócios.\n\nO capital mais valioso de todos é gente. Quando a oportunidade aparecer, você vai ter gente.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Liderança #Gestão",
-   "nota": "Vídeo pronto da Lider (01 - r1-formar-gente.mp4, master 1080x1920, 45,4 s, MD5 005dcb836e655e5dec4a244e927f99a4, -11,5 LUFS), mantido sem reedição. Capa atualizada em t=15,0 s (Marcos de braços abertos, olhos abertos e frase fechada \"os negócios crescem.\", corrigindo a legenda cortada da r2). ATENÇÃO G5/CP5 (material pronto da Lider): legenda original traz \"Não é sobre crescer negócios. É sobre formar gente.\" (fórmula G5), repete a fala do vídeo (CP5) e contém 5 hashtags — mantida na íntegra para decisão da Lider. [r2: Capa em t=16,5 s (1080x1920, Marcos de braços abertos, olhos abertos, ZERO legenda queimada na faixa inferior).]",
+   "video": "m/21_R2.mp4?v=r3-r3-1797551298",
+   "legenda": "O funcionário não troca de empresa. Ele troca de visão ou de líder.\n\nSe a visão é forte, ninguém vende essa visão por 300 reais a mais. E o empresário que não sabe onde a própria empresa vai chegar não consegue apresentar essa visão ao seu time.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Liderança #Visão",
+   "nota": "Vídeo pronto da Lider (02 - r2-visao-ou-lider.mp4, master 1080x1920, 40,0 s), sem reedição. Capa em t=3,2 s com frase completa \"ele troca de visão\" complementando o título. Legenda exata de Legendas - Reels.md (contém 5 hashtags originais). [r2: Capa em t=36,3 s (Marcos de pé, olhos abertos, ZERO legenda queimada, zero UI Aa).]",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/18_R1_v1_18_R1.jpg?v=r2-r2-1797551298"
+   "rev": "r3",
+   "poster": "m/21_R2_v1_21_R2.jpg?v=r3-r3-1797551298"
   },
   {
-   "id": "19_C1",
+   "id": "23_C2",
    "data": "2026-12-19",
    "hora": "12:00",
    "formato": "Carrossel",
-   "titulo": "Carrossel 01 · Capital parado não é lucro (Tiago Fiel)",
+   "titulo": "Carrossel 02 · Sociedade: Antes do sócio, a visão",
    "capas": [
     {
      "v": "v1",
-     "src": "m/19_C1_v1_01.jpg?v=r2-r2",
+     "src": "m/23_C2_v1_01.jpg?v=r3-r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/19_C1_s2.jpg?v=r2-r2",
-    "m/19_C1_s3.jpg?v=r2-r2",
-    "m/19_C1_s4.jpg?v=r2-r2",
-    "m/19_C1_s5.jpg?v=r2-r2",
-    "m/19_C1_s6.jpg?v=r2-r2",
-    "m/19_C1_s7.jpg?v=r2-r2"
+    "m/23_C2_s2.jpg?v=r3-r3",
+    "m/23_C2_s3.jpg?v=r3-r3",
+    "m/23_C2_s4.jpg?v=r3-r3",
+    "m/23_C2_s5.jpg?v=r3-r3",
+    "m/23_C2_s6.jpg?v=r3-r3",
+    "m/23_C2_s7.jpg?v=r3-r3"
    ],
-   "legenda": "Imagine comigo: eu compro uma casa por 600 mil e só aceito vender por 1 milhão. Levo 36 meses para vender. Lucro de 400 mil. Ótimo negócio?\n\nAgora imagine que eu aceito vender por 900 mil e vendo em 4 meses. Perco 100 mil na venda. Parece loucura, até você fazer a conta: em 36 meses, o mesmo capital gira nove vezes.\n\nNão é a casa. É o capital parado. Gestão está ligada a indicador e a tempo, e dinheiro parado também custa.\n\nNa sua empresa, o que está parado? Estoque, contas a receber, projeto na gaveta. Lucro não é só margem. Lucro também é velocidade.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n(Conta simplificada, sem custos e impostos.)\n\n#Liberty #MentoriaDeNegócios #Empresários #Gestão #CapitalDeGiro",
-   "nota": "Carrossel pronto da Lider (Documents/LIBERTY/Carrosséis - semana 07-12, 7 lâminas). ATENÇÃO G8/G5/CP5 (peça pronta): arquivos originais em 1080x1350 (4:5, abaixo do padrão 1080x1440); lâmina 6 e legenda trazem \"Não é a casa. É o capital parado.\" (G5); lâmina 7 e legenda contêm CTA \"Siga @libertymentoria...\" (CP5). Mantido intacto para decisão da Lider. Próximo carrossel apenas em 23/12 (4 dias depois).",
+   "legenda": "O erro mais comum de quem abre uma sociedade: cada sócio entra com a sua competência. \"Eu sei dar treinamento, você sabe fazer marketing, vamos ser sócios?\" Parece que combina. Foi assim que eu e o Tiago começamos.\n\nNo começo funciona. Mas e quando a empresa crescer? A divisão técnica não acompanha o crescimento. Com o tempo, quem fazia a parte técnica é substituído por um time.\n\nExistem duas palavras que parecem iguais, mas não são: visão e pensamento. Visão é onde a empresa vai chegar, e ela tem que ser igual. Pensamento é o caminho para chegar lá, e ele pode ser diferente.\n\nUm sócio quer vender a empresa daqui a três anos, o outro não quer vender nunca. Isso não é problema de estratégia. É problema de visão.\n\nAntes de assinar o contrato, alinhe três respostas: onde vamos chegar, o que cada um pode fazer e como será a divisão quando a empresa crescer.\n\nSociedade não se constrói sobre competências. Se constrói sobre visão.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n#Liberty #MentoriaDeNegócios #Empresários #Sociedade #Sócios",
+   "nota": "Carrossel pronto da Lider (Documents/LIBERTY/Carrosséis - semana 07-12, 7 lâminas). ATENÇÃO G8/G5/CP5 (peça pronta): arquivos originais em 1080x1350 (4:5); lâmina 5 e legenda trazem \"Isso não é problema de estratégia. É problema de visão.\" (G5); lâmina 7 e legenda contêm CTA \"Siga @libertymentoria...\" (CP5). Mantido intacto para decisão da Lider. Espaçado 4 dias após C1 e 4 dias antes de C3.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
   },
   {
    "id": "20_K1",
@@ -75,97 +75,49 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/20_K1_v1_t_071.jpg?v=r2-r2-1797551298",
+     "src": "m/20_K1_v1_t_071.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/20_K1.mp4?v=r2-r2-1797551298",
+   "video": "m/20_K1.mp4?v=r3-r3-1797551298",
    "legenda": "O servo olhou e falou: \"não tem chuva… mas tem uma nuvem pequena.\"\n\nPra quem só olha com o cérebro, com o número, com a lógica, aquilo não significa nada. Mas pra quem tem uma visão do reino, uma pequena nuvem muda toda a história.\n\nPresta atenção: talvez a chuva ainda não chegou na tua casa, na tua empresa, na tua vida. Mas se você já está vendo a pequena nuvem, pode avisar todo mundo.\n\nA chuva vai chegar. ☁️\n\n#Liberty #VisãoDoReino #Fé #1Reis18 #2027",
    "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - A pequena nuvem (curto).mp4, master 1080x1920, 83,7 s), sem reedição. Capa limpa selecionada no frame tipográfico t=71,2 s (nuvem sobre preto, sem rosto cortado). Legenda exata de Legendas - Chaves.md (contém emoji e 5 hashtags originais da Lider).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/20_K1_v1_t_071.jpg?v=r2-r2-1797551298"
-  },
-  {
-   "id": "21_R2",
-   "data": "2026-12-21",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Reel da Imersão 02 · Visão ou líder (O funcionário não troca de empresa)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/21_R2_v1_21_R2.jpg?v=r2-r2-1797551298",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/21_R2.mp4?v=r2-r2-1797551298",
-   "legenda": "O funcionário não troca de empresa. Ele troca de visão ou de líder.\n\nSe a visão é forte, ninguém vende essa visão por 300 reais a mais. E o empresário que não sabe onde a própria empresa vai chegar não consegue apresentar essa visão ao seu time.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Liderança #Visão",
-   "nota": "Vídeo pronto da Lider (02 - r2-visao-ou-lider.mp4, master 1080x1920, 40,0 s), sem reedição. Capa em t=3,2 s com frase completa \"ele troca de visão\" complementando o título. Legenda exata de Legendas - Reels.md (contém 5 hashtags originais). [r2: Capa em t=36,3 s (Marcos de pé, olhos abertos, ZERO legenda queimada, zero UI Aa).]",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2",
-   "poster": "m/21_R2_v1_21_R2.jpg?v=r2-r2-1797551298"
+   "rev": "r3",
+   "poster": "m/20_K1_v1_t_071.jpg?v=r3-r3-1797551298"
   },
   {
    "id": "22_R3",
-   "data": "2026-12-22",
+   "data": "2026-12-21",
    "hora": "12:00",
    "formato": "Reel",
    "titulo": "Reel da Imersão 03 · Controle ou governo (Você não precisa de controle)",
    "capas": [
     {
      "v": "v1",
-     "src": "m/22_R3_v1_22_R3.jpg?v=r2-r2-1797551298",
+     "src": "m/22_R3_v1_22_R3.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/22_R3.mp4?v=r2-r2-1797551298",
+   "video": "m/22_R3.mp4?v=r3-r3-1797551298",
    "legenda": "Você não precisa de controle. Você precisa de governo.\n\nQuem quer controlar tudo sofre e se perde no tempo e no dinheiro. Quem governa monta um painel de indicadores e decide a partir dele. Quem tem tempo é quem governa.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Gestão #Governo",
    "nota": "Vídeo pronto da Lider (03 - r3-controle-governo.mp4, master 1080x1920, 34,6 s), sem reedição. Capa limpa em t=15,6 s com Marcos nítido e palavra fechada \"governe.\". Legenda exata de Legendas - Reels.md (contém 5 hashtags originais). [r2: Capa em t=3,5 s (Marcos falando para a turma, ZERO legenda queimada).]",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/22_R3_v1_22_R3.jpg?v=r2-r2-1797551298"
-  },
-  {
-   "id": "23_C2",
-   "data": "2026-12-23",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel 02 · Sociedade: Antes do sócio, a visão",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/23_C2_v1_01.jpg?v=r2-r2",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/23_C2_s2.jpg?v=r2-r2",
-    "m/23_C2_s3.jpg?v=r2-r2",
-    "m/23_C2_s4.jpg?v=r2-r2",
-    "m/23_C2_s5.jpg?v=r2-r2",
-    "m/23_C2_s6.jpg?v=r2-r2",
-    "m/23_C2_s7.jpg?v=r2-r2"
-   ],
-   "legenda": "O erro mais comum de quem abre uma sociedade: cada sócio entra com a sua competência. \"Eu sei dar treinamento, você sabe fazer marketing, vamos ser sócios?\" Parece que combina. Foi assim que eu e o Tiago começamos.\n\nNo começo funciona. Mas e quando a empresa crescer? A divisão técnica não acompanha o crescimento. Com o tempo, quem fazia a parte técnica é substituído por um time.\n\nExistem duas palavras que parecem iguais, mas não são: visão e pensamento. Visão é onde a empresa vai chegar, e ela tem que ser igual. Pensamento é o caminho para chegar lá, e ele pode ser diferente.\n\nUm sócio quer vender a empresa daqui a três anos, o outro não quer vender nunca. Isso não é problema de estratégia. É problema de visão.\n\nAntes de assinar o contrato, alinhe três respostas: onde vamos chegar, o que cada um pode fazer e como será a divisão quando a empresa crescer.\n\nSociedade não se constrói sobre competências. Se constrói sobre visão.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n#Liberty #MentoriaDeNegócios #Empresários #Sociedade #Sócios",
-   "nota": "Carrossel pronto da Lider (Documents/LIBERTY/Carrosséis - semana 07-12, 7 lâminas). ATENÇÃO G8/G5/CP5 (peça pronta): arquivos originais em 1080x1350 (4:5); lâmina 5 e legenda trazem \"Isso não é problema de estratégia. É problema de visão.\" (G5); lâmina 7 e legenda contêm CTA \"Siga @libertymentoria...\" (CP5). Mantido intacto para decisão da Lider. Espaçado 4 dias após C1 e 4 dias antes de C3.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2"
+   "rev": "r3",
+   "poster": "m/22_R3_v1_22_R3.jpg?v=r3-r3-1797551298"
   },
   {
    "id": "24_E1",
-   "data": "2026-12-24",
+   "data": "2026-12-22",
    "hora": "12:00",
    "formato": "Estático",
    "titulo": "Estático · Aumentar o faturamento nem sempre é a solução",
    "capas": [
     {
      "v": "v1",
-     "src": "m/24_E1_v1_E2_estatico.jpg?v=r2-r2",
+     "src": "m/24_E1_v1_E2_estatico.jpg?v=r3-r3",
      "label": "Arte"
     }
    ],
@@ -173,7 +125,49 @@
    "nota": "1080x1440 (G8). Peça já aprovada no parecer r2 do Filtro Final. Composição Majesta (Agatho ouro degradê + rei de xadrez dourado 3D + logo Liberty dourado oficial). Fala real transcrita do Marcos Fiel na Imersão de Negócios 09. Zero G5, zero CTA (CP5).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
+  },
+  {
+   "id": "26_R5",
+   "data": "2026-12-23",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão 05 · Propósito (Negócio só pelo dinheiro é muito pouco)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/26_R5_v1_t_020.jpg?v=r3-r3-1797551298",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/26_R5.mp4?v=r3-r3-1797551298",
+   "legenda": "Ter um negócio só pelo dinheiro é muito pouco.\n\nQuando você tem um propósito e usa o seu negócio para levá-lo adiante, a transformação acontece na sua vida, na vida de quem está ao seu redor e na vida de milhares de pessoas alcançadas por meio de você.\n\nIndependente do seu produto ou serviço, existe uma missão na sua empresa.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Propósito",
+   "nota": "Vídeo pronto da Lider (05 - r5-proposito.mp4, master 1080x1920, 46,0 s), sem reedição. Capa limpa em t=20,7 s com ZERO legenda queimada na faixa inferior e olhos abertos. Legenda exata de Legendas - Reels.md (contém 4 hashtags originais).",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/26_R5_v1_t_020.jpg?v=r3-r3-1797551298"
+  },
+  {
+   "id": "02_K2",
+   "data": "2026-12-24",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Chaves 02 · Bênção não é fantasma (parte 1)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/02_K2_v1_02_K2.jpg?v=r3-r3-1797551298",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/02_K2.mp4?v=r3-r3-1797551298",
+   "legenda": "É doideira, gente. As pessoas pedem milagre, milagre, milagre… e quando o milagre aparece, acham que é fantasma.\n\nA mesma boca que pede é a boca que fala \"será que é isso mesmo?\". Porque a gente não está acostumado com o que é bom.\n\nVou deixar uma palavra pra você: não se assuste. Não ache que bênção é fantasma.\n\nQuem entendeu? 🙌\n\n#Liberty #Milagre #Bênção #Fé #NãoSeAssuste",
+   "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - Bênção não é fantasma (parte 1).mp4, master 1080x1920, 52,3 s), sem reedição. Parte 1 do par exibido em 02–03/01. Capa em t=34,0 s com Marcos expressivo e destaque dourado \"a bênção\". Legenda exata de Legendas - Chaves.md (contém pergunta final e 5 hashtags originais). [r2: Capa em t=8,5 s (Marcos com rosto 100% livre, olhos abertos, título completo \"Não ache que bênção é fantasma\", ZERO legenda no meio).]",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/02_K2_v1_02_K2.jpg?v=r3-r3-1797551298"
   },
   {
    "id": "25_NAT",
@@ -184,7 +178,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/25_NAT_v1_25_NAT.jpg?v=r2-r2",
+     "src": "m/25_NAT_v1_25_NAT.jpg?v=r3-r3",
      "label": "Arte"
     }
    ],
@@ -192,76 +186,74 @@
    "nota": "1080x1440 (G8). Peça autoral de Natal criada na IDV Majesta Liberty (preto obsidiana, Agatho ouro degradê, LuxeUno, estrela/cruz minimalista de luz dourada, logo Liberty dourado oficial). [r2: texto da arte ajustado para \"Que este Natal renove a fé...\" coerente com publicação às 12:00 de 25/12; 1ª frase da legenda variada para não repetir a arte (CP5).] Zero G5, zero travessão, zero CTA.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
-  },
-  {
-   "id": "26_R5",
-   "data": "2026-12-26",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Reel da Imersão 05 · Propósito (Negócio só pelo dinheiro é muito pouco)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/26_R5_v1_t_020.jpg?v=r2-r2-1797551298",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/26_R5.mp4?v=r2-r2-1797551298",
-   "legenda": "Ter um negócio só pelo dinheiro é muito pouco.\n\nQuando você tem um propósito e usa o seu negócio para levá-lo adiante, a transformação acontece na sua vida, na vida de quem está ao seu redor e na vida de milhares de pessoas alcançadas por meio de você.\n\nIndependente do seu produto ou serviço, existe uma missão na sua empresa.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Propósito",
-   "nota": "Vídeo pronto da Lider (05 - r5-proposito.mp4, master 1080x1920, 46,0 s), sem reedição. Capa limpa em t=20,7 s com ZERO legenda queimada na faixa inferior e olhos abertos. Legenda exata de Legendas - Reels.md (contém 4 hashtags originais).",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2",
-   "poster": "m/26_R5_v1_t_020.jpg?v=r2-r2-1797551298"
+   "rev": "r3"
   },
   {
    "id": "27_C3",
-   "data": "2026-12-27",
+   "data": "2026-12-26",
    "hora": "12:00",
    "formato": "Carrossel",
    "titulo": "Carrossel 03 · Controla ou governa?",
    "capas": [
     {
      "v": "v1",
-     "src": "m/27_C3_v1_01.jpg?v=r2-r2",
+     "src": "m/27_C3_v1_01.jpg?v=r3-r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/27_C3_s2.jpg?v=r2-r2",
-    "m/27_C3_s3.jpg?v=r2-r2",
-    "m/27_C3_s4.jpg?v=r2-r2",
-    "m/27_C3_s5.jpg?v=r2-r2",
-    "m/27_C3_s6.jpg?v=r2-r2",
-    "m/27_C3_s7.jpg?v=r2-r2"
+    "m/27_C3_s2.jpg?v=r3-r3",
+    "m/27_C3_s3.jpg?v=r3-r3",
+    "m/27_C3_s4.jpg?v=r3-r3",
+    "m/27_C3_s5.jpg?v=r3-r3",
+    "m/27_C3_s6.jpg?v=r3-r3",
+    "m/27_C3_s7.jpg?v=r3-r3"
    ],
    "legenda": "Controle é: \"eu não confio em ninguém, então eu tenho que conferir tudo.\" Quem controla demais não tem tempo de governar.\n\nQuem governa ajusta o primeiro, ajusta o segundo, e as coisas vão se acertando. Aí volta para a visão.\n\nIndicador é o painel do carro. Tem empresário que só lembra dele quando a gasolina já acabou. Aí não é hora de construir indicador, é hora de fazer caixa. Indicador se olha antes.\n\nE antes de buscar mais venda, olhe para dentro. De que adianta faturar mais se tem um furo no caixa? E se só com o ajuste de processo a margem já ficar melhor?\n\nO que o empresário faz? Controla ou governa? Governa.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n#Liberty #MentoriaDeNegócios #Empresários #Governo #Indicadores",
    "nota": "Carrossel pronto da Lider (Documents/LIBERTY/Carrosséis - semana 07-12, 7 lâminas). ATENÇÃO G8/CP5 (peça pronta): arquivos originais em 1080x1350 (4:5); lâmina 7 e legenda contêm CTA \"Siga @libertymentoria...\" (CP5). Mantido intacto para decisão da Lider. Espaçado 4 dias após C2 e 3 dias antes de C4.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
   },
   {
    "id": "28_R6",
-   "data": "2026-12-28",
+   "data": "2026-12-27",
    "hora": "12:00",
    "formato": "Reel",
    "titulo": "Reel da Imersão 06 · O cliente certo vem até você (Tiago Fiel)",
    "capas": [
     {
      "v": "v1",
-     "src": "m/28_R6_v1_R6_055.jpg?v=r2-r2-1797551298",
+     "src": "m/28_R6_v1_R6_055.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/28_R6.mp4?v=r2-r2-1797551298",
+   "video": "m/28_R6.mp4?v=r3-r3-1797551298",
    "legenda": "Quando o seu posicionamento de marca é claro, você não precisa empurrar produto. As pessoas certas vêm até você.\n\nHá quatro anos e meio, investimos 60 mil reais em um mentor para aplicar uma ferramenta de posicionamento. Até hoje ela orienta o nosso marketing e atrai pessoas alinhadas com a nossa cultura.\n\nPosicionamento não é estética. É estratégia de atração.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Posicionamento #Marca",
    "nota": "Vídeo pronto da Lider (06 - r6-sessenta-mil.mp4, master 1080x1920, 53,7 s), sem reedição. Capa em t=45,6 s com Tiago centralizado e palavra fechada \"resultados.\". ATENÇÃO G5 (legenda pronta): traz \"Posicionamento não é estética. É estratégia de atração.\" e 5 hashtags — sinalizado para decisão da Lider. [r2: Capa em t=5,5 s (Tiago centralizado, olhos abertos, frase 100% completa \"as pessoas vêm até você.\"; varredura 5 fps confirmou legenda contínua em 100% dos frames de palco).]",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/28_R6_v1_R6_055.jpg?v=r2-r2-1797551298"
+   "rev": "r3",
+   "poster": "m/28_R6_v1_R6_055.jpg?v=r3-r3-1797551298"
+  },
+  {
+   "id": "04_E2",
+   "data": "2026-12-28",
+   "hora": "12:00",
+   "formato": "Estático",
+   "titulo": "Estático · O empresário que governa a mente toma decisão",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/04_E2_v1_E1_estatico.jpg?v=r3-r3",
+     "label": "Arte"
+    }
+   ],
+   "legenda": "Adiar uma conversa difícil custa mais caro do que enfrentá-la hoje. Empresas travam raramente por falta de conhecimento técnico; na maioria das vezes, travam por decisões que o dono sabe que precisa tomar e continua empurrando para o mês seguinte.\n\nClareza emocional precede clareza estratégica. Quando o empresário firma a própria mente, a empresa inteira ganha direção.",
+   "nota": "1080x1440 (G8). Estático Majesta Liberty com Marcos Fiel e cartão de vidro escuro + logo Liberty dourado oficial. Fala real transcrita do Marcos Fiel na Imersão de Negócios 09 (D2 manhã, 22/09/2026, [00:00], transcrição \"Imersão de Negócios 09 — D2 manhã.md\", linha 21). Zero G5, zero CTA (CP5). (Nota PE2: confirmar com a Lider se deseja manter o take de palco do Marcos.)",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3"
   },
   {
    "id": "29_R7",
@@ -272,65 +264,65 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/29_R7_v1_R7_035.jpg?v=r2-r2-1797551298",
+     "src": "m/29_R7_v1_R7_035.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/29_R7.mp4?v=r2-r2-1797551298",
+   "video": "m/29_R7.mp4?v=r3-r3-1797551298",
    "legenda": "Não existe separação entre negócio e propósito, entre números e pessoas, entre lógica e criação.\n\nQuem cuida bem de pessoas também precisa medir o impacto que gera. Quem domina os números também precisa de pessoas. Quando as duas coisas caminham juntas, os resultados se tornam extraordinários, no negócio e no time.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Propósito #Gestão",
    "nota": "Vídeo pronto da Lider (07 - r7-negocio-proposito.mp4, master 1080x1920, 47,6 s), sem reedição. Capa em t=11,9 s com Tiago de braços abertos e olhos abertos. Legenda exata de Legendas - Reels.md (contém 5 hashtags originais). [r2: Capa em t=3,5 s (Tiago no palco, olhos abertos, frase fechada \"negócio e propósito.\" alinhada ao título; varredura 5 fps confirmou legenda contínua em 100% dos frames de palco).]",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/29_R7_v1_R7_035.jpg?v=r2-r2-1797551298"
+   "rev": "r3",
+   "poster": "m/29_R7_v1_R7_035.jpg?v=r3-r3-1797551298"
+  },
+  {
+   "id": "06_K4",
+   "data": "2026-12-30",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Chaves 04 · O verbo se fez carne (parte 1)",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/06_K4_v1_06_K4.jpg?v=r3-r3-1797551298",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/06_K4.mp4?v=r3-r3-1797551298",
+   "legenda": "Número 3: largura, profundidade e comprimento. Ele traz muito sentido para tudo que é criado.\n\nE o verbo se fez carne. O poder da palavra trouxe à existência aquilo que não existia.\n\nJá parou pra pensar por que xícara chama xícara? Se ela chamasse astrombórico, ia ser esquisito. Por quê? Porque não é dito. Mas conforme você vai falando, falando… vira normal na tua mente.\n\nCuidado com o que você fala. ☕\n\n#Liberty #OVerboSeFezCarne #PoderDaPalavra #Fé #2027",
+   "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - O verbo se fez carne (parte 1).mp4, master 1080x1920, 87,0 s), sem reedição. Parte 1 do par exibido em 06–07/01. Capa em t=56,6 s (Marcos com a xícara, conectando com a metáfora do vídeo). Legenda exata de Legendas - Chaves.md (contém emoji e 5 hashtags originais). [r2: Capa em t=43,0 s (Marcos em close, olhos abertos, rosto 100% livre sem xícara, ZERO legenda).]",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/06_K4_v1_06_K4.jpg?v=r3-r3-1797551298"
   },
   {
    "id": "30_C4",
-   "data": "2026-12-30",
+   "data": "2026-12-31",
    "hora": "12:00",
    "formato": "Carrossel",
    "titulo": "Carrossel 04 · O ditado diz o olho do dono, não o corpo do dono",
    "capas": [
     {
      "v": "v1",
-     "src": "m/30_C4_v1_C1_s01.jpg?v=r2-r2",
+     "src": "m/30_C4_v1_C1_s01.jpg?v=r3-r3",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/30_C4_s2.jpg?v=r2-r2",
-    "m/30_C4_s3.jpg?v=r2-r2",
-    "m/30_C4_s4.jpg?v=r2-r2",
-    "m/30_C4_s5.jpg?v=r2-r2",
-    "m/30_C4_s6.jpg?v=r2-r2",
-    "m/30_C4_s7.jpg?v=r2-r2"
+    "m/30_C4_s2.jpg?v=r3-r3",
+    "m/30_C4_s3.jpg?v=r3-r3",
+    "m/30_C4_s4.jpg?v=r3-r3",
+    "m/30_C4_s5.jpg?v=r3-r3",
+    "m/30_C4_s6.jpg?v=r3-r3",
+    "m/30_C4_s7.jpg?v=r3-r3"
    ],
    "legenda": "Muitos empresários passam anos dentro da operação achando que dedicação é sinônimo de liderança. Quando cada setor depende da sua presença física para andar, a empresa cresce até o limite das suas horas, não até o limite do mercado.\n\nNa Imersão de Negócios, Marcos Fiel mostra que sair do controle para entrar no governo começa por uma virada prática: trocar microgerenciamento por clareza de indicadores e responsabilidade definida. Quem olha os números de cima enxerga o próximo passo antes da urgência chegar.",
    "nota": "7 lâminas 1080x1440 (G8), padrão Majesta Liberty. Fala real transcrita do Marcos Fiel na Imersão de Negócios 09. ATENÇÃO PE2 (corrigindo nota da r2): a foto da capa (CONFRONTO60_DIA2__IMG_6283.jpg) NÃO é inédita — já foi publicada no @marcosfiel em 06/12/2026 (p10/M0); manter apenas se a Lider aprovar uso entre contas. Zero G5, zero CTA (CP5). Espaçado 3 dias após C3.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
-  },
-  {
-   "id": "31_R8",
-   "data": "2026-12-31",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Reel da Imersão 08 · Ou você cresce, ou você morre (Tiago Fiel)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/31_R8_v1_t_040.jpg?v=r2-r2-1797551298",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/31_R8.mp4?v=r2-r2-1797551298",
-   "legenda": "Não existe estagnação. Ou a empresa está crescendo, ou está morrendo.\n\nCrescimento exige pressão: pressão na rotina, no que precisa ser feito e na visão de futuro. Sem isso, as coisas não acontecem sozinhas.\n\nPor isso o ambiente importa. Cresce quem está cercado de quem também está crescendo.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Crescimento #Liderança",
-   "nota": "Vídeo pronto da Lider (08 - r8-crescer-ou-morrer.mp4, master 1080x1920, 47,2 s), sem reedição. Capa limpa em t=40,1 s com Marcos e Tiago de olhos abertos e frase fechada \"As coisas não vão acontecer.\". Legenda exata de Legendas - Reels.md (contém 5 hashtags originais).",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2",
-   "poster": "m/31_R8_v1_t_040.jpg?v=r2-r2-1797551298"
+   "rev": "r3"
   },
   {
    "id": "01_ANO",
@@ -341,7 +333,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/01_ANO_v1_01_ANO.jpg?v=r2-r2",
+     "src": "m/01_ANO_v1_01_ANO.jpg?v=r3-r3",
      "label": "Arte"
     }
    ],
@@ -349,131 +341,70 @@
    "nota": "1080x1440 (G8). Peça autoral de Ano Novo 2027 criada na IDV Majesta Liberty (preto obsidiana, emblema arquitetônico 2027 em Agatho ouro degradê, anéis dourados, logo Liberty dourado oficial). [r2: 2º parágrafo da legenda variado para complementar sem repetir a arte (CP5).] Zero G5, zero travessão, zero CTA.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2"
+   "rev": "r3"
   },
   {
-   "id": "02_K2",
+   "id": "31_R8",
    "data": "2027-01-02",
    "hora": "12:00",
    "formato": "Reel",
-   "titulo": "Chaves 02 · Bênção não é fantasma (parte 1)",
+   "titulo": "Reel da Imersão 08 · Ou você cresce, ou você morre (Tiago Fiel)",
    "capas": [
     {
      "v": "v1",
-     "src": "m/02_K2_v1_02_K2.jpg?v=r2-r2-1797551298",
+     "src": "m/31_R8_v1_t_040.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/02_K2.mp4?v=r2-r2-1797551298",
-   "legenda": "É doideira, gente. As pessoas pedem milagre, milagre, milagre… e quando o milagre aparece, acham que é fantasma.\n\nA mesma boca que pede é a boca que fala \"será que é isso mesmo?\". Porque a gente não está acostumado com o que é bom.\n\nVou deixar uma palavra pra você: não se assuste. Não ache que bênção é fantasma.\n\nQuem entendeu? 🙌\n\n#Liberty #Milagre #Bênção #Fé #NãoSeAssuste",
-   "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - Bênção não é fantasma (parte 1).mp4, master 1080x1920, 52,3 s), sem reedição. Parte 1 do par exibido em 02–03/01. Capa em t=34,0 s com Marcos expressivo e destaque dourado \"a bênção\". Legenda exata de Legendas - Chaves.md (contém pergunta final e 5 hashtags originais). [r2: Capa em t=8,5 s (Marcos com rosto 100% livre, olhos abertos, título completo \"Não ache que bênção é fantasma\", ZERO legenda no meio).]",
+   "video": "m/31_R8.mp4?v=r3-r3-1797551298",
+   "legenda": "Não existe estagnação. Ou a empresa está crescendo, ou está morrendo.\n\nCrescimento exige pressão: pressão na rotina, no que precisa ser feito e na visão de futuro. Sem isso, as coisas não acontecem sozinhas.\n\nPor isso o ambiente importa. Cresce quem está cercado de quem também está crescendo.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Crescimento #Liderança",
+   "nota": "Vídeo pronto da Lider (08 - r8-crescer-ou-morrer.mp4, master 1080x1920, 47,2 s), sem reedição. Capa limpa em t=40,1 s com Marcos e Tiago de olhos abertos e frase fechada \"As coisas não vão acontecer.\". Legenda exata de Legendas - Reels.md (contém 5 hashtags originais).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/02_K2_v1_02_K2.jpg?v=r2-r2-1797551298"
-  },
-  {
-   "id": "03_K3",
-   "data": "2027-01-03",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Chaves 03 · Os olhos em Jesus (parte 2)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/03_K3_v1_03_K3.jpg?v=r2-r2-1797551298",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/03_K3.mp4?v=r2-r2-1797551298",
-   "legenda": "Pedro olhou e falou: \"se for mesmo, me chama pra eu ir aí.\" E Jesus falou: vem.\n\nEle desceu do barco e começou a andar sobre as águas. E enquanto ele estava olhando para Jesus, estava funcionando. A hora que ele olhou pra baixo, que percebeu o rolê que ele estava, aí veio o medo.\n\nQuando o medo invade o coração? Quando você tira o olhar daquele que te criou.\n\nEnquanto você estiver olhando para Jesus, fique em paz. Você não vai ter medo de nada. Absolutamente nada. 🌊\n\n#Liberty #OlhosEmJesus #Fé #SemMedo #SobreAsÁguas",
-   "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - Os olhos em Jesus (parte 2).mp4, master 1080x1920, 70,1 s), sem reedição. Parte 2 sequencial do vídeo de 02/01. Capa em t=45,6 s com Marcos de olhos abertos. Legenda exata de Legendas - Chaves.md (contém emoji e 5 hashtags originais). [r2: Capa em t=39,0 s (cartela gráfica limpa do barco sobre as águas com frase completa \"Ele desce do barco e começa a andar sobre as águas.\").]",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2",
-   "poster": "m/03_K3_v1_03_K3.jpg?v=r2-r2-1797551298"
-  },
-  {
-   "id": "04_E2",
-   "data": "2027-01-04",
-   "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · O empresário que governa a mente toma decisão",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/04_E2_v1_E1_estatico.jpg?v=r2-r2",
-     "label": "Arte"
-    }
-   ],
-   "legenda": "Adiar uma conversa difícil custa mais caro do que enfrentá-la hoje. Empresas travam raramente por falta de conhecimento técnico; na maioria das vezes, travam por decisões que o dono sabe que precisa tomar e continua empurrando para o mês seguinte.\n\nClareza emocional precede clareza estratégica. Quando o empresário firma a própria mente, a empresa inteira ganha direção.",
-   "nota": "1080x1440 (G8). Estático Majesta Liberty com Marcos Fiel e cartão de vidro escuro + logo Liberty dourado oficial. Fala real transcrita do Marcos Fiel na Imersão de Negócios 09 (D2 manhã, 22/09/2026, [00:00], transcrição \"Imersão de Negócios 09 — D2 manhã.md\", linha 21). Zero G5, zero CTA (CP5). (Nota PE2: confirmar com a Lider se deseja manter o take de palco do Marcos.)",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2"
-  },
-  {
-   "id": "05_R4",
-   "data": "2027-01-05",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Reel da Imersão 04 · Capital parado não é lucro",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/05_R4_v1_t_063.jpg?v=r2-r2-1797551298",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/05_R4.mp4?v=r2-r2-1797551298",
-   "legenda": "Uma casa comprada por 600 mil e vendida por 1 milhão parece um ótimo negócio. Mas levou 36 meses para vender.\n\nA mesma casa, vendida por 900 mil em 4 meses, deixa 100 mil a menos de lucro naquela venda. Só que, com o mesmo capital, essa operação pode girar 9 vezes no mesmo período.\n\nGestão é indicador e tempo. Capital parado não é lucro.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Gestão #Finanças",
-   "nota": "Vídeo pronto da Lider (04 - r4-capital-parado.mp4, master 1080x1920, 75,0 s), sem reedição. Posicionado 17 dias após o Carrossel 01 (19/12) para não repetir o tema na mesma quinzena. Capa em t=63,8 s com Marcos de olhos abertos e pergunta fechada \"O que aconteceu aqui?\". ATENÇÃO G5 (legenda pronta): traz \"Não é a casa. É o capital parado.\" e 5 hashtags — sinalizado para decisão da Lider.",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2",
-   "poster": "m/05_R4_v1_t_063.jpg?v=r2-r2-1797551298"
-  },
-  {
-   "id": "06_K4",
-   "data": "2027-01-06",
-   "hora": "12:00",
-   "formato": "Reel",
-   "titulo": "Chaves 04 · O verbo se fez carne (parte 1)",
-   "capas": [
-    {
-     "v": "v1",
-     "src": "m/06_K4_v1_06_K4.jpg?v=r2-r2-1797551298",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/06_K4.mp4?v=r2-r2-1797551298",
-   "legenda": "Número 3: largura, profundidade e comprimento. Ele traz muito sentido para tudo que é criado.\n\nE o verbo se fez carne. O poder da palavra trouxe à existência aquilo que não existia.\n\nJá parou pra pensar por que xícara chama xícara? Se ela chamasse astrombórico, ia ser esquisito. Por quê? Porque não é dito. Mas conforme você vai falando, falando… vira normal na tua mente.\n\nCuidado com o que você fala. ☕\n\n#Liberty #OVerboSeFezCarne #PoderDaPalavra #Fé #2027",
-   "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - O verbo se fez carne (parte 1).mp4, master 1080x1920, 87,0 s), sem reedição. Parte 1 do par exibido em 06–07/01. Capa em t=56,6 s (Marcos com a xícara, conectando com a metáfora do vídeo). Legenda exata de Legendas - Chaves.md (contém emoji e 5 hashtags originais). [r2: Capa em t=43,0 s (Marcos em close, olhos abertos, rosto 100% livre sem xícara, ZERO legenda).]",
-   "estilo": "N/A",
-   "corte": null,
-   "rev": "r2",
-   "poster": "m/06_K4_v1_06_K4.jpg?v=r2-r2-1797551298"
+   "rev": "r3",
+   "poster": "m/31_R8_v1_t_040.jpg?v=r3-r3-1797551298"
   },
   {
    "id": "07_K5",
-   "data": "2027-01-07",
+   "data": "2027-01-03",
    "hora": "12:00",
    "formato": "Reel",
    "titulo": "Chaves 05 · O que é uma palavra (parte 2)",
    "capas": [
     {
      "v": "v1",
-     "src": "m/07_K5_v1_t_020.jpg?v=r2-r2-1797551298",
+     "src": "m/07_K5_v1_t_020.jpg?v=r3-r3-1797551298",
      "label": "Capa"
     }
    ],
-   "video": "m/07_K5.mp4?v=r2-r2-1797551298",
+   "video": "m/07_K5.mp4?v=r3-r3-1797551298",
    "legenda": "O que é uma palavra? Palavra é um som. E esse som tem uma frequência. E essa frequência se transforma em matéria.\n\nO verbo se fez carne.\n\nNão é só a palavra, é a frequência daquela palavra que torna o que é invisível em visível. O que nós vamos criar em 2027 é isso: trazer pro visível aquilo que a gente já projeta pela fé.\n\n2027 é um ano de crescer 3 em 1. Corpo, alma e espírito.\n\nVocês topam ou não? 🔥\n\n#Liberty #PoderDaPalavra #CorpoAlmaEspírito #Fé #2027",
    "nota": "Vídeo pronto da Lider (Documents/LIBERTY/Chaves - O que é uma palavra (parte 2).mp4, master 1080x1920, 80,4 s), sem reedição. Parte 2 sequencial do vídeo de 06/01, conectando diretamente com 2027 (\"crescer 3 em 1\"). Capa tipográfica limpa em t=20,1 s (SOM | FREQUÊNCIA | MATÉRIA). Legenda exata de Legendas - Chaves.md (contém pergunta final e 5 hashtags originais).",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r2",
-   "poster": "m/07_K5_v1_t_020.jpg?v=r2-r2-1797551298"
+   "rev": "r3",
+   "poster": "m/07_K5_v1_t_020.jpg?v=r3-r3-1797551298"
+  },
+  {
+   "id": "05_R4",
+   "data": "2027-01-04",
+   "hora": "12:00",
+   "formato": "Reel",
+   "titulo": "Reel da Imersão 04 · Capital parado não é lucro",
+   "capas": [
+    {
+     "v": "v1",
+     "src": "m/05_R4_v1_t_063.jpg?v=r3-r3-1797551298",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/05_R4.mp4?v=r3-r3-1797551298",
+   "legenda": "Uma casa comprada por 600 mil e vendida por 1 milhão parece um ótimo negócio. Mas levou 36 meses para vender.\n\nA mesma casa, vendida por 900 mil em 4 meses, deixa 100 mil a menos de lucro naquela venda. Só que, com o mesmo capital, essa operação pode girar 9 vezes no mesmo período.\n\nGestão é indicador e tempo. Capital parado não é lucro.\n\nFaça um excelente dia.\n\n#Liberty #ImersãoDeNegócios #Empresários #Gestão #Finanças",
+   "nota": "Vídeo pronto da Lider (04 - r4-capital-parado.mp4, master 1080x1920, 75,0 s), sem reedição. Posicionado 17 dias após o Carrossel 01 (19/12) para não repetir o tema na mesma quinzena. Capa em t=63,8 s com Marcos de olhos abertos e pergunta fechada \"O que aconteceu aqui?\". ATENÇÃO G5 (legenda pronta): traz \"Não é a casa. É o capital parado.\" e 5 hashtags — sinalizado para decisão da Lider.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r3",
+   "poster": "m/05_R4_v1_t_063.jpg?v=r3-r3-1797551298"
   }
  ]
 }
