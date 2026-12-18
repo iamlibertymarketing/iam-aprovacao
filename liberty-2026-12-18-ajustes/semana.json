@@ -1,14 +1,14 @@
 {
  "meta": {
   "slug": "liberty-2026-12-18-ajustes",
-  "rev": "r3",
+  "rev": "r4",
   "cachebust": true,
   "conta": "@libertymentoria",
   "titulo": "Liberty · 4 Peças Ajustadas (19/12 a 01/01)",
   "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (4 peças ajustadas · 12:00)",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "r3 com somente as 4 peças ajustadas após aprovação e agendamento de 04_E2 (28/12): 23_C2 (L1 com foto enviada pela Lider de Marcos e Tiago de smoking no tapete vermelho + L6 com foto real da Imersão 205), 25_NAT (100% IDV oficial Liberty escuro #080808 + dourado + manjedoura de Belém + Isaías 9:6), 30_C4 (7 lâminas com fontes aumentadas e bloco de texto elevado para leitura limpa no celular) e 01_ANO (100% IDV oficial Liberty escuro + dourado + destaque 2027 O Ano da Excelência). Nada foi agendado.",
+  "alerta": "r4 com somente as 4 peças ajustadas após aprovação e agendamento de 04_E2 (28/12): 23_C2 (L1 com foto enviada pela Lider de Marcos e Tiago de smoking no tapete vermelho + L6 com foto real da Imersão 205), 25_NAT (100% IDV oficial Liberty escuro #080808 + dourado + manjedoura de Belém + Isaías 9:6), 30_C4 (7 lâminas com fontes aumentadas e bloco de texto elevado para leitura limpa no celular) e 01_ANO (100% IDV oficial Liberty escuro + dourado + destaque 2027 O Ano da Excelência). Nada foi agendado.",
   "estilos": {
    "N/A": "Padrão Liberty"
   },
@@ -27,22 +27,22 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/23_C2_v1_01.jpg?v=r3-r3",
+     "src": "m/23_C2_v1_01.jpg?v=r4-r4",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/23_C2_s2.jpg?v=r3-r3",
-    "m/23_C2_s3.jpg?v=r3-r3",
-    "m/23_C2_s4.jpg?v=r3-r3",
-    "m/23_C2_s5.jpg?v=r3-r3",
-    "m/23_C2_s6.jpg?v=r3-r3"
+    "m/23_C2_s2.jpg?v=r4-r4",
+    "m/23_C2_s3.jpg?v=r4-r4",
+    "m/23_C2_s4.jpg?v=r4-r4",
+    "m/23_C2_s5.jpg?v=r4-r4",
+    "m/23_C2_s6.jpg?v=r4-r4"
    ],
    "legenda": "O erro mais comum de quem abre uma sociedade: cada sócio entra com a sua competência. \"Eu sei dar treinamento, você sabe fazer marketing, vamos ser sócios?\" Parece que combina. Foi assim que eu e o Tiago começamos.\n\nNo começo funciona. Mas e quando a empresa crescer? A divisão técnica não acompanha o crescimento. Com o tempo, quem fazia a parte técnica é substituído por um time.\n\nExistem duas palavras que parecem iguais, mas não são: visão e pensamento. Visão é onde a empresa vai chegar, e ela tem que ser igual. Pensamento é o caminho para chegar lá, e ele pode ser diferente.\n\nUm sócio quer vender a empresa daqui a três anos, o outro não quer vender nunca. Isso não é problema de estratégia. É problema de visão.\n\nAntes de assinar o contrato, alinhe três respostas: onde vamos chegar, o que cada um pode fazer e como será a divisão quando a empresa crescer.\n\nSociedade não se constrói sobre competências. Se constrói sobre visão.\n\nSiga @libertymentoria e aprenda a governar o seu negócio.\n\nFaça um excelente dia.\n\n#Liberty #MentoriaDeNegócios #Empresários #Sociedade #Sócios",
-   "nota": "r3: L1 refeita com a foto enviada pela Lider de Marcos e Tiago de smoking no tapete vermelho, 100% colorida e natural (sem filtro monocromático/sépia), pílulas elevadas acima da cabeça sem cortes e degradê escuro suave apenas na base atrás do título. L2 a L5 mantidas com a numeração corrigida 02 / 06 a 05 / 06 (r2). L6 refeita com foto real 100% colorida natural da Imersão 205 (205 - MEU IMERSÃO / IMG_4554.jpg), mantendo o padrão editorial Liberty e numeração 06 / 06.",
+   "nota": "r3: L1 refeita com a foto enviada pela Lider de Marcos e Tiago de smoking no tapete vermelho, 100% colorida e natural (sem filtro monocromático/sépia), pílulas elevadas acima da cabeça sem cortes e degradê escuro suave apenas na base atrás do título. L2 a L5 mantidas com a numeração corrigida 02 / 06 a 05 / 06 (r2). r4: L6 refeita somente na foto, com Marcos Fiel (careca, barba cheia, colete e camisa branca) na Imersão 205 (205 - MEU IMERSÃO / IMG_4158.jpg), mantendo o padrão editorial Liberty e numeração 06 / 06.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r3"
+   "rev": "r4"
   },
   {
    "id": "25_NAT",
@@ -53,7 +53,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/25_NAT_v1_25_NAT.jpg?v=r3-r3",
+     "src": "m/25_NAT_v1_25_NAT.jpg?v=r4-r4",
      "label": "Arte Natal"
     }
    ],
@@ -61,7 +61,7 @@
    "nota": "r3: 100% adaptado à IDV oficial da Liberty (1080x1440): fundo escuro #080808, logo oficial dourado Liberty no topo central, dourado metálico (#C8A96A/#DFC9A4), tipografia Agatho + off-white/creme quente, estrelas douradas sutis, versículo Isaías 9:6 em português e manjedoura/berço de Belém cinematográfico iluminado com luz quente dourada integrado ao fundo escuro.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r3"
+   "rev": "r4"
   },
   {
    "id": "30_C4",
@@ -72,23 +72,23 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/30_C4_v1_01.jpg?v=r3-r3",
+     "src": "m/30_C4_v1_01.jpg?v=r4-r4",
      "label": "Lâmina 1"
     }
    ],
    "slides": [
-    "m/30_C4_s2.jpg?v=r3-r3",
-    "m/30_C4_s3.jpg?v=r3-r3",
-    "m/30_C4_s4.jpg?v=r3-r3",
-    "m/30_C4_s5.jpg?v=r3-r3",
-    "m/30_C4_s6.jpg?v=r3-r3",
-    "m/30_C4_s7.jpg?v=r3-r3"
+    "m/30_C4_s2.jpg?v=r4-r4",
+    "m/30_C4_s3.jpg?v=r4-r4",
+    "m/30_C4_s4.jpg?v=r4-r4",
+    "m/30_C4_s5.jpg?v=r4-r4",
+    "m/30_C4_s6.jpg?v=r4-r4",
+    "m/30_C4_s7.jpg?v=r4-r4"
    ],
    "legenda": "Muitos empresários passam anos dentro da operação achando que dedicação é sinônimo de liderança. Quando cada setor depende da sua presença física para andar, a empresa cresce até o limite das suas horas, não até o limite do mercado.\n\nNa Imersão de Negócios, Marcos Fiel mostra que sair do controle para entrar no governo começa por uma virada prática: trocar microgerenciamento por clareza de indicadores e responsabilidade definida. Quem olha os números de cima enxerga o próximo passo antes da urgência chegar.",
    "nota": "r3: mantido o padrão visual Liberty já aprovado nas 7 lâminas (1080x1440, #080808, barra dourada, Agatho, marca d'água do leão, fotos inéditas 3J6A0543/0580/0520/0577), com aumento visível do tamanho de todas as fontes (títulos, barras, corpo, quadros CONTROLE vs GOVERNO e lista 1-2-3) e elevação completa dos blocos de texto para margem inferior generosa e leitura confortável no celular.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r3"
+   "rev": "r4"
   },
   {
    "id": "01_ANO",
@@ -99,7 +99,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/01_ANO_v1_01_ANO.jpg?v=r3-r3",
+     "src": "m/01_ANO_v1_01_ANO.jpg?v=r4-r4",
      "label": "Arte Ano Novo"
     }
    ],
@@ -107,7 +107,7 @@
    "nota": "r3: 100% adaptado à IDV oficial da Liberty (1080x1440): fundo escuro luxuoso #080808 / preto acetinado com reflexos e fogos line-art dourados sutis, logo oficial dourado Liberty no topo central, lettering dourado metálico \"FELIZ Ano Novo\", \"2027\" em Agatho off-white e destaque oficial em barra dourada Liberty \"O ANO DA EXCELÊNCIA\" + frase de visão clara, governo e excelência.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r3"
+   "rev": "r4"
   }
  ]
 }
