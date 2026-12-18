@@ -1,14 +1,14 @@
 {
  "meta": {
   "slug": "liberty-2026-12-18-ajustes",
-  "rev": "r6",
+  "rev": "r7",
   "cachebust": true,
   "conta": "@libertymentoria",
   "titulo": "Liberty · 2 Peças Ajustadas (Natal e Ano Novo)",
   "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (2 peças ajustadas · 12:00)",
   "fuso": "Horário de Brasília",
   "aviso": "Nada é agendado sem o seu Aprovar. Ajustar e Reprovar voltam para mim.",
-  "alerta": "r6 com somente as 2 peças restantes: 25_NAT (Natal) e 01_ANO (Ano Novo), refeitas seguindo estritamente a composição e a hierarquia das referências da Lider, na IDV Liberty (preto #080808, dourado metálico, creme e logo oficial). 23_C2 (19/12) e 30_C4 (31/12) foram aprovados pela Lider e saíram deste link. Nada foi agendado.",
+  "alerta": "r7 com somente as 2 peças restantes: 25_NAT (Natal) e 01_ANO (Ano Novo), refeitas seguindo estritamente a composição e a hierarquia das referências da Lider, na IDV Liberty (preto #080808, dourado metálico, creme e logo oficial). 23_C2 (19/12) e 30_C4 (31/12) foram aprovados pela Lider e saíram deste link. Nada foi agendado.",
   "estilos": {
    "N/A": "Padrão Liberty"
   },
@@ -27,7 +27,7 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/25_NAT_v1_25_NAT.jpg?v=r6-r6",
+     "src": "m/25_NAT_v1_25_NAT.jpg?v=r7-r7",
      "label": "Arte Natal"
     }
    ],
@@ -35,7 +35,7 @@
    "nota": "r6: correção cirúrgica do corte reto no topo do F de Feliz (padding na caixa do script, floreio 100% arredondado), com o kicker levemente elevado para dar respiro. Layout, escala, fontes e subtexto da r5 mantidos. r5: refeita seguindo estritamente a composição, a proporção e a hierarquia da referência de Natal da Lider. Título enorme e dominante: \"Feliz\" em script dourado metálico sobre \"Natal\" em Agatho creme, ocupando a largura central. Subtexto do versículo em Inter peso médio, 40 px, caixa alta limpa, creme, nas mesmas 3 linhas da referência, legível no celular. Mantidos o kicker \"Desejamos a você um\", a manjedoura de Belém na base e \"Isaías 9:6\". Paleta traduzida para a IDV Liberty: fundo preto #080808, dourado metálico, creme e logo oficial Liberty.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r6"
+   "rev": "r7"
   },
   {
    "id": "01_ANO",
@@ -46,15 +46,15 @@
    "capas": [
     {
      "v": "v1",
-     "src": "m/01_ANO_v1_01_ANO.jpg?v=r6-r6",
+     "src": "m/01_ANO_v1_01_ANO.jpg?v=r7-r7",
      "label": "Arte Ano Novo"
     }
    ],
    "legenda": "2027 começa com um convite simples e exigente: menos improviso, mais visão clara e mais governo.\n\nOs próximos doze meses vão recompensar quem decide com clareza, sustenta princípios firmes na rotina e prepara pessoas para crescer junto com a empresa.\n\nFeliz Ano Novo.\n\nFaça um excelente dia.",
-   "nota": "r6: correção cirúrgica do corte reto no topo do F de Feliz (padding na caixa do script, floreio 100% arredondado), com o kicker levemente elevado para dar respiro. Layout, escala, fontes e subtexto da r5 mantidos. r5: refeita seguindo estritamente a composição, a proporção e a hierarquia da referência de Ano Novo da Lider. Título enorme: \"FELIZ\" pequeno junto ao floreio e \"Ano Novo\" em script dourado metálico dominante, em duas linhas como na referência. Abaixo, \"2027\" grande em Agatho creme e a barra dourada Liberty \"O ANO DA EXCELÊNCIA\", mantendo o tema \"2027, o ano da excelência\". Subtexto em Inter peso médio, 40 px, creme, limpo e legível no celular. Paleta Liberty: fundo preto #080808, fogos line-art dourados e logo oficial Liberty.",
+   "nota": "r7: o corte reto no topo das duas curvas do N de Novo e o micro-corte no topo do arco do A de Ano foram eliminados, desenhando o script dourado sem a caixa de recorte do gradiente. As curvas fecham em arco suave e inteiro. O Novo desceu 32 px para o topo inteiro do N não encostar na descida do Ano. Posição do Ano, escala, fontes, cores e subtexto mantidos. Composição e hierarquia seguem a referência de Ano Novo da Lider: FELIZ pequeno, Ano Novo em script dourado dominante, 2027 em Agatho creme, barra dourada O ANO DA EXCELÊNCIA e subtexto em Inter 40 px.",
    "estilo": "N/A",
    "corte": null,
-   "rev": "r6"
+   "rev": "r7"
   }
  ]
 }
