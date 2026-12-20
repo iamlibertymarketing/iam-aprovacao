@@ -1,9 +1,9 @@
 {
   "meta": {
     "slug": "iam-2026-12-fim-de-ano",
-    "rev": "v3-full-38",
+    "rev": "v4-full-38",
     "conta": "@iamtreinamentos",
-    "titulo": "IAM · Grade Fim de Ano v3 Completa (19/12 a 01/01)",
+    "titulo": "IAM · Grade Fim de Ano v4 Completa (19/12 a 01/01)",
     "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (38 peças · 10 artes + 14 cortes 4K Marcos + 14 depoimentos 4K)",
     "fuso": "Horário de Brasília",
     "aviso": "Todos os 28 vídeos têm masters em 4K vertical (2160x3840, -14,0 +- 0,5 LUFS, TP <= -1,5 dBTP, cor natural, nomenclatura atualizada para Imersão Acorde Sua Mente) prontos para upload. O player aqui carrega versão leve para aprovação rápida no celular.",
@@ -263,16 +263,16 @@
       "data": "2026-12-24",
       "hora": "17:00",
       "formato": "Reel 4K · Marcos (RV18)",
-      "titulo": "Reel 4K Marcos · Use o dinheiro e dependa de Jesus",
+      "titulo": "Reel 4K Marcos · Buscai primeiro o Reino de Deus",
       "capas": [
         {
           "v": "v2",
-          "src": "m/M06_capa.jpg?v=v2-full-38",
+          "src": "m/M06_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M06.mp4?v=v3-full-38",
-      "legenda": "Use o dinheiro como ferramenta, nunca deixe o dinheiro usar você. Quem governa os próprios princípios decide melhor em qualquer estação.\n\n#iamtreinamentos #marcosfiel #sabedoria #natal"
+      "video": "m/M06.mp4?v=v4-full-38",
+      "legenda": "Buscai primeiro o Reino de Deus, e todas as outras coisas serão acrescentadas. Na véspera de Natal, vale lembrar onde está a sua prioridade.\n\nO que você tem buscado primeiro?\n\n#iamtreinamentos #marcosfiel #natal #fe"
     },
     {
       "id": "D06",
@@ -310,16 +310,16 @@
       "data": "2026-12-25",
       "hora": "17:00",
       "formato": "Reel 4K · Marcos (RV18)",
-      "titulo": "Reel 4K Marcos · Você sempre teve acesso a Jesus",
+      "titulo": "Reel 4K Marcos · Enxergue as portas que Deus coloca no seu caminho",
       "capas": [
         {
           "v": "v2",
-          "src": "m/M07_capa.jpg?v=v2-full-38",
+          "src": "m/M07_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M07.mp4?v=v3-full-38",
-      "legenda": "Tecnologia nenhuma substitui direção espiritual. Você sempre teve acesso à fonte certa para decidir com clareza.\n\nFeliz Natal para você e sua família.\n\n#iamtreinamentos #marcosfiel #natal #fe"
+      "video": "m/M07.mp4?v=v4-full-38",
+      "legenda": "Todos os dias existem portas diante de você: uma pessoa, uma oportunidade, uma ideia. Peça ao Senhor que abra os seus olhos para enxergar.\n\nFeliz Natal para você e sua família.\n\n#iamtreinamentos #marcosfiel #natal #fe"
     },
     {
       "id": "D07",
@@ -342,16 +342,16 @@
       "data": "2026-12-26",
       "hora": "17:00",
       "formato": "Reel 4K · Marcos (RV18)",
-      "titulo": "Reel 4K Marcos · 2027 é um ano de decisões sábias",
+      "titulo": "Reel 4K Marcos · Quando você decide, você governa a sua vida",
       "capas": [
         {
           "v": "v2",
-          "src": "m/M08_capa.jpg?v=v2-full-38",
+          "src": "m/M08_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M08.mp4?v=v3-full-38",
-      "legenda": "2027 será um ano de escolhas sábias e de definir com clareza o que realmente merece a sua atenção.\n\nQual decisão sábia você toma ainda hoje?\n\n#iamtreinamentos #marcosfiel #decisoes #2027"
+      "video": "m/M08.mp4?v=v4-full-38",
+      "legenda": "Quando a gente não toma decisão, a gente não governa a vida. Ou você decide, ou alguém decide por você.\n\nO que você vai fazer em 2027 que vai mudar a sua vida?\n\n#iamtreinamentos #marcosfiel #decisoes #2027"
     },
     {
       "id": "D08",
@@ -378,12 +378,12 @@
       "capas": [
         {
           "v": "v2",
-          "src": "m/M09_capa.jpg?v=v2-full-38",
+          "src": "m/M09_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M09.mp4?v=v3-full-38",
-      "legenda": "Segunda decisão de 2027: princípios. Sem definir o que é inegociável, qualquer pressão externa muda a sua rota.\n\nO que é inegociável na sua casa e nos seus negócios?\n\n#iamtreinamentos #marcosfiel #principios #2027"
+      "video": "m/M09.mp4?v=v4-full-38",
+      "legenda": "A segunda decisão de 2027 é sobre princípios. Existem coisas negociáveis e coisas inegociáveis, e é isso que vai nortear a sua vida no novo ano.\n\nO que é inegociável na sua casa e nos seus negócios?\n\n#iamtreinamentos #marcosfiel #principios #2027"
     },
     {
       "id": "D09",
@@ -475,16 +475,16 @@
       "data": "2026-12-29",
       "hora": "17:00",
       "formato": "Reel 4K · Marcos (RV18)",
-      "titulo": "Reel 4K Marcos · Saia da plateia e comece a brilhar",
+      "titulo": "Reel 4K Marcos · Quem fica olhando as nuvens não colhe",
       "capas": [
         {
           "v": "v2",
-          "src": "m/M11_capa.jpg?v=v2-full-38",
+          "src": "m/M11_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M11.mp4?v=v3-full-38",
-      "legenda": "O melhor da vida acontece quando você sai da plateia de assistir o sucesso dos outros e entra em campo para construir o seu.\n\n#iamtreinamentos #marcosfiel #acao #2027"
+      "video": "m/M11.mp4?v=v4-full-38",
+      "legenda": "Eclesiastes 11:4: quem fica observando o vento não plantará, quem fica olhando para as nuvens não colherá. Já foi o tempo de ficar só olhando.\n\n#iamtreinamentos #marcosfiel #acao #2027"
     },
     {
       "id": "D11",
@@ -529,16 +529,16 @@
       "data": "2026-12-30",
       "hora": "17:00",
       "formato": "Reel 4K · Marcos (RV18)",
-      "titulo": "Reel 4K Marcos · Desfrute enquanto constrói",
+      "titulo": "Reel 4K Marcos · Construa algo que você desfrute enquanto constrói",
       "capas": [
         {
           "v": "v2",
-          "src": "m/M12_capa.jpg?v=v2-full-38",
+          "src": "m/M12_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M12.mp4?v=v3-full-38",
-      "legenda": "Sucesso verdadeiro une resultado e paz no caminho. Construa algo grande sem perder o prazer de viver o processo.\n\n#iamtreinamentos #marcosfiel #processo #2027"
+      "video": "m/M12.mp4?v=v4-full-38",
+      "legenda": "A terceira decisão é o que você quer construir em 2027. Mais do que uma meta, é um projeto de vida. Construir uma casa sem tempo para desfrutar dela não faz sentido.\n\n#iamtreinamentos #marcosfiel #processo #2027"
     },
     {
       "id": "D12",
@@ -576,16 +576,16 @@
       "data": "2026-12-31",
       "hora": "17:00",
       "formato": "Reel 4K · Marcos (RV18)",
-      "titulo": "Reel 4K Marcos · Assuma o governo do seu 2027",
+      "titulo": "Reel 4K Marcos · Não espere o ano novo para ser uma pessoa nova",
       "capas": [
         {
           "v": "v2",
-          "src": "m/M13_capa.jpg?v=v2-full-38",
+          "src": "m/M13_capa.jpg?v=v4-full-38",
           "label": "Capa"
         }
       ],
-      "video": "m/M13.mp4?v=v3-full-38",
-      "legenda": "Encerrar o ano com gratidão e clareza prepara o terreno para assumir o governo das suas decisões desde o primeiro dia de janeiro.\n\n#iamtreinamentos #marcosfiel #virada #2027"
+      "video": "m/M13.mp4?v=v4-full-38",
+      "legenda": "Você pode tomar a primeira decisão agora. Não precisa esperar 2027 para decidir, nem esperar chegar um ano novo para ser uma pessoa nova.\n\nAinda dá tempo de fazer deste final de ano algo maravilhoso.\n\n#iamtreinamentos #marcosfiel #virada #2027"
     },
     {
       "id": "D13",
