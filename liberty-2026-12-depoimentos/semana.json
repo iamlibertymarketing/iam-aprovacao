@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "slug": "liberty-2026-12-depoimentos",
+  "rev": "r1",
+  "cachebust": true,
+  "conta": "@libertymentoria",
+  "titulo": "Liberty · 3 depoimentos 4K (D10, D11, D13)",
+  "periodo": "Datas sugeridas: Seg 28/12, Qui 31/12/2026 e Sex 01/01/2027, às 20:00",
+  "fuso": "Horário de Brasília",
+  "aviso": "Depoimentos do Liberty que estavam na grade do @iamtreinamentos e foram movidos para o @libertymentoria, reeditados na identidade visual do Liberty. Os masters 4K verticais (2160x3840) ficam guardados para upload. O player aqui carrega uma versão leve para aprovação rápida no celular. Nada é agendado sem o seu Aprovar.",
+  "estilos": {
+   "N/A": "Padrão Liberty (preto #050505, dourado #C9A25A, marfim #F4F1EA, Agatho)"
+  },
+  "legenda_capas": "",
+  "sem_faixa": true,
+  "rotulo": "Aguardando decisão"
+ },
+ "feed": [],
+ "items": [
+  {
+   "id": "D10",
+   "data": "2026-12-28",
+   "hora": "20:00",
+   "formato": "Reel 4K · Depoimento Liberty",
+   "titulo": "Depoimento 4K · Empresário · O Liberty é uma família",
+   "capas": [
+    {
+     "v": "r1",
+     "src": "m/D10_capa.jpg?v=r1",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/D10.mp4?v=r1",
+   "legenda": "Todo encontro do Liberty começa com uma expectativa alta e termina entregando mais do que o combinado.\n\nO ambiente reúne empresários com a mesma frequência, o mesmo propósito e a mesma mentalidade. É ali que a energia se renova e o propósito de quem lidera ganha força para seguir.\n\nMais do que conhecimento e chaves práticas, o Liberty constrói vínculos que sustentam o empresário dentro e fora da empresa.\n\n#libertymentoria #depoimento #mentoriaempresarial",
+   "nota": "Data sugerida Seg 28/12 às 20:00, dia em que o post das 12:00 é um estático. Master 4K vertical 2160x3840, cor natural do bruto, áudio limpo em -13,9 LUFS. IDV Liberty com logo oficial e legendas no terço inferior, abaixo do rosto. Começa direto na fala do depoente, sem a pergunta do entrevistador. Encerra com cartela Liberty.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "D11",
+   "data": "2026-12-31",
+   "hora": "20:00",
+   "formato": "Reel 4K · Depoimento Liberty",
+   "titulo": "Depoimento 4K · Executivo · A experiência Liberty é algo surreal",
+   "capas": [
+    {
+     "v": "r1",
+     "src": "m/D11_capa.jpg?v=r1",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/D11.mp4?v=r1",
+   "legenda": "A experiência Liberty transforma a forma como o empresário enxerga o mundo, o negócio, os relacionamentos e a própria família.\n\nNeste depoimento, um executivo conta como a mentoria de Marcos Fiel e Tiago Fiel alcançou a sua vida, a sua casa e as pessoas ao seu redor. Hoje ele se reconhece como fruto de um ambiente de instrução, com gratidão pelo caminho percorrido.\n\nUm mentor faz total diferença na vida de quem decide se permitir ser conduzido. Venha conhecer o ambiente Liberty.\n\n#libertymentoria #depoimento #mentoriaempresarial",
+   "nota": "Data sugerida Qui 31/12 às 20:00, dia em que o post das 12:00 é um carrossel. Master 4K vertical 2160x3840, cor natural, áudio limpo em -14 LUFS. Abre no gancho \"A experiência Liberty, pra mim, é algo surreal\", sem a saudação longa de abertura. Transcrição revisada palavra por palavra: IAM Treinamentos, Marcos Fiel e Tiago Fiel, \"eu sou fruto\" e \"eu vivo de instrução\", \"venha para o Liberty\". Legendas no terço inferior, abaixo do rosto.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  },
+  {
+   "id": "D13",
+   "data": "2027-01-01",
+   "hora": "20:00",
+   "formato": "Reel 4K · Depoimento Liberty",
+   "titulo": "Depoimento 4K · Executivo · Alta frequência, mentalidade ampla",
+   "capas": [
+    {
+     "v": "r1",
+     "src": "m/D13_capa.jpg?v=r1",
+     "label": "Capa"
+    }
+   ],
+   "video": "m/D13.mp4?v=r1",
+   "legenda": "Alta frequência, mentalidade ampla, governo e conexão. É isso que o empresário acessa nos encontros do Liberty.\n\nO ambiente reúne tudo o que há de melhor para quem lidera e quer ampliar a própria visão, cercado de pessoas que vivem o mesmo nível de exigência.\n\nFica o convite para todos os empresários que ainda não fazem parte do Liberty.\n\n#libertymentoria #depoimento #mentoriaempresarial",
+   "nota": "Data sugerida Sex 01/01 às 20:00, dia em que o post das 12:00 é um estático. Master 4K vertical 2160x3840, cor natural, áudio limpo em -14,3 LUFS, edição na IDV do Liberty. Começa direto na resposta, sem a pergunta do entrevistador. Legendas no terço inferior, abaixo do rosto.",
+   "estilo": "N/A",
+   "corte": null,
+   "rev": "r1"
+  }
+ ]
+}
