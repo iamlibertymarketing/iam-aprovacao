@@ -6,7 +6,7 @@
   "titulo": "IAM · Grade Fim de Ano v5 (19/12 a 01/01)",
   "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (28 peças · 10 artes + 18 vídeos 4K)",
   "fuso": "Horário de Brasília",
-  "aviso": "v5: 8 peças aprovadas na v4 mantidas intactas (D01, S1, D02, D07, S6, C6, S7, C7). Artes C1, C2, S3, S4 (palavra “simples” removida) e C5 ajustadas. Depoimentos D04, D06, D08, D09, D12 e D14 ajustados. Cortes do Marcos M06 a M14 refeitos como cortes de palco, com legenda branca limpa, sem a barra azul-marinho e dourada. Os depoimentos D10, D11 e D13 foram para o @libertymentoria. Todos os vídeos têm masters em 4K vertical (2160x3840, -14 LUFS, cor bruta). O player aqui carrega versão leve para aprovação rápida no celular.",
+  "aviso": "v5: 8 peças aprovadas na v4 mantidas intactas (D01, S1, D02, D07, S6, C6, S7, C7). Artes C1, C2, S3 e C5 ajustadas. Depoimentos D04, D06, D08, D09, D12 e D14 ajustados. Cortes do Marcos M06 a M14 refeitos como cortes de palco, com legenda branca limpa, sem a barra azul-marinho e dourada. Os depoimentos D10, D11 e D13 foram para o @libertymentoria. Todos os vídeos têm masters em 4K vertical (2160x3840, -14 LUFS, cor bruta). O player aqui carrega versão leve para aprovação rápida no celular.",
   "estilos": {
    "N/A": "Padrão IAM"
   },
@@ -186,15 +186,15 @@
    "data": "2026-12-25",
    "hora": "12:00",
    "formato": "Estático",
-   "titulo": "Estático · Especial de Natal em Azul IAM · O Rei nasceu",
+   "titulo": "Estático · Especial de Natal em Azul IAM · O Rei nasceu simples",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/S4.jpg?v=v5",
+     "v": "v2",
+     "src": "m/S4.jpg?v=v2-full-38",
      "label": "Arte"
     }
    ],
-   "legenda": "O Rei não nasceu em um palácio. Nasceu em uma manjedoura, e mudou a história da humanidade para sempre.\n\nNeste Natal, antes de qualquer meta ou plano para o próximo ano, que o centro da sua casa e da sua mesa seja Aquele que governa todas as coisas.\n\nUm Feliz Natal cheio de paz, presença e propósito para você e toda a sua família.\n\nFamília IAM Treinamentos"
+   "legenda": "O Rei não nasceu em um palácio. Nasceu simples, em uma manjedoura, e mudou a história da humanidade para sempre.\n\nNeste Natal, antes de qualquer meta ou plano para o próximo ano, que o centro da sua casa e da sua mesa seja Aquele que governa todas as coisas.\n\nUm Feliz Natal cheio de paz, presença e propósito para você e toda a sua família.\n\nFamília IAM Treinamentos"
   },
   {
    "id": "M07",
