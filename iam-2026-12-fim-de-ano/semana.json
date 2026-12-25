@@ -1,12 +1,12 @@
 {
   "meta": {
     "slug": "iam-2026-12-fim-de-ano",
-    "rev": "v9",
+    "rev": "v10",
     "conta": "@iamtreinamentos",
-    "titulo": "IAM · Grade Fim de Ano v9 (25/12 a 01/01)",
+    "titulo": "IAM · Grade Fim de Ano v10 (25/12 a 01/01)",
     "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (23 peças · 7 artes + 8 palco Marcos 4K + 8 depoimentos 4K)",
     "fuso": "Horário de Brasília",
-    "aviso": "v9 (25/12 a 01/01): Todas as 6 correções do parecer v8 aplicadas. 16/16 vídeos em 4K vertical (2160x3840), padrão oficial render_dep.py (Inter SemiBold minúscula + Anton MAIÚSCULA branca com sombra #002279) e MARCOS FIEL no topo dos 8 cortes de palco; M09 em trecho contínuo sem salto seco; M10, M12 e D04 enxugados para <= 72,2s; D12 corrigido para Vitória (Sorocaba); D15 (Laís), D16 (Fábio) e D17 (Beatrice) 100% IAM/Confronto inéditos com recorte fechado limpo acima do crachá, sem borrão, sem repetição e áudio -14 LUFS / True Peak <= -1,5 dBTP. Hoje 25/12 entram 2 reels (18:00 Marcos + 20:00 Depoimento); de 26/12 a 01/01 entram 3 posts/dia (12:00 estático/carrossel + 18:00 palco Marcos + 20:30 depoimento). 7 artes/carrosséis, D07 e demais capas congelados da v8.",
+    "aviso": "v10 (25/12 a 01/01): Os 5 ajustes cirúrgicos do parecer v9 aplicados, mantendo as 18 peças + 16 capas + 7 artes/carrosséis congelados intactos. D12 (Vitória e esposo) com recorte fechado limpo acima do crachá/cordão (sem borrão); D15 (Laís), D16 (Fábio) e D17 (Beatrice) re-renderizados no padrão oficial RV14 (Inter SemiBold 104 + Anton 205 branco puro com sombra #002279, zero tarja/fundo e zero scrim no D17); D16 (Fábio) com recorte fechado acima do microfone e cordão, abertura limpa sem fala cortada e legenda sem travessão; MP4 web do M14 re-encodado com True Peak <= -1,5 dBTP (master 4K preservado). Todos os 16 vídeos em 4K vertical (2160x3840, -14 LUFS, True Peak <= -1,5 dBTP).",
     "estilos": {
       "N/A": "Padrão IAM"
     },
@@ -162,7 +162,7 @@
         }
       ],
       "video": "m/D16.mp4?v=v9",
-      "legenda": "Para o Fábio, a Imersão foi um verdadeiro divisor de águas — a resposta que ele e a família buscavam em oração para identificar bloqueios e avançar para o próximo nível.\n\nQuando você decide desbloquear o que te trava, o crescimento destrava junto.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
+      "legenda": "Para o Fábio, a Imersão foi um verdadeiro divisor de águas, a resposta que ele e a família buscavam em oração para identificar bloqueios e avançar para o próximo nível.\n\nQuando você decide desbloquear o que te trava, o crescimento destrava junto.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
       "status": "Novo 4K v9 (Fábio · inédito IAM · recorte fechado limpo · Inter+Anton + capa_depoimento.py)"
     },
     {
