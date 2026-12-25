@@ -1,12 +1,12 @@
 {
  "meta": {
   "slug": "iam-2026-12-fim-de-ano",
-  "rev": "v6",
+  "rev": "v7",
   "conta": "@iamtreinamentos",
-  "titulo": "IAM · Grade Fim de Ano v6 (19/12 a 01/01)",
+  "titulo": "IAM · Grade Fim de Ano v7 (19/12 a 01/01)",
   "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (26 peças · 10 artes + 16 vídeos 4K)",
   "fuso": "Horário de Brasília",
-  "aviso": "v6: 13 peças aprovadas mantidas intactas (D01, S1, D02, D07, S6, C6, S7, C7 aprovadas pela Lider; C2, S3, C5, D06, D08 aprovadas pela Ni). C1 lâmina 1 com o título reposicionado e as duas mãos livres. Depoimentos D09 e D14 retirados da grade. D04 com emenda contínua e fechamento completo em \"experiência maravilhosa\". D12 reenquadrado sem o topo preto vazio, sem a repetição da frase de abertura e com capa do empresário alinhada ao título. Cortes do Marcos M06 a M14 no palco, reenquadrados com rastreamento, com início e fim em frases completas, legendas brancas revisadas no áudio e sem a barra azul-marinho e dourada. Capas novas em M11, M12 e D12. Todos os vídeos têm masters em 4K vertical (2160x3840, -14 LUFS, cor bruta). O player aqui carrega versão leve para aprovação rápida no celular.",
+  "aviso": "v7: 21 peças aprovadas e congeladas intactas. Ajustes só em M06 (fecha em \"a gente só não tira Ele.\" e capa sem legenda queimada), M09 (abre em \"Aqueles que não fazem ideia do que tá fazendo aqui.\" e sem a interação solta com a plateia), M11 (fecha em \"Vocês vão descobrir que não.\") e M13 (a legenda \"Só que algo começou a queimar meu coração.\" aparece uma única vez). Masters 4K vertical 2160x3840, -14 LUFS, cor bruta.",
   "estilos": {
    "N/A": "Padrão IAM"
   },
@@ -158,11 +158,11 @@
    "capas": [
     {
      "v": "v6",
-     "src": "m/M06_capa.jpg?v=v6",
+     "src": "m/M06_capa.jpg?v=v7",
      "label": "Capa"
     }
    ],
-   "video": "m/M06.mp4?v=v6",
+   "video": "m/M06.mp4?v=v7",
    "legenda": "Aqui dentro da IAM, a gente não mistura Deus em nada que a gente faz. A gente só não tira Ele.\n\nVéspera de Natal: que Ele esteja presente na sua mesa e nas suas decisões.\n\n#iamtreinamentos #marcosfiel #natal #fe"
   },
   {
@@ -274,7 +274,7 @@
      "label": "Capa"
     }
    ],
-   "video": "m/M09.mp4?v=v6",
+   "video": "m/M09.mp4?v=v7",
    "legenda": "Não importa de qual grupo você faz parte: se você abrir o seu coração, você vai sair daqui transformado.\n\n#iamtreinamentos #marcosfiel #transformacao #2027"
   },
   {
@@ -344,7 +344,7 @@
      "label": "Capa"
     }
    ],
-   "video": "m/M11.mp4?v=v6",
+   "video": "m/M11.mp4?v=v7",
    "legenda": "Por que algumas pessoas têm muito resultado com as mesmas 24 horas? Marcos começou a estudar a mente humana para responder isso.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027"
   },
   {
@@ -431,7 +431,7 @@
      "label": "Capa"
     }
    ],
-   "video": "m/M13.mp4?v=v6",
+   "video": "m/M13.mp4?v=v7",
    "legenda": "Marcos fez o mesmo treinamento sete vezes até algo começar a queimar no coração: todos precisam conhecer isso.\n\nNa virada do ano, a constância vale mais do que a pressa.\n\n#iamtreinamentos #marcosfiel #constancia #2027"
   },
   {
