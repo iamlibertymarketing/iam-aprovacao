@@ -1,12 +1,12 @@
 {
   "meta": {
     "slug": "iam-2026-12-fim-de-ano",
-    "rev": "v8",
+    "rev": "v9",
     "conta": "@iamtreinamentos",
-    "titulo": "IAM · Grade Fim de Ano v8 (25/12 a 01/01)",
+    "titulo": "IAM · Grade Fim de Ano v9 (25/12 a 01/01)",
     "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (23 peças · 7 artes + 8 palco Marcos 4K + 8 depoimentos 4K)",
     "fuso": "Horário de Brasília",
-    "aviso": "v8 (25/12 a 01/01): Hoje 25/12 entram 2 reels (18:00 Marcos + 20:00 Depoimento), pois o estático de Natal em collab com a Liberty já subiu às 07:00. De 26/12 a 01/01: 3 posts/dia (12:00 estático/carrossel + 18:00 palco Marcos + 20:30 depoimento). Zero repetição com o feed ao vivo (D01 Robinson e D02 Oliva removidos por já estarem publicados no @iamtreinamentos). Todas as 6 peças já aprovadas e ainda não postadas foram antecipadas/preservadas (D07, S1, S6, C6, S7, C7). Todas as 8 capas de depoimento regeneradas no padrão oficial capa_depoimento.py; 8 capas de palco do Marcos com estilos variados dentro da IDV da IAM e sem legenda queimada. Masters 4K vertical 2160x3840, -14 LUFS, cor bruta.",
+    "aviso": "v9 (25/12 a 01/01): Todas as 6 correções do parecer v8 aplicadas. 16/16 vídeos em 4K vertical (2160x3840), padrão oficial render_dep.py (Inter SemiBold minúscula + Anton MAIÚSCULA branca com sombra #002279) e MARCOS FIEL no topo dos 8 cortes de palco; M09 em trecho contínuo sem salto seco; M10, M12 e D04 enxugados para <= 72,2s; D12 corrigido para Vitória (Sorocaba); D15 (Laís), D16 (Fábio) e D17 (Beatrice) 100% IAM/Confronto inéditos com recorte fechado limpo acima do crachá, sem borrão, sem repetição e áudio -14 LUFS / True Peak <= -1,5 dBTP. Hoje 25/12 entram 2 reels (18:00 Marcos + 20:00 Depoimento); de 26/12 a 01/01 entram 3 posts/dia (12:00 estático/carrossel + 18:00 palco Marcos + 20:30 depoimento). 7 artes/carrosséis, D07 e demais capas congelados da v8.",
     "estilos": {
       "N/A": "Padrão IAM"
     },
@@ -30,9 +30,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M07.mp4?v=v6",
+      "video": "m/M07.mp4?v=v9",
       "legenda": "Sempre que uma nova estação chega, o Senhor prepara novas mesas para a gente sentar.\n\nQue este Natal seja o início de um novo tempo na sua vida.\n\n#iamtreinamentos #marcosfiel #natal #novotempo",
-      "status": "Capa v8 (IDV palco IAM sem legenda queimada) · Master 4K pronto"
+      "status": "Capa v9 (IDV palco IAM sem legenda queimada) · Master 4K pronto · 4K v9 Inter+Anton"
     },
     {
       "id": "D07",
@@ -87,9 +87,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M08.mp4?v=v6",
+      "video": "m/M08.mp4?v=v9",
       "legenda": "Se você permitir a presença de Deus, Ele vai mudar a sua vida.\n\n#iamtreinamentos #marcosfiel #fe #presencadedeus",
-      "status": "Capa v8 (IDV editorial pílula) · Master 4K pronto"
+      "status": "Capa v9 (IDV editorial pílula) · Master 4K pronto · 4K v9 Inter+Anton"
     },
     {
       "id": "D06",
@@ -104,9 +104,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D06.mp4?v=v5",
-      "legenda": "Ela achava que o cliente se afastava por causa do governo. O Marcos mostrou um outro caminho, simples e claro.\n\n\"É tudo tão simples e a gente faz um bicho de sete cabeças.\"\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Ajustado/Aprovado Filtro Final v5 · capa padronizada capa_depoimento.py"
+      "video": "m/D06.mp4?v=v9",
+      "legenda": "Ela achava que o cliente se afastava por causa do governo. O Marcos mostrou um outro caminho, direto ao ponto.\n\n\"É tudo tão direto e a gente faz um bicho de sete cabeças.\"\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Revisado v9 (4K Inter+Anton · legenda ajustada · capa congelada v8)"
     },
     {
       "id": "C1",
@@ -144,26 +144,26 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M09.mp4?v=v7",
+      "video": "m/M09.mp4?v=v9",
       "legenda": "Não importa de qual grupo você faz parte: se você abrir o seu coração, você vai sair daqui transformado.\n\n#iamtreinamentos #marcosfiel #transformacao #2027",
-      "status": "Ajustado v7 · capa v8 (IDV duotone + destaque branco)"
+      "status": "Ajustado v9 · capa v9 (IDV duotone + destaque branco) · 4K v9 Inter+Anton"
     },
     {
       "id": "D16",
       "data": "2026-12-27",
       "hora": "20:30",
       "formato": "Reel 4K · Depoimento (Padrão IAM)",
-      "titulo": "Depoimento 4K · Empresário · Uma nova visão na Imersão Acorde Sua Mente",
+      "titulo": "Depoimento 4K · Fábio · Um verdadeiro divisor de águas na Imersão",
       "capas": [
         {
-          "v": "v8",
-          "src": "m/D16_capa.jpg?v=v8",
+          "v": "v9",
+          "src": "m/D16_capa.jpg?v=v9",
           "label": "Capa"
         }
       ],
-      "video": "m/D16.mp4?v=v8",
-      "legenda": "Ele decidiu se desafiar, buscar conhecimento e conhecer a IAM pelo Instagram. Saiu da Imersão Acorde Sua Mente entendendo os próprios bloqueios e com uma nova visão para se ressignificar.\n\nQuando você decide parar de adiar e entra no ambiente certo, tudo ganha outra direção.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
-      "status": "Novo 4K v8 (inédito · padrão render_dep.py + capa_depoimento.py)"
+      "video": "m/D16.mp4?v=v9",
+      "legenda": "Para o Fábio, a Imersão foi um verdadeiro divisor de águas — a resposta que ele e a família buscavam em oração para identificar bloqueios e avançar para o próximo nível.\n\nQuando você decide desbloquear o que te trava, o crescimento destrava junto.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
+      "status": "Novo 4K v9 (Fábio · inédito IAM · recorte fechado limpo · Inter+Anton + capa_depoimento.py)"
     },
     {
       "id": "C5",
@@ -201,9 +201,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M10.mp4?v=v6",
+      "video": "m/M10.mp4?v=v9",
       "legenda": "Marcos conta como passou anos começando e parando cursos, achando que mais teoria traria mais resultado.\n\n#iamtreinamentos #marcosfiel #mentalidade #resultado",
-      "status": "Capa v8 (IDV ciano IAM + vinheta escura) · Master 4K pronto"
+      "status": "Capa v9 (IDV ciano IAM + vinheta escura) · Master 4K pronto · 4K v9 Inter+Anton"
     },
     {
       "id": "D15",
@@ -213,14 +213,14 @@
       "titulo": "Depoimento 4K · Laís · Coragem para tomar decisões na Imersão Acorde Sua Mente",
       "capas": [
         {
-          "v": "v8",
-          "src": "m/D15_capa.jpg?v=v8",
+          "v": "v9",
+          "src": "m/D15_capa.jpg?v=v9",
           "label": "Capa"
         }
       ],
-      "video": "m/D15.mp4?v=v8",
+      "video": "m/D15.mp4?v=v9",
       "legenda": "Três dias na Imersão Acorde Sua Mente bastaram para a Laís identificar um bloqueio de autoimagem, destravar por dentro e ganhar coragem para tomar decisões que antes ela não tomaria.\n\nClareza muda a postura. Postura muda o destino.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
-      "status": "Novo 4K v8 (inédito · padrão render_dep.py + capa_depoimento.py)"
+      "status": "Novo 4K v9 (Laís · inédito IAM · recorte fechado limpo · Inter+Anton + capa_depoimento.py)"
     },
     {
       "id": "S6",
@@ -251,16 +251,16 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M11.mp4?v=v7",
+      "video": "m/M11.mp4?v=v9",
       "legenda": "Por que algumas pessoas têm muito resultado com as mesmas 24 horas? Marcos começou a estudar a mente humana para responder isso.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027",
-      "status": "Ajustado v7 · capa v8 (IDV marca d'água 24H + pílula)"
+      "status": "Ajustado v9 · capa v9 (IDV marca d'água 24H + pílula) · 4K v9 Inter+Anton"
     },
     {
       "id": "D12",
       "data": "2026-12-29",
       "hora": "20:30",
       "formato": "Reel 4K · Depoimento (RV14)",
-      "titulo": "Depoimento 4K · Empresário · A melhor decisão da minha vida",
+      "titulo": "Depoimento 4K · Vitória (Sorocaba) · A melhor decisão da minha vida",
       "capas": [
         {
           "v": "v8",
@@ -268,9 +268,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D12.mp4?v=v6b",
-      "legenda": "Ele voltou ao IAM depois de 2022 e conta por que a experiência e a energia da Imersão são totalmente diferentes.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Ajustado v6b (Sorocaba, substituiu Dalete) · capa padronizada capa_depoimento.py"
+      "video": "m/D12.mp4?v=v9",
+      "legenda": "Vitória voltou de Sorocaba com o esposo para viver mais uma vez a Imersão Acorde Sua Mente depois de 2022 e conta por que a experiência e a energia da IAM são totalmente diferentes.\n\nQuando você escolhe o ambiente certo, o desbloqueio acontece de verdade.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Revisado v9 (4K Inter+Anton · Vitória/Sorocaba · transcrição e legenda corrigidas)"
     },
     {
       "id": "C6",
@@ -308,9 +308,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M12.mp4?v=v6",
+      "video": "m/M12.mp4?v=v9",
       "legenda": "Em 2016, Marcos sabia fazer dinheiro, mas não sabia multiplicar. A diferença entre fazer e multiplicar muda o futuro da sua família.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027",
-      "status": "Capa v8 (IDV Inter + Anton com A sutil) · Master 4K pronto"
+      "status": "Capa v9 (IDV Inter + Anton com A sutil) · Master 4K pronto · 4K v9 Inter+Anton"
     },
     {
       "id": "D08",
@@ -325,9 +325,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D08.mp4?v=v5",
+      "video": "m/D08.mp4?v=v9",
       "legenda": "Bianca Agostini conta por que acredita que o Confronto deveria ser de utilidade pública e como o Acorde Sua Mente já foi um despertar para ela e sua equipe.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Ajustado/Aprovado Filtro Final v5 · capa padronizada capa_depoimento.py"
+      "status": "Ajustado/Aprovado Filtro Final v9 · capa padronizada capa_depoimento.py · 4K v9 Inter+Anton"
     },
     {
       "id": "S7",
@@ -358,9 +358,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M13.mp4?v=v7",
+      "video": "m/M13.mp4?v=v9",
       "legenda": "Marcos fez o mesmo treinamento sete vezes até algo começar a queimar no coração: todos precisam conhecer isso.\n\nNa virada do ano, a constância vale mais do que a pressa.\n\n#iamtreinamentos #marcosfiel #constancia #2027",
-      "status": "Ajustado v7 · capa v8 (IDV statement navy) · Master 4K pronto"
+      "status": "Ajustado v9 · capa v9 (IDV statement navy) · Master 4K pronto · 4K v9 Inter+Anton"
     },
     {
       "id": "D04",
@@ -375,9 +375,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D04.mp4?v=v6",
+      "video": "m/D04.mp4?v=v9",
       "legenda": "Depois da experiência no IAM, Graziele conta os resultados que nunca imaginou ter: novas parcerias, networking fortalecido e um divisor de águas na vida profissional.\n\nA próxima turma da Imersão Acorde Sua Mente está chegando.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Ajustado v6 · capa padronizada capa_depoimento.py"
+      "status": "Ajustado v9 · capa padronizada capa_depoimento.py · 4K v9 Inter+Anton"
     },
     {
       "id": "C7",
@@ -416,26 +416,26 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M14.mp4?v=v6",
+      "video": "m/M14.mp4?v=v9",
       "legenda": "Marcos contou pro Tiago no avião: eu não estou indo fazer um treinamento com quem tem teoria, estou indo com quem tem resultado.\n\nPrimeiro dia de 2027: aprenda com quem já chegou lá.\n\n#iamtreinamentos #marcosfiel #anonovo #2027",
-      "status": "Capa v8 (IDV abertura 2027 + pílula) · Master 4K pronto"
+      "status": "Capa v9 (IDV abertura 2027 + pílula) · Master 4K pronto · 4K v9 Inter+Anton"
     },
     {
       "id": "D17",
       "data": "2027-01-01",
       "hora": "20:30",
       "formato": "Reel 4K · Depoimento (Padrão IAM)",
-      "titulo": "Depoimento 4K · Aluna Confronto · Hoje a situação tá diferente",
+      "titulo": "Depoimento 4K · Beatrice · Pequenas escolhas que fazem toda a diferença",
       "capas": [
         {
-          "v": "v8",
-          "src": "m/D17_capa.jpg?v=v8",
+          "v": "v9",
+          "src": "m/D17_capa.jpg?v=v9",
           "label": "Capa"
         }
       ],
-      "video": "m/D17.mp4?v=v8",
-      "legenda": "Dez dias depois do Confronto, ela já sente a diferença: no trabalho, em casa e na forma de se posicionar diante do que vem pela frente.\n\nO resultado de um processo de verdade não é um dia de euforia. É perceber, na rotina, aquilo que antes travava e agora anda.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
-      "status": "Novo 4K v8 (inédito · padrão render_dep.py + capa_depoimento.py)"
+      "video": "m/D17.mp4?v=v9",
+      "legenda": "Dez dias depois da Imersão, a Beatrice já vive mudanças concretas na rotina: retomou a leitura, organizou o dia, passou a cuidar mais de si e cortou o que já não agregava.\n\nPequenas escolhas diárias constroem clareza e consciência sobre onde você quer chegar.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
+      "status": "Novo 4K v9 (Beatrice · inédito IAM/Confronto · Inter+Anton + capa_depoimento.py)"
     }
   ]
 }
