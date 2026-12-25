@@ -1,12 +1,12 @@
 {
  "meta": {
   "slug": "iam-2026-12-fim-de-ano",
-  "rev": "v5",
+  "rev": "v6",
   "conta": "@iamtreinamentos",
-  "titulo": "IAM · Grade Fim de Ano v5 (19/12 a 01/01)",
-  "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (28 peças · 10 artes + 18 vídeos 4K)",
+  "titulo": "IAM · Grade Fim de Ano v6 (19/12 a 01/01)",
+  "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (26 peças · 10 artes + 16 vídeos 4K)",
   "fuso": "Horário de Brasília",
-  "aviso": "v5: 8 peças aprovadas na v4 mantidas intactas (D01, S1, D02, D07, S6, C6, S7, C7). Artes C1, C2, S3 e C5 ajustadas. Depoimentos D04, D06, D08, D09, D12 e D14 ajustados. Cortes do Marcos M06 a M14 refeitos como cortes de palco, com legenda branca limpa, sem a barra azul-marinho e dourada. Os depoimentos D10, D11 e D13 foram para o @libertymentoria. Todos os vídeos têm masters em 4K vertical (2160x3840, -14 LUFS, cor bruta). O player aqui carrega versão leve para aprovação rápida no celular.",
+  "aviso": "v6: 13 peças aprovadas mantidas intactas (D01, S1, D02, D07, S6, C6, S7, C7 aprovadas pela Lider; C2, S3, C5, D06, D08 aprovadas pela Ni). C1 lâmina 1 com o título reposicionado e as duas mãos livres. Depoimentos D09 e D14 retirados da grade. D04 com emenda contínua e fechamento completo em \"experiência maravilhosa\". D12 reenquadrado sem o topo preto vazio, sem a repetição da frase de abertura e com capa do empresário alinhada ao título. Cortes do Marcos M06 a M14 no palco, reenquadrados com rastreamento, com início e fim em frases completas, legendas brancas revisadas no áudio e sem a barra azul-marinho e dourada. Capas novas em M11, M12 e D12. Todos os vídeos têm masters em 4K vertical (2160x3840, -14 LUFS, cor bruta). O player aqui carrega versão leve para aprovação rápida no celular.",
   "estilos": {
    "N/A": "Padrão IAM"
   },
@@ -22,11 +22,11 @@
    "data": "2026-12-19",
    "hora": "20:00",
    "formato": "Carrossel",
-   "titulo": "Carrossel · 15 perguntas para fechar o seu 2026 (L1 nova)",
+   "titulo": "Carrossel · 15 perguntas para fechar o seu 2026 (L1 com as mãos livres)",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/C1_l1.jpg?v=v5",
+     "v": "v6",
+     "src": "m/C1_l1.jpg?v=v6",
      "label": "Lâmina 1"
     }
    ],
@@ -126,12 +126,12 @@
    "titulo": "Depoimento 4K · Graziele Silva · Resultados, novas parcerias e gratidão",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/D04_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/D04_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/D04.mp4?v=v5",
+   "video": "m/D04.mp4?v=v6",
    "legenda": "Depois da experiência no IAM, Graziele conta os resultados que nunca imaginou ter: novas parcerias, networking fortalecido e um divisor de águas na vida profissional.\n\nA próxima turma da Imersão Acorde Sua Mente está chegando.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
   },
   {
@@ -157,12 +157,12 @@
    "titulo": "Reel 4K Marcos no palco · A gente só não tira Ele",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M06_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M06_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M06.mp4?v=v5",
+   "video": "m/M06.mp4?v=v6",
    "legenda": "Aqui dentro da IAM, a gente não mistura Deus em nada que a gente faz. A gente só não tira Ele.\n\nVéspera de Natal: que Ele esteja presente na sua mesa e nas suas decisões.\n\n#iamtreinamentos #marcosfiel #natal #fe"
   },
   {
@@ -204,12 +204,12 @@
    "titulo": "Reel 4K Marcos no palco · O Senhor prepara novas mesas",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M07_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M07_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M07.mp4?v=v5",
+   "video": "m/M07.mp4?v=v6",
    "legenda": "Sempre que uma nova estação chega, o Senhor prepara novas mesas para a gente sentar.\n\nQue este Natal seja o início de um novo tempo na sua vida.\n\n#iamtreinamentos #marcosfiel #natal #novotempo"
   },
   {
@@ -237,12 +237,12 @@
    "titulo": "Reel 4K Marcos no palco · A presença de Deus muda a sua vida",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M08_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M08_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M08.mp4?v=v5",
+   "video": "m/M08.mp4?v=v6",
    "legenda": "Se você permitir a presença de Deus, Ele vai mudar a sua vida.\n\n#iamtreinamentos #marcosfiel #fe #presencadedeus"
   },
   {
@@ -269,29 +269,13 @@
    "titulo": "Reel 4K Marcos no palco · Não importa de qual grupo você faz parte",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M09_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M09_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M09.mp4?v=v5",
+   "video": "m/M09.mp4?v=v6",
    "legenda": "Não importa de qual grupo você faz parte: se você abrir o seu coração, você vai sair daqui transformado.\n\n#iamtreinamentos #marcosfiel #transformacao #2027"
-  },
-  {
-   "id": "D09",
-   "data": "2026-12-27",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Natália · Três dias transformadores na Imersão Acorde Sua Mente",
-   "capas": [
-    {
-     "v": "v5",
-     "src": "m/D09_capa.jpg?v=v5",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D09.mp4?v=v5",
-   "legenda": "Natália participou da Imersão Acorde Sua Mente e identificou os bloqueios de autoimagem que quer desbloquear de uma vez por todas.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
   },
   {
    "id": "C5",
@@ -323,12 +307,12 @@
    "titulo": "Reel 4K Marcos no palco · Teoria não gera resultado",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M10_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M10_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M10.mp4?v=v5",
+   "video": "m/M10.mp4?v=v6",
    "legenda": "Marcos conta como passou anos começando e parando cursos, achando que mais teoria traria mais resultado.\n\n#iamtreinamentos #marcosfiel #mentalidade #resultado"
   },
   {
@@ -355,12 +339,12 @@
    "titulo": "Reel 4K Marcos no palco · Mesmas 24 horas, resultados diferentes",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M11_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M11_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M11.mp4?v=v5",
+   "video": "m/M11.mp4?v=v6",
    "legenda": "Por que algumas pessoas têm muito resultado com as mesmas 24 horas? Marcos começou a estudar a mente humana para responder isso.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027"
   },
   {
@@ -391,15 +375,15 @@
    "data": "2026-12-30",
    "hora": "17:00",
    "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Não é quanto você recebe, é quanto você multiplica",
+   "titulo": "Reel 4K Marcos no palco · Quanto você multiplica importa mais do que quanto você recebe",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M12_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M12_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M12.mp4?v=v5",
+   "video": "m/M12.mp4?v=v6",
    "legenda": "Em 2016, Marcos sabia fazer dinheiro, mas não sabia multiplicar. A diferença entre fazer e multiplicar muda o futuro da sua família.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027"
   },
   {
@@ -410,12 +394,12 @@
    "titulo": "Depoimento 4K · Empresário · A melhor decisão da minha vida",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/D12_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/D12_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/D12.mp4?v=v5",
+   "video": "m/D12.mp4?v=v6",
    "legenda": "Ele voltou ao IAM depois de 2022 e conta por que a experiência e a energia da Imersão são totalmente diferentes.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
   },
   {
@@ -442,12 +426,12 @@
    "titulo": "Reel 4K Marcos no palco · Sete vezes, com constância",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M13_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M13_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M13.mp4?v=v5",
+   "video": "m/M13.mp4?v=v6",
    "legenda": "Marcos fez o mesmo treinamento sete vezes até algo começar a queimar no coração: todos precisam conhecer isso.\n\nNa virada do ano, a constância vale mais do que a pressa.\n\n#iamtreinamentos #marcosfiel #constancia #2027"
   },
   {
@@ -482,29 +466,13 @@
    "titulo": "Reel 4K Marcos no palco · Aprenda com quem tem resultado",
    "capas": [
     {
-     "v": "v5",
-     "src": "m/M14_capa.jpg?v=v5",
+     "v": "v6",
+     "src": "m/M14_capa.jpg?v=v6",
      "label": "Capa"
     }
    ],
-   "video": "m/M14.mp4?v=v5",
+   "video": "m/M14.mp4?v=v6",
    "legenda": "Marcos contou pro Tiago no avião: eu não estou indo fazer um treinamento com quem tem teoria, estou indo com quem tem resultado.\n\nPrimeiro dia de 2027: aprenda com quem já chegou lá.\n\n#iamtreinamentos #marcosfiel #anonovo #2027"
-  },
-  {
-   "id": "D14",
-   "data": "2027-01-01",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Empresário · O que é sucesso pra você?",
-   "capas": [
-    {
-     "v": "v5",
-     "src": "m/D14_capa.jpg?v=v5",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D14.mp4?v=v5",
-   "legenda": "No primeiro dia de 2027, uma pergunta: o que é sucesso? Pilares bem definidos, rede de apoio e transbordar na vida das pessoas.\n\nFeliz Ano Novo.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
   }
  ]
 }
