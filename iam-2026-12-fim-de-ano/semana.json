@@ -1,478 +1,441 @@
 {
- "meta": {
-  "slug": "iam-2026-12-fim-de-ano",
-  "rev": "v7",
-  "conta": "@iamtreinamentos",
-  "titulo": "IAM · Grade Fim de Ano v7 (19/12 a 01/01)",
-  "periodo": "Sáb 19/12/2026 a Sex 01/01/2027 (26 peças · 10 artes + 16 vídeos 4K)",
-  "fuso": "Horário de Brasília",
-  "aviso": "v7: 21 peças aprovadas e congeladas intactas. Ajustes só em M06 (fecha em \"a gente só não tira Ele.\" e capa sem legenda queimada), M09 (abre em \"Aqueles que não fazem ideia do que tá fazendo aqui.\" e sem a interação solta com a plateia), M11 (fecha em \"Vocês vão descobrir que não.\") e M13 (a legenda \"Só que algo começou a queimar meu coração.\" aparece uma única vez). Masters 4K vertical 2160x3840, -14 LUFS, cor bruta.",
-  "estilos": {
-   "N/A": "Padrão IAM"
+  "meta": {
+    "slug": "iam-2026-12-fim-de-ano",
+    "rev": "v8",
+    "conta": "@iamtreinamentos",
+    "titulo": "IAM · Grade Fim de Ano v8 (25/12 a 01/01)",
+    "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (23 peças · 7 artes + 8 palco Marcos 4K + 8 depoimentos 4K)",
+    "fuso": "Horário de Brasília",
+    "aviso": "v8 (25/12 a 01/01): Hoje 25/12 entram 2 reels (18:00 Marcos + 20:00 Depoimento), pois o estático de Natal em collab com a Liberty já subiu às 07:00. De 26/12 a 01/01: 3 posts/dia (12:00 estático/carrossel + 18:00 palco Marcos + 20:30 depoimento). Zero repetição com o feed ao vivo (D01 Robinson e D02 Oliva removidos por já estarem publicados no @iamtreinamentos). Todas as 6 peças já aprovadas e ainda não postadas foram antecipadas/preservadas (D07, S1, S6, C6, S7, C7). Todas as 8 capas de depoimento regeneradas no padrão oficial capa_depoimento.py; 8 capas de palco do Marcos com estilos variados dentro da IDV da IAM e sem legenda queimada. Masters 4K vertical 2160x3840, -14 LUFS, cor bruta.",
+    "estilos": {
+      "N/A": "Padrão IAM"
+    },
+    "legenda_capas": "",
+    "sem_faixa": true,
+    "rotulo": "Aguardando decisão",
+    "cachebust": true
   },
-  "legenda_capas": "",
-  "sem_faixa": true,
-  "rotulo": "Aguardando decisão",
-  "cachebust": true
- },
- "feed": [],
- "items": [
-  {
-   "id": "C1",
-   "data": "2026-12-19",
-   "hora": "20:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · 15 perguntas para fechar o seu 2026 (L1 com as mãos livres)",
-   "capas": [
+  "feed": [],
+  "items": [
     {
-     "v": "v6",
-     "src": "m/C1_l1.jpg?v=v6",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/C1_l2.jpg?v=v5",
-    "m/C1_l3.jpg?v=v5",
-    "m/C1_l4.jpg?v=v5",
-    "m/C1_l5.jpg?v=v5",
-    "m/C1_l6.jpg?v=v5"
-   ],
-   "legenda": "Dezembro costuma vir com lista de metas pronta e pouca reflexão sobre o ano que está acabando. O resultado é conhecido: a mesma promessa reaparece em janeiro com outra data.\n\nFechar bem um ano começa por olhar com honestidade para o que aconteceu, sem drama e sem desculpa. O que deu fruto merece ser repetido. O que travou precisa de nome, porque só se corrige aquilo que se enxerga.\n\nReserve uma hora sem celular, de preferência longe da rotina, e anote. A clareza que você ganha agora economiza meses de 2027.\n\n#iamtreinamentos #inteligenciaemocional #planejamento2027 #empresarios #fimdeano"
-  },
-  {
-   "id": "D01",
-   "data": "2026-12-19",
-   "hora": "22:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Robinson · Propósito, família e negócios",
-   "capas": [
+      "id": "M07",
+      "data": "2026-12-25",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · O Senhor prepara novas mesas",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M07_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M07.mp4?v=v6",
+      "legenda": "Sempre que uma nova estação chega, o Senhor prepara novas mesas para a gente sentar.\n\nQue este Natal seja o início de um novo tempo na sua vida.\n\n#iamtreinamentos #marcosfiel #natal #novotempo",
+      "status": "Capa v8 (IDV palco IAM sem legenda queimada) · Master 4K pronto"
+    },
     {
-     "v": "v2",
-     "src": "m/D01_capa.jpg?v=v2-full-38",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D01.mp4?v=v3-full-38",
-   "legenda": "Sem clareza de propósito e sobrecarregado na rotina, Robinson encontrou no treinamento do IAM o ajuste prático que destravou sua família e seus negócios.\n\nA próxima turma da Imersão Acorde Sua Mente está chegando.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "S1",
-   "data": "2026-12-20",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · Você é maior do que qualquer circunstância",
-   "capas": [
+      "id": "D07",
+      "data": "2026-12-25",
+      "hora": "20:00",
+      "formato": "Reel 4K · Depoimento (RV14)",
+      "titulo": "Depoimento 4K · Empresário · Ambiente de alta performance",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D07_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D07.mp4?v=v3-full-38",
+      "legenda": "Estar na mesa certa acelera anos de aprendizado. Confira o depoimento de quem viveu a experiência de perto.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Já aprovado antes · antecipado (capa padronizada capa_depoimento.py)"
+    },
     {
-     "v": "v2",
-     "src": "m/S1_l1.jpg?v=v2-full-38",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/S1_l2.jpg?v=v2-full-38",
-    "m/S1_l3.jpg?v=v2-full-38",
-    "m/S1_l4.jpg?v=v2-full-38",
-    "m/S1_l5.jpg?v=v2-full-38",
-    "m/S1_l6.jpg?v=v2-full-38"
-   ],
-   "legenda": "Você é maior do que qualquer circunstância.\n\nTodo fim de ano aparece uma lista de justificativas para esperar o cenário melhorar. Mas o cenário lá fora nunca vai entregar o governo que depende das suas decisões aqui dentro.\n\nNão espere nada de 2027. Faça de 2027 um ano excelente · com mente desperta, fé firme, ambiente certo e execução diária.\n\nSalve este carrossel e envie para quem vai construir um 2027 extraordinário com você.",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "D02",
-   "data": "2026-12-20",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Oliva · Confronto e posicionamento",
-   "capas": [
+      "id": "S1",
+      "data": "2026-12-26",
+      "hora": "12:00",
+      "formato": "Carrossel",
+      "titulo": "Carrossel · Você é maior do que qualquer circunstância",
+      "capas": [
+        {
+          "v": "v2",
+          "src": "m/S1_l1.jpg?v=v2-full-38",
+          "label": "Lâmina 1"
+        }
+      ],
+      "slides": [
+        "m/S1_l2.jpg?v=v2-full-38",
+        "m/S1_l3.jpg?v=v2-full-38",
+        "m/S1_l4.jpg?v=v2-full-38",
+        "m/S1_l5.jpg?v=v2-full-38",
+        "m/S1_l6.jpg?v=v2-full-38"
+      ],
+      "legenda": "Você é maior do que qualquer circunstância.\n\nTodo fim de ano aparece uma lista de justificativas para esperar o cenário melhorar. Mas o cenário lá fora nunca vai entregar o governo que depende das suas decisões aqui dentro.\n\nNão espere nada de 2027. Faça de 2027 um ano excelente · com mente desperta, fé firme, ambiente certo e execução diária.\n\nSalve este carrossel e envie para quem vai construir um 2027 extraordinário com você.",
+      "status": "Já aprovado antes · antecipado"
+    },
     {
-     "v": "v2",
-     "src": "m/D02_capa.jpg?v=v2-full-38",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D02.mp4?v=v3-full-38",
-   "legenda": "Quando o posicionamento muda, as decisões mudam. Veja como o ambiente certo gerou uma virada imediata na postura e nos resultados do Oliva.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "C2",
-   "data": "2026-12-21",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · 37% querem mais tempo com a família (fotos do culto IAM + família atualizada)",
-   "capas": [
+      "id": "M08",
+      "data": "2026-12-26",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · A presença de Deus muda a sua vida",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M08_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M08.mp4?v=v6",
+      "legenda": "Se você permitir a presença de Deus, Ele vai mudar a sua vida.\n\n#iamtreinamentos #marcosfiel #fe #presencadedeus",
+      "status": "Capa v8 (IDV editorial pílula) · Master 4K pronto"
+    },
     {
-     "v": "v5",
-     "src": "m/C2_l1.jpg?v=v5",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/C2_l2.jpg?v=v5",
-    "m/C2_l3.jpg?v=v5",
-    "m/C2_l4.jpg?v=v5",
-    "m/C2_l5.jpg?v=v5",
-    "m/C2_l6.jpg?v=v5"
-   ],
-   "legenda": "Passar mais tempo com a família e amigos é a segunda meta mais citada pelos brasileiros para 2026, segundo pesquisa Datafolha divulgada pela Folha em 27/12/2025 (37%).\n\nE quase todo mundo deixa essa meta para depois. O Natal é o primeiro lembrete concreto de que presença não acontece por acaso · ela se decide.\n\nAntes de pensar na próxima agenda, olhe para quem senta à sua mesa. Ouça as histórias de gerações diferentes, dê atenção inteira às crianças e faça uma foto sem pressa.\n\nCuidando de você, você cuida da família.\n\nQuem precisa da sua presença inteira neste Natal?"
-  },
-  {
-   "id": "D04",
-   "data": "2026-12-22",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Graziele Silva · Resultados, novas parcerias e gratidão",
-   "capas": [
+      "id": "D06",
+      "data": "2026-12-26",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (RV14)",
+      "titulo": "Depoimento 4K · Empresária · Um outro caminho para falar com o cliente",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D06_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D06.mp4?v=v5",
+      "legenda": "Ela achava que o cliente se afastava por causa do governo. O Marcos mostrou um outro caminho, simples e claro.\n\n\"É tudo tão simples e a gente faz um bicho de sete cabeças.\"\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Ajustado/Aprovado Filtro Final v5 · capa padronizada capa_depoimento.py"
+    },
     {
-     "v": "v6",
-     "src": "m/D04_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D04.mp4?v=v6",
-   "legenda": "Depois da experiência no IAM, Graziele conta os resultados que nunca imaginou ter: novas parcerias, networking fortalecido e um divisor de águas na vida profissional.\n\nA próxima turma da Imersão Acorde Sua Mente está chegando.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
-  },
-  {
-   "id": "S3",
-   "data": "2026-12-24",
-   "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · Véspera de Natal · A gente só não tira Ele (culto no palco louvando)",
-   "capas": [
+      "id": "C1",
+      "data": "2026-12-27",
+      "hora": "12:00",
+      "formato": "Carrossel",
+      "titulo": "Carrossel · 15 perguntas para fechar o seu 2026 (L1 com as mãos livres)",
+      "capas": [
+        {
+          "v": "v6",
+          "src": "m/C1_l1.jpg?v=v6",
+          "label": "Lâmina 1"
+        }
+      ],
+      "slides": [
+        "m/C1_l2.jpg?v=v5",
+        "m/C1_l3.jpg?v=v5",
+        "m/C1_l4.jpg?v=v5",
+        "m/C1_l5.jpg?v=v5",
+        "m/C1_l6.jpg?v=v5"
+      ],
+      "legenda": "Dezembro costuma vir com lista de metas pronta e pouca reflexão sobre o ano que está acabando. O resultado é conhecido: a mesma promessa reaparece em janeiro com outra data.\n\nFechar bem um ano começa por olhar com honestidade para o que aconteceu, sem drama e sem desculpa. O que deu fruto merece ser repetido. O que travou precisa de nome, porque só se corrige aquilo que se enxerga.\n\nReserve uma hora sem celular, de preferência longe da rotina, e anote. A clareza que você ganha agora economiza meses de 2027.\n\n#iamtreinamentos #inteligenciaemocional #planejamento2027 #empresarios #fimdeano",
+      "status": "Ajustado v6 (mãos livres, padrão baralho do ambiente)"
+    },
     {
-     "v": "v5",
-     "src": "m/S3.jpg?v=v5",
-     "label": "Arte"
-    }
-   ],
-   "legenda": "Na véspera de Natal, a correria do ano finalmente diminui o ritmo e sobra o que realmente importa: fé, família e mesa cheia de verdade.\n\nNos palcos da IAM, Marcos Fiel fala de uma fé que faz parte da rotina, das decisões e da mesa de casa. É uma fé vivida no dia a dia, presente em cada conversa e em cada abraço.\n\nQue hoje à noite você esteja inteiro com quem você ama.\n\nComente um motivo pelo qual você é grato neste fim de ano."
-  },
-  {
-   "id": "M06",
-   "data": "2026-12-24",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · A gente só não tira Ele",
-   "capas": [
+      "id": "M09",
+      "data": "2026-12-27",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · Não importa de qual grupo você faz parte",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M09_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M09.mp4?v=v7",
+      "legenda": "Não importa de qual grupo você faz parte: se você abrir o seu coração, você vai sair daqui transformado.\n\n#iamtreinamentos #marcosfiel #transformacao #2027",
+      "status": "Ajustado v7 · capa v8 (IDV duotone + destaque branco)"
+    },
     {
-     "v": "v6",
-     "src": "m/M06_capa.jpg?v=v7",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M06.mp4?v=v7",
-   "legenda": "Aqui dentro da IAM, a gente não mistura Deus em nada que a gente faz. A gente só não tira Ele.\n\nVéspera de Natal: que Ele esteja presente na sua mesa e nas suas decisões.\n\n#iamtreinamentos #marcosfiel #natal #fe"
-  },
-  {
-   "id": "D06",
-   "data": "2026-12-24",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Empresária · Um outro caminho para falar com o cliente",
-   "capas": [
+      "id": "D16",
+      "data": "2026-12-27",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (Padrão IAM)",
+      "titulo": "Depoimento 4K · Empresário · Uma nova visão na Imersão Acorde Sua Mente",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D16_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D16.mp4?v=v8",
+      "legenda": "Ele decidiu se desafiar, buscar conhecimento e conhecer a IAM pelo Instagram. Saiu da Imersão Acorde Sua Mente entendendo os próprios bloqueios e com uma nova visão para se ressignificar.\n\nQuando você decide parar de adiar e entra no ambiente certo, tudo ganha outra direção.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
+      "status": "Novo 4K v8 (inédito · padrão render_dep.py + capa_depoimento.py)"
+    },
     {
-     "v": "v5",
-     "src": "m/D06_capa.jpg?v=v5",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D06.mp4?v=v5",
-   "legenda": "Ela achava que o cliente se afastava por causa do governo. O Marcos mostrou um outro caminho, simples e claro.\n\n\"É tudo tão simples e a gente faz um bicho de sete cabeças.\"\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
-  },
-  {
-   "id": "S4",
-   "data": "2026-12-25",
-   "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · Especial de Natal em Azul IAM · O Rei nasceu simples",
-   "capas": [
+      "id": "C5",
+      "data": "2026-12-28",
+      "hora": "12:00",
+      "formato": "Carrossel",
+      "titulo": "Carrossel · 5 decisões para mudar o seu 2027 (texto reposicionado fora da foto)",
+      "capas": [
+        {
+          "v": "v5",
+          "src": "m/C5_l1.jpg?v=v5",
+          "label": "Lâmina 1"
+        }
+      ],
+      "slides": [
+        "m/C5_l2.jpg?v=v5",
+        "m/C5_l3.jpg?v=v5",
+        "m/C5_l4.jpg?v=v5",
+        "m/C5_l5.jpg?v=v5",
+        "m/C5_l6.jpg?v=v5"
+      ],
+      "legenda": "Um ano extraordinário nasce de poucas decisões firmes, tomadas antes mesmo de janeiro começar.\n\nAmbiente, governo emocional, rotina, verdade e propósito.\n\nNa Imersão Acorde Sua Mente, vemos todos os meses o que acontece quando alguém decide sair da plateia da própria vida e assumir o governo.\n\nQual dessas 5 decisões você assume primeiro para 2027? Comente o número aqui embaixo.",
+      "status": "Ajustado/Aprovado Filtro Final v5 (texto livre fora das fotos)"
+    },
     {
-     "v": "v2",
-     "src": "m/S4.jpg?v=v2-full-38",
-     "label": "Arte"
-    }
-   ],
-   "legenda": "O Rei não nasceu em um palácio. Nasceu simples, em uma manjedoura, e mudou a história da humanidade para sempre.\n\nNeste Natal, antes de qualquer meta ou plano para o próximo ano, que o centro da sua casa e da sua mesa seja Aquele que governa todas as coisas.\n\nUm Feliz Natal cheio de paz, presença e propósito para você e toda a sua família.\n\nFamília IAM Treinamentos"
-  },
-  {
-   "id": "M07",
-   "data": "2026-12-25",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · O Senhor prepara novas mesas",
-   "capas": [
+      "id": "M10",
+      "data": "2026-12-28",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · Teoria não gera resultado",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M10_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M10.mp4?v=v6",
+      "legenda": "Marcos conta como passou anos começando e parando cursos, achando que mais teoria traria mais resultado.\n\n#iamtreinamentos #marcosfiel #mentalidade #resultado",
+      "status": "Capa v8 (IDV ciano IAM + vinheta escura) · Master 4K pronto"
+    },
     {
-     "v": "v6",
-     "src": "m/M07_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M07.mp4?v=v6",
-   "legenda": "Sempre que uma nova estação chega, o Senhor prepara novas mesas para a gente sentar.\n\nQue este Natal seja o início de um novo tempo na sua vida.\n\n#iamtreinamentos #marcosfiel #natal #novotempo"
-  },
-  {
-   "id": "D07",
-   "data": "2026-12-25",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Empresário · Ambiente de alta performance",
-   "capas": [
+      "id": "D15",
+      "data": "2026-12-28",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (Padrão IAM)",
+      "titulo": "Depoimento 4K · Laís · Coragem para tomar decisões na Imersão Acorde Sua Mente",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D15_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D15.mp4?v=v8",
+      "legenda": "Três dias na Imersão Acorde Sua Mente bastaram para a Laís identificar um bloqueio de autoimagem, destravar por dentro e ganhar coragem para tomar decisões que antes ela não tomaria.\n\nClareza muda a postura. Postura muda o destino.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
+      "status": "Novo 4K v8 (inédito · padrão render_dep.py + capa_depoimento.py)"
+    },
     {
-     "v": "v2",
-     "src": "m/D07_capa.jpg?v=v2-full-38",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D07.mp4?v=v3-full-38",
-   "legenda": "Estar na mesa certa acelera anos de aprendizado. Confira o depoimento de quem viveu a experiência de perto.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "M08",
-   "data": "2026-12-26",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · A presença de Deus muda a sua vida",
-   "capas": [
+      "id": "S6",
+      "data": "2026-12-29",
+      "hora": "12:00",
+      "formato": "Estático",
+      "titulo": "Estático · O consciente faz planos. O automático executa (mantido intacto)",
+      "capas": [
+        {
+          "v": "v2",
+          "src": "m/S6.jpg?v=v2-full-38",
+          "label": "Arte"
+        }
+      ],
+      "legenda": "Você pode escrever o melhor planejamento do mundo em dezembro. Quem vai executar a sua rotina em fevereiro é a sua programação mental.\n\nEnquanto o automático não for confrontado e reprogramado, ele puxa você de volta para os mesmos resultados de sempre.\n\n2027 exige mais do que intenção. Exige mente desperta.\n\nCompartilhe com quem precisa ler isso antes da virada.",
+      "status": "Já aprovado antes · antecipado"
+    },
     {
-     "v": "v6",
-     "src": "m/M08_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M08.mp4?v=v6",
-   "legenda": "Se você permitir a presença de Deus, Ele vai mudar a sua vida.\n\n#iamtreinamentos #marcosfiel #fe #presencadedeus"
-  },
-  {
-   "id": "D08",
-   "data": "2026-12-26",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Bianca Agostini · Um ambiente de utilidade pública",
-   "capas": [
+      "id": "M11",
+      "data": "2026-12-29",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · Mesmas 24 horas, resultados diferentes",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M11_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M11.mp4?v=v7",
+      "legenda": "Por que algumas pessoas têm muito resultado com as mesmas 24 horas? Marcos começou a estudar a mente humana para responder isso.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027",
+      "status": "Ajustado v7 · capa v8 (IDV marca d'água 24H + pílula)"
+    },
     {
-     "v": "v5",
-     "src": "m/D08_capa.jpg?v=v5",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D08.mp4?v=v5",
-   "legenda": "Bianca Agostini conta por que acredita que o Confronto deveria ser de utilidade pública e como o Acorde Sua Mente já foi um despertar para ela e sua equipe.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
-  },
-  {
-   "id": "M09",
-   "data": "2026-12-27",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Não importa de qual grupo você faz parte",
-   "capas": [
+      "id": "D12",
+      "data": "2026-12-29",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (RV14)",
+      "titulo": "Depoimento 4K · Empresário · A melhor decisão da minha vida",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D12_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D12.mp4?v=v6b",
+      "legenda": "Ele voltou ao IAM depois de 2022 e conta por que a experiência e a energia da Imersão são totalmente diferentes.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Ajustado v6b (Sorocaba, substituiu Dalete) · capa padronizada capa_depoimento.py"
+    },
     {
-     "v": "v6",
-     "src": "m/M09_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M09.mp4?v=v7",
-   "legenda": "Não importa de qual grupo você faz parte: se você abrir o seu coração, você vai sair daqui transformado.\n\n#iamtreinamentos #marcosfiel #transformacao #2027"
-  },
-  {
-   "id": "C5",
-   "data": "2026-12-28",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · 5 decisões para mudar o seu 2027 (texto reposicionado fora da foto)",
-   "capas": [
+      "id": "C6",
+      "data": "2026-12-30",
+      "hora": "12:00",
+      "formato": "Carrossel",
+      "titulo": "Carrossel · Por que metas de Ano Novo morrem em fevereiro (ref cn-09)",
+      "capas": [
+        {
+          "v": "v2",
+          "src": "m/C6_l1.jpg?v=v2-full-38",
+          "label": "Lâmina 1"
+        }
+      ],
+      "slides": [
+        "m/C6_l2.jpg?v=v2-full-38",
+        "m/C6_l3.jpg?v=v2-full-38",
+        "m/C6_l4.jpg?v=v2-full-38",
+        "m/C6_l5.jpg?v=v2-full-38",
+        "m/C6_l6.jpg?v=v2-full-38"
+      ],
+      "legenda": "Todo ano a cena se repete: empolgação em dezembro, promessas em janeiro e abandono em fevereiro.\n\nMetas morrem em fevereiro quando você mantém a mesma identidade, o mesmo ambiente e nenhum método.\n\nAntes de aprender mais uma técnica, é preciso desconstruir o padrão que te manteve no mesmo lugar.\n\nEnvie este carrossel para alguém que precisa quebrar esse ciclo em 2027.",
+      "status": "Já aprovado antes · data temática preservada (pré-virada)"
+    },
     {
-     "v": "v5",
-     "src": "m/C5_l1.jpg?v=v5",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/C5_l2.jpg?v=v5",
-    "m/C5_l3.jpg?v=v5",
-    "m/C5_l4.jpg?v=v5",
-    "m/C5_l5.jpg?v=v5",
-    "m/C5_l6.jpg?v=v5"
-   ],
-   "legenda": "Um ano extraordinário nasce de poucas decisões firmes, tomadas antes mesmo de janeiro começar.\n\nAmbiente, governo emocional, rotina, verdade e propósito.\n\nNa Imersão Acorde Sua Mente, vemos todos os meses o que acontece quando alguém decide sair da plateia da própria vida e assumir o governo.\n\nQual dessas 5 decisões você assume primeiro para 2027? Comente o número aqui embaixo."
-  },
-  {
-   "id": "M10",
-   "data": "2026-12-28",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Teoria não gera resultado",
-   "capas": [
+      "id": "M12",
+      "data": "2026-12-30",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · Quanto você multiplica importa mais do que quanto você recebe",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M12_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M12.mp4?v=v6",
+      "legenda": "Em 2016, Marcos sabia fazer dinheiro, mas não sabia multiplicar. A diferença entre fazer e multiplicar muda o futuro da sua família.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027",
+      "status": "Capa v8 (IDV Inter + Anton com A sutil) · Master 4K pronto"
+    },
     {
-     "v": "v6",
-     "src": "m/M10_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M10.mp4?v=v6",
-   "legenda": "Marcos conta como passou anos começando e parando cursos, achando que mais teoria traria mais resultado.\n\n#iamtreinamentos #marcosfiel #mentalidade #resultado"
-  },
-  {
-   "id": "S6",
-   "data": "2026-12-29",
-   "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · O consciente faz planos. O automático executa (mantido intacto)",
-   "capas": [
+      "id": "D08",
+      "data": "2026-12-30",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (RV14)",
+      "titulo": "Depoimento 4K · Bianca Agostini · Um ambiente de utilidade pública",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D08_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D08.mp4?v=v5",
+      "legenda": "Bianca Agostini conta por que acredita que o Confronto deveria ser de utilidade pública e como o Acorde Sua Mente já foi um despertar para ela e sua equipe.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Ajustado/Aprovado Filtro Final v5 · capa padronizada capa_depoimento.py"
+    },
     {
-     "v": "v2",
-     "src": "m/S6.jpg?v=v2-full-38",
-     "label": "Arte"
-    }
-   ],
-   "legenda": "Você pode escrever o melhor planejamento do mundo em dezembro. Quem vai executar a sua rotina em fevereiro é a sua programação mental.\n\nEnquanto o automático não for confrontado e reprogramado, ele puxa você de volta para os mesmos resultados de sempre.\n\n2027 exige mais do que intenção. Exige mente desperta.\n\nCompartilhe com quem precisa ler isso antes da virada.",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "M11",
-   "data": "2026-12-29",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Mesmas 24 horas, resultados diferentes",
-   "capas": [
+      "id": "S7",
+      "data": "2026-12-31",
+      "hora": "12:00",
+      "formato": "Estático",
+      "titulo": "Estático · Virada 2026/2027 · 2027 VAI EXECUTAR (foto Marcos)",
+      "capas": [
+        {
+          "v": "v2",
+          "src": "m/S7.jpg?v=v2-full-38",
+          "label": "Arte"
+        }
+      ],
+      "legenda": "Último dia de 2026.\n\nHonre cada lição, cada ajuste de rota e cada pessoa que caminhou ao seu lado neste ano. Tudo o que você viveu até aqui preparou o terreno.\n\nAgora é hora de entrar em 2027 com fé, clareza e execução.\n\nObrigado por fazer parte da família IAM Treinamentos em 2026. Vamos juntos para o próximo nível!",
+      "status": "Já aprovado antes · data temática preservada (Virada)"
+    },
     {
-     "v": "v6",
-     "src": "m/M11_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M11.mp4?v=v7",
-   "legenda": "Por que algumas pessoas têm muito resultado com as mesmas 24 horas? Marcos começou a estudar a mente humana para responder isso.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027"
-  },
-  {
-   "id": "C6",
-   "data": "2026-12-30",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · Por que metas de Ano Novo morrem em fevereiro (ref cn-09)",
-   "capas": [
+      "id": "M13",
+      "data": "2026-12-31",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · Sete vezes, com constância",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M13_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M13.mp4?v=v7",
+      "legenda": "Marcos fez o mesmo treinamento sete vezes até algo começar a queimar no coração: todos precisam conhecer isso.\n\nNa virada do ano, a constância vale mais do que a pressa.\n\n#iamtreinamentos #marcosfiel #constancia #2027",
+      "status": "Ajustado v7 · capa v8 (IDV statement navy) · Master 4K pronto"
+    },
     {
-     "v": "v2",
-     "src": "m/C6_l1.jpg?v=v2-full-38",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/C6_l2.jpg?v=v2-full-38",
-    "m/C6_l3.jpg?v=v2-full-38",
-    "m/C6_l4.jpg?v=v2-full-38",
-    "m/C6_l5.jpg?v=v2-full-38",
-    "m/C6_l6.jpg?v=v2-full-38"
-   ],
-   "legenda": "Todo ano a cena se repete: empolgação em dezembro, promessas em janeiro e abandono em fevereiro.\n\nMetas morrem em fevereiro quando você mantém a mesma identidade, o mesmo ambiente e nenhum método.\n\nAntes de aprender mais uma técnica, é preciso desconstruir o padrão que te manteve no mesmo lugar.\n\nEnvie este carrossel para alguém que precisa quebrar esse ciclo em 2027.",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "M12",
-   "data": "2026-12-30",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Quanto você multiplica importa mais do que quanto você recebe",
-   "capas": [
+      "id": "D04",
+      "data": "2026-12-31",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (RV14)",
+      "titulo": "Depoimento 4K · Graziele Silva · Resultados, novas parcerias e gratidão",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D04_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D04.mp4?v=v6",
+      "legenda": "Depois da experiência no IAM, Graziele conta os resultados que nunca imaginou ter: novas parcerias, networking fortalecido e um divisor de águas na vida profissional.\n\nA próxima turma da Imersão Acorde Sua Mente está chegando.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
+      "status": "Ajustado v6 · capa padronizada capa_depoimento.py"
+    },
     {
-     "v": "v6",
-     "src": "m/M12_capa.jpg?v=v6b",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M12.mp4?v=v6",
-   "legenda": "Em 2016, Marcos sabia fazer dinheiro, mas não sabia multiplicar. A diferença entre fazer e multiplicar muda o futuro da sua família.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027"
-  },
-  {
-   "id": "D12",
-   "data": "2026-12-30",
-   "hora": "20:00",
-   "formato": "Reel 4K · Depoimento (RV14)",
-   "titulo": "Depoimento 4K · Empresário · A melhor decisão da minha vida",
-   "capas": [
+      "id": "C7",
+      "data": "2027-01-01",
+      "hora": "12:00",
+      "formato": "Carrossel",
+      "titulo": "Carrossel · O que eu declaro sobre 2027 (alternado branco/azul)",
+      "capas": [
+        {
+          "v": "v2",
+          "src": "m/C7_l1.jpg?v=v2-full-38",
+          "label": "Lâmina 1"
+        }
+      ],
+      "slides": [
+        "m/C7_l2.jpg?v=v2-full-38",
+        "m/C7_l3.jpg?v=v2-full-38",
+        "m/C7_l4.jpg?v=v2-full-38",
+        "m/C7_l5.jpg?v=v2-full-38",
+        "m/C7_l6.jpg?v=v2-full-38",
+        "m/C7_l7.jpg?v=v2-full-38"
+      ],
+      "legenda": "Um novo ano não muda só porque o relógio virou meia-noite. Ele muda quando você decide o que governa a sua mente, a sua casa e as suas escolhas.\n\nComeçar 2027 em governo é assumir a direção dos seus dias antes que a rotina assuma por você. É colocar propósito em cada plano, cada conversa e cada decisão, com Deus no centro.\n\nDeclare em voz alta o ano que você escolhe viver e marque aqui quem vai governar 2027 ao seu lado.\n\nFeliz 2027!\nIAM Treinamentos",
+      "status": "Já aprovado antes · data temática preservada (01/01/2027)"
+    },
     {
-     "v": "v6",
-     "src": "m/D12_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/D12.mp4?v=v6b",
-   "legenda": "Ele voltou ao IAM depois de 2022 e conta por que a experiência e a energia da Imersão são totalmente diferentes.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente"
-  },
-  {
-   "id": "S7",
-   "data": "2026-12-31",
-   "hora": "12:00",
-   "formato": "Estático",
-   "titulo": "Estático · Virada 2026/2027 · 2027 VAI EXECUTAR (foto Marcos)",
-   "capas": [
+      "id": "M14",
+      "data": "2027-01-01",
+      "hora": "18:00",
+      "formato": "Reel 4K · Marcos no palco",
+      "titulo": "Reel 4K Marcos no palco · Aprenda com quem tem resultado",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/M14_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/M14.mp4?v=v6",
+      "legenda": "Marcos contou pro Tiago no avião: eu não estou indo fazer um treinamento com quem tem teoria, estou indo com quem tem resultado.\n\nPrimeiro dia de 2027: aprenda com quem já chegou lá.\n\n#iamtreinamentos #marcosfiel #anonovo #2027",
+      "status": "Capa v8 (IDV abertura 2027 + pílula) · Master 4K pronto"
+    },
     {
-     "v": "v2",
-     "src": "m/S7.jpg?v=v2-full-38",
-     "label": "Arte"
+      "id": "D17",
+      "data": "2027-01-01",
+      "hora": "20:30",
+      "formato": "Reel 4K · Depoimento (Padrão IAM)",
+      "titulo": "Depoimento 4K · Aluna Confronto · Hoje a situação tá diferente",
+      "capas": [
+        {
+          "v": "v8",
+          "src": "m/D17_capa.jpg?v=v8",
+          "label": "Capa"
+        }
+      ],
+      "video": "m/D17.mp4?v=v8",
+      "legenda": "Dez dias depois do Confronto, ela já sente a diferença: no trabalho, em casa e na forma de se posicionar diante do que vem pela frente.\n\nO resultado de um processo de verdade não é um dia de euforia. É perceber, na rotina, aquilo que antes travava e agora anda.\n\n#iamtreinamentos #confronto #depoimento #desenvolvimentopessoal",
+      "status": "Novo 4K v8 (inédito · padrão render_dep.py + capa_depoimento.py)"
     }
-   ],
-   "legenda": "Último dia de 2026.\n\nHonre cada lição, cada ajuste de rota e cada pessoa que caminhou ao seu lado neste ano. Tudo o que você viveu até aqui preparou o terreno.\n\nAgora é hora de entrar em 2027 com fé, clareza e execução.\n\nObrigado por fazer parte da família IAM Treinamentos em 2026. Vamos juntos para o próximo nível!",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "M13",
-   "data": "2026-12-31",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Sete vezes, com constância",
-   "capas": [
-    {
-     "v": "v6",
-     "src": "m/M13_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M13.mp4?v=v7",
-   "legenda": "Marcos fez o mesmo treinamento sete vezes até algo começar a queimar no coração: todos precisam conhecer isso.\n\nNa virada do ano, a constância vale mais do que a pressa.\n\n#iamtreinamentos #marcosfiel #constancia #2027"
-  },
-  {
-   "id": "C7",
-   "data": "2027-01-01",
-   "hora": "12:00",
-   "formato": "Carrossel",
-   "titulo": "Carrossel · O que eu declaro sobre 2027 (alternado branco/azul)",
-   "capas": [
-    {
-     "v": "v2",
-     "src": "m/C7_l1.jpg?v=v2-full-38",
-     "label": "Lâmina 1"
-    }
-   ],
-   "slides": [
-    "m/C7_l2.jpg?v=v2-full-38",
-    "m/C7_l3.jpg?v=v2-full-38",
-    "m/C7_l4.jpg?v=v2-full-38",
-    "m/C7_l5.jpg?v=v2-full-38",
-    "m/C7_l6.jpg?v=v2-full-38",
-    "m/C7_l7.jpg?v=v2-full-38"
-   ],
-   "legenda": "Um novo ano não muda só porque o relógio virou meia-noite. Ele muda quando você decide o que governa a sua mente, a sua casa e as suas escolhas.\n\nComeçar 2027 em governo é assumir a direção dos seus dias antes que a rotina assuma por você. É colocar propósito em cada plano, cada conversa e cada decisão, com Deus no centro.\n\nDeclare em voz alta o ano que você escolhe viver e marque aqui quem vai governar 2027 ao seu lado.\n\nFeliz 2027!\nIAM Treinamentos",
-   "status": "Aprovado pela Lider na v4 (mantido intacto)"
-  },
-  {
-   "id": "M14",
-   "data": "2027-01-01",
-   "hora": "17:00",
-   "formato": "Reel 4K · Marcos no palco",
-   "titulo": "Reel 4K Marcos no palco · Aprenda com quem tem resultado",
-   "capas": [
-    {
-     "v": "v6",
-     "src": "m/M14_capa.jpg?v=v6",
-     "label": "Capa"
-    }
-   ],
-   "video": "m/M14.mp4?v=v6",
-   "legenda": "Marcos contou pro Tiago no avião: eu não estou indo fazer um treinamento com quem tem teoria, estou indo com quem tem resultado.\n\nPrimeiro dia de 2027: aprenda com quem já chegou lá.\n\n#iamtreinamentos #marcosfiel #anonovo #2027"
-  }
- ]
+  ]
 }
