@@ -1,7 +1,7 @@
 {
   "meta": {
     "slug": "iam-2026-12-fim-de-ano",
-    "rev": "v12-bloco1",
+    "rev": "v12-completo",
     "conta": "@iamtreinamentos",
     "titulo": "IAM · Grade Fim de Ano v12-bloco1 (25/12 a 01/01)",
     "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (23 peças · 7 artes + 8 palco Marcos 4K + 8 depoimentos 4K)",
@@ -308,7 +308,7 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M12.mp4?v=v9",
+      "video": "m/M12.mp4?v=v12b2",
       "legenda": "Em 2016, Marcos sabia fazer dinheiro, mas não sabia multiplicar. A diferença entre fazer e multiplicar muda o futuro da sua família.\n\n#iamtreinamentos #marcosfiel #mentalidade #2027",
       "status": "Capa v9 (IDV Inter + Anton com A sutil) · Master 4K pronto · 4K v9 Inter+Anton"
     },
@@ -358,7 +358,7 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M13.mp4?v=v9",
+      "video": "m/M13.mp4?v=v12b2",
       "legenda": "Marcos fez o mesmo treinamento sete vezes até algo começar a queimar no coração: todos precisam conhecer isso.\n\nNa virada do ano, a constância vale mais do que a pressa.\n\n#iamtreinamentos #marcosfiel #constancia #2027",
       "status": "Ajustado v9 · capa v9 (IDV statement navy) · Master 4K pronto · 4K v9 Inter+Anton"
     },
@@ -416,7 +416,7 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M14.mp4?v=v9",
+      "video": "m/M14.mp4?v=v12b2",
       "legenda": "Marcos contou pro Tiago no avião: eu não estou indo fazer um treinamento com quem tem teoria, estou indo com quem tem resultado.\n\nPrimeiro dia de 2027: aprenda com quem já chegou lá.\n\n#iamtreinamentos #marcosfiel #anonovo #2027",
       "status": "Capa v9 (IDV abertura 2027 + pílula) · Master 4K pronto · 4K v9 Inter+Anton"
     },
@@ -438,5 +438,5 @@
       "status": "Novo 4K v9 (Beatrice · inédito IAM/Confronto · Inter+Anton + capa_depoimento.py)"
     }
   ],
-  "rev": "v12-onda2a"
+  "rev": "v12-completo"
 }
