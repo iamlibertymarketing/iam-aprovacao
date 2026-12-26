@@ -1,12 +1,12 @@
 {
   "meta": {
     "slug": "iam-2026-12-fim-de-ano",
-    "rev": "v11-25-26",
+    "rev": "v12-bloco1",
     "conta": "@iamtreinamentos",
-    "titulo": "IAM · Grade Fim de Ano v10 (25/12 a 01/01)",
+    "titulo": "IAM · Grade Fim de Ano v12-bloco1 (25/12 a 01/01)",
     "periodo": "Sex 25/12/2026 a Sex 01/01/2027 (23 peças · 7 artes + 8 palco Marcos 4K + 8 depoimentos 4K)",
     "fuso": "Horário de Brasília",
-    "aviso": "v10 (25/12 a 01/01): Os 5 ajustes cirúrgicos do parecer v9 aplicados, mantendo as 18 peças + 16 capas + 7 artes/carrosséis congelados intactos. D12 (Vitória e esposo) com recorte fechado limpo acima do crachá/cordão (sem borrão); D15 (Laís), D16 (Fábio) e D17 (Beatrice) re-renderizados no padrão oficial RV14 (Inter SemiBold 104 + Anton 205 branco puro com sombra #002279, zero tarja/fundo e zero scrim no D17); D16 (Fábio) com recorte fechado acima do microfone e cordão, abertura limpa sem fala cortada e legenda sem travessão; MP4 web do M14 re-encodado com True Peak <= -1,5 dBTP (master 4K preservado). Todos os 16 vídeos em 4K vertical (2160x3840, -14 LUFS, True Peak <= -1,5 dBTP).",
+    "aviso": "v12-bloco1 (prioridade 26/12 e 27/12): M08 substituído por corte de palco 4K inédito do Marcos Fiel sem oração (Resultado bom não é resultado absurdo, com motions M1/M3 + SFX + cartão IAM 2s no motor congelado); C1 com L1 refeita usando foto do Marcos Fiel no palco; D16 substituído pela aluna Loisa em 4K com enquadramento natural sem zoom forçado no motor oficial render_dep.py. M07 e D06 mantidos em v11 aprovados.",
     "estilos": {
       "N/A": "Padrão IAM"
     },
@@ -30,7 +30,7 @@
           "label": "Capa"
         }
       ],
-      "video": "m/M07.mp4?v=v9",
+      "video": "m/M07.mp4?v=v11",
       "legenda": "Sempre que uma nova estação chega, o Senhor prepara novas mesas para a gente sentar.\n\nQue este Natal seja o início de um novo tempo na sua vida.\n\n#iamtreinamentos #marcosfiel #natal #novotempo",
       "status": "Capa v9 (IDV palco IAM sem legenda queimada) · Master 4K pronto · 4K v9 Inter+Anton"
     },
@@ -79,17 +79,17 @@
       "data": "2026-12-26",
       "hora": "18:00",
       "formato": "Reel 4K · Marcos no palco",
-      "titulo": "Reel 4K Marcos no palco · A presença de Deus muda a sua vida",
+      "titulo": "Reel 4K Marcos no palco · Resultado bom não é resultado absurdo",
       "capas": [
         {
-          "v": "v8",
-          "src": "m/M08_capa.jpg?v=v8",
+          "v": "v12",
+          "src": "m/M08_capa.jpg?v=v12",
           "label": "Capa"
         }
       ],
-      "video": "m/M08.mp4?v=v9",
-      "legenda": "Se você permitir a presença de Deus, Ele vai mudar a sua vida.\n\n#iamtreinamentos #marcosfiel #fe #presencadedeus",
-      "status": "Capa v9 (IDV editorial pílula) · Master 4K pronto · 4K v9 Inter+Anton"
+      "video": "m/M08.mp4?v=v12",
+      "legenda": "Ter um resultado considerado bom é exatamente o que mantém muita gente travada no mesmo patamar por anos.\n\nMarcos Fiel conta como atuou por muito tempo em grandes empresas como treinador de vendas e liderança, mas decidiu que não aceitaria mais ficar apenas no bom. Quando viu a oportunidade de aprender na fonte com T. Harv Eker, chamou o Tiago, seu irmão e sócio, com uma única meta: descobrir qual é o segredo para ter resultado de verdade.\n\nPara 2027, o próximo nível não nasce de conforto. Nasce da decisão de ir buscar quem já vive o resultado que você quer construir.\n\n#iamtreinamentos #marcosfiel #mentalidade #empresarios #resultados #lideranca",
+      "status": "Substituído v12 (corte de palco 4K sem oração, motions M1/M3 + SFX)"
     },
     {
       "id": "D06",
@@ -104,7 +104,7 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D06.mp4?v=v9",
+      "video": "m/D06.mp4?v=v11",
       "legenda": "Ela achava que o cliente se afastava por causa do governo. O Marcos mostrou um outro caminho, direto ao ponto.\n\n\"É tudo tão direto e a gente faz um bicho de sete cabeças.\"\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
       "status": "Revisado v9 (4K Inter+Anton · legenda ajustada · capa congelada v8)"
     },
@@ -113,11 +113,11 @@
       "data": "2026-12-27",
       "hora": "12:00",
       "formato": "Carrossel",
-      "titulo": "Carrossel · 15 perguntas para fechar o seu 2026 (L1 com as mãos livres)",
+      "titulo": "Carrossel · 15 perguntas para fechar o seu 2026 (L1 com Marcos Fiel no palco)",
       "capas": [
         {
-          "v": "v6",
-          "src": "m/C1_l1.jpg?v=v6",
+          "v": "v12",
+          "src": "m/C1_l1.jpg?v=v12",
           "label": "Lâmina 1"
         }
       ],
@@ -129,7 +129,7 @@
         "m/C1_l6.jpg?v=v5"
       ],
       "legenda": "Dezembro costuma vir com lista de metas pronta e pouca reflexão sobre o ano que está acabando. O resultado é conhecido: a mesma promessa reaparece em janeiro com outra data.\n\nFechar bem um ano começa por olhar com honestidade para o que aconteceu, sem drama e sem desculpa. O que deu fruto merece ser repetido. O que travou precisa de nome, porque só se corrige aquilo que se enxerga.\n\nReserve uma hora sem celular, de preferência longe da rotina, e anote. A clareza que você ganha agora economiza meses de 2027.\n\n#iamtreinamentos #inteligenciaemocional #planejamento2027 #empresarios #fimdeano",
-      "status": "Ajustado v6 (mãos livres, padrão baralho do ambiente)"
+      "status": "Ajustado v12 (L1 refeita com Marcos Fiel no palco)"
     },
     {
       "id": "M09",
@@ -153,17 +153,17 @@
       "data": "2026-12-27",
       "hora": "20:30",
       "formato": "Reel 4K · Depoimento (Padrão IAM)",
-      "titulo": "Depoimento 4K · Fábio · Um verdadeiro divisor de águas na Imersão",
+      "titulo": "Depoimento 4K · Loisa · Vida renovada na Imersão",
       "capas": [
         {
-          "v": "v9",
-          "src": "m/D16_capa.jpg?v=v9",
+          "v": "v12",
+          "src": "m/D16_capa.jpg?v=v12",
           "label": "Capa"
         }
       ],
-      "video": "m/D16.mp4?v=v9",
-      "legenda": "Para o Fábio, a Imersão foi um verdadeiro divisor de águas, a resposta que ele e a família buscavam em oração para identificar bloqueios e avançar para o próximo nível.\n\nQuando você decide desbloquear o que te trava, o crescimento destrava junto.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
-      "status": "Novo 4K v9 (Fábio · inédito IAM · recorte fechado limpo · Inter+Anton + capa_depoimento.py)"
+      "video": "m/D16.mp4?v=v12",
+      "legenda": "A Loisa chegou na Imersão com a cara e a coragem, sem nem imaginar exatamente tudo o que viveria ali dentro.\n\nSaiu impactada, com a vida renovada e já decidida a viver o próximo nível no Confronto. Quando o ambiente é certo, a clareza chega rápido e a decisão deixa de ser adiada.\n\nQue 2027 seja o ano em que você também escolhe estar nos ambientes que renovam a sua mente e aceleram os seus resultados.\n\n#iamtreinamentos #imersaoacordesuamente #confronto #depoimento #transformacao",
+      "status": "Substituído v12 (Loisa 4K enquadramento natural sem zoom, render_dep.py)"
     },
     {
       "id": "C5",
