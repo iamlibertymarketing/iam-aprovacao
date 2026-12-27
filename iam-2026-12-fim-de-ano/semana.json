@@ -104,9 +104,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D06.mp4?v=v11",
+      "video": "m/D06.mp4?v=v13dep",
       "legenda": "Ela achava que o cliente se afastava por causa do governo. O Marcos mostrou um outro caminho, direto ao ponto.\n\n\"É tudo tão direto e a gente faz um bicho de sete cabeças.\"\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Revisado v9 (4K Inter+Anton · legenda ajustada · capa congelada v8)"
+      "status": "Ajustado v13dep (começa em Até o dia de hoje, sem a pergunta inicial, 4K)"
     },
     {
       "id": "C1",
@@ -153,17 +153,17 @@
       "data": "2026-12-27",
       "hora": "20:30",
       "formato": "Reel 4K · Depoimento (Padrão IAM)",
-      "titulo": "Depoimento 4K · Loisa · Vida renovada na Imersão",
+      "titulo": "Depoimento 4K · Natália · Desbloquear de uma vez por todas",
       "capas": [
         {
-          "v": "v12",
-          "src": "m/D16_capa.jpg?v=v12",
+          "v": "v13dep",
+          "src": "m/D16_capa.jpg?v=v13dep",
           "label": "Capa"
         }
       ],
-      "video": "m/D16.mp4?v=v12",
-      "legenda": "A Loisa chegou na Imersão com a cara e a coragem, sem nem imaginar exatamente tudo o que viveria ali dentro.\n\nSaiu impactada, com a vida renovada e já decidida a viver o próximo nível no Confronto. Quando o ambiente é certo, a clareza chega rápido e a decisão deixa de ser adiada.\n\nQue 2027 seja o ano em que você também escolhe estar nos ambientes que renovam a sua mente e aceleram os seus resultados.\n\n#iamtreinamentos #imersaoacordesuamente #confronto #depoimento #transformacao",
-      "status": "Substituído v12 (Loisa 4K enquadramento natural sem zoom, render_dep.py)"
+      "video": "m/D16.mp4?v=v13dep",
+      "legenda": "A Natália viveu três dias na Imersão Acorde Sua Mente e saiu com clareza sobre o que ainda travava.\n\nEla identificou um bloqueio de autoimagem e decidiu seguir para o Confronto para desbloquear isso da vida dela de uma vez por todas.\n\nQuando a pessoa enxerga o próprio bloqueio, o próximo passo deixa de ser adiado.\n\n#iamtreinamentos #imersaoacordesuamente #confronto #depoimento #transformacao",
+      "status": "Substituído v13dep (Natália 4K, começa em Boa noite, enquadramento natural, capa degradê oficial)"
     },
     {
       "id": "C5",
@@ -218,9 +218,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D15.mp4?v=v12a",
+      "video": "m/D15.mp4?v=v13dep",
       "legenda": "Três dias na Imersão Acorde Sua Mente bastaram para a Laís identificar um bloqueio de autoimagem, destravar por dentro e ganhar coragem para tomar decisões que antes ela não tomaria.\n\nClareza muda a postura. Postura muda o destino.\n\n#iamtreinamentos #imersaoacordesuamente #depoimento #desenvolvimentopessoal",
-      "status": "Novo 4K v9 (Laís · inédito IAM · recorte fechado limpo · Inter+Anton + capa_depoimento.py)"
+      "status": "Ajustado v13dep (Laís 4K, sombra leve na legenda, enquadramento natural)"
     },
     {
       "id": "S6",
@@ -268,9 +268,9 @@
           "label": "Capa"
         }
       ],
-      "video": "m/D12.mp4?v=v12a",
+      "video": "m/D12.mp4?v=v13dep",
       "legenda": "Vitória voltou de Sorocaba com o esposo para viver mais uma vez a Imersão Acorde Sua Mente depois de 2022 e conta por que a experiência e a energia da IAM são totalmente diferentes.\n\nQuando você escolhe o ambiente certo, o desbloqueio acontece de verdade.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Revisado v9 (4K Inter+Anton · Vitória/Sorocaba · transcrição e legenda corrigidas)"
+      "status": "Ajustado v13dep (Vitória 4K, sombra leve na legenda, enquadramento natural)"
     },
     {
       "id": "C6",
@@ -370,14 +370,14 @@
       "titulo": "Depoimento 4K · Graziele Silva · Resultados, novas parcerias e gratidão",
       "capas": [
         {
-          "v": "v8",
-          "src": "m/D04_capa.jpg?v=v8",
+          "v": "v13dep",
+          "src": "m/D04_capa.jpg?v=v13dep",
           "label": "Capa"
         }
       ],
-      "video": "m/D04.mp4?v=v12a",
+      "video": "m/D04.mp4?v=v13dep",
       "legenda": "Depois da experiência no IAM, Graziele conta os resultados que nunca imaginou ter: novas parcerias, networking fortalecido e um divisor de águas na vida profissional.\n\nA próxima turma da Imersão Acorde Sua Mente está chegando.\n\n#iamtreinamentos #depoimento #imersaoacordesuamente",
-      "status": "Ajustado v9 · capa padronizada capa_depoimento.py · 4K v9 Inter+Anton"
+      "status": "Ajustado v13dep (Graziele 4K, sem Uma delas no final, capa degradê oficial)"
     },
     {
       "id": "C7",
