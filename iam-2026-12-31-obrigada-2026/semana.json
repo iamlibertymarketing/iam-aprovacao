@@ -1,12 +1,12 @@
 {
   "meta": {
     "slug": "iam-2026-12-31-obrigada-2026",
-    "rev": "v5g",
+    "rev": "v5h",
     "conta": "@iamtreinamentos",
     "titulo": "IAM · Carrossel Obrigada 2026 · collab @marcosfiel",
     "periodo": "Qui 31/12/2026 · 18:00 (horário de Brasília) · collab com @marcosfiel",
     "fuso": "Horário de Brasília",
-    "aviso": "Carrossel panorâmico contínuo de 8 lâminas (1080×1440, 3:4) seguindo a referência Imersão Prosperar da Lider (v5g: média 94,3%; L3 e L7 com 95% ou mais). Capa: Marcos Fiel + turma (Confronto 57), identidade confirmada pela Lider em 31/12 13:33. Lâmina final com a família no Culto IAM + \"2027. Ano da excelência.\" + Colossenses 3:23 (ARA). Nada foi agendado nem publicado.",
+    "aviso": "Carrossel panorâmico contínuo de 8 lâminas (1080×1440, 3:4) seguindo a referência Imersão Prosperar da Lider (v5h: média 94,3%; L3, L4 e L7 com 95% ou mais). Capa: Marcos Fiel + turma (Confronto 57), identidade confirmada pela Lider em 31/12 13:33. Lâmina final com a família no Culto IAM + \"2027. Ano da excelência.\" + Colossenses 3:23 (ARA). Nada foi agendado nem publicado.",
     "estilos": {
       "N/A": "Panorâmico IAM"
     },
@@ -25,24 +25,24 @@
       "titulo": "Carrossel · Obrigada 2026 (v5 panorâmico) · collab @iamtreinamentos + @marcosfiel · 31/12 18:00",
       "capas": [
         {
-          "v": "v5g",
-          "src": "m/OB_l1.jpg?v=v5g",
+          "v": "v5h",
+          "src": "m/OB_l1.jpg?v=v5h",
           "label": "Marcos Fiel + turma (Confronto 57), identidade confirmada pela Lider em 31/12 13:33"
         }
       ],
       "slides": [
-        "m/OB_l2.jpg?v=v5g",
-        "m/OB_l3.jpg?v=v5g",
-        "m/OB_l4.jpg?v=v5g",
-        "m/OB_l5.jpg?v=v5g",
-        "m/OB_l6.jpg?v=v5g",
-        "m/OB_l7.jpg?v=v5g",
-        "m/OB_l8.jpg?v=v5g"
+        "m/OB_l2.jpg?v=v5h",
+        "m/OB_l3.jpg?v=v5h",
+        "m/OB_l4.jpg?v=v5h",
+        "m/OB_l5.jpg?v=v5h",
+        "m/OB_l6.jpg?v=v5h",
+        "m/OB_l7.jpg?v=v5h",
+        "m/OB_l8.jpg?v=v5h"
       ],
       "legenda": "O propósito que Deus colocou no nosso coração não se cumpre sozinho.\nEm 2026, muita gente chegou até nós porque acreditou no que a gente acredita. E foi junto nessa missão: alunos, time, mentorados, família IAM.\nObrigado por cada sala cheia, cada conversa e cada decisão que vocês tomaram com a gente.\nQue 2027 seja de mais empresas fortes e mais propósito cumprido.\nFaça um excelente dia.",
       "status": "Aguardando decisão",
-      "nota": "v5g panorâmico contínuo (8 lâminas). L1 mantém a Confronto-57-0537 inteira, sem sobreposição, conforme a Lider às 13:57; costas liberadas. L4: Gislaine de verde saiu e entrou abraço emocionado (3J6A4061); o homem de terno azul do card superior central aparece com o rosto inteiro. L6: os dois retratos posados foram trocados por abraços (3J6A4062 e A_3J6A4052). L7 mantém o Marcos IMG_4322, conforme a Lider. L3 usa a fonte /workspace/culto-da-virada/fotos/nicole-10-12/rubia.jpg. Média 94,3%; L3 e L7 com 95%. Nada agendado."
+      "nota": "v5h panorâmico contínuo (8 lâminas). L4: saiu a repetição da moça cacheada de blusa IAM; entrou o casal emocionado CULTO_IAM_3J6A4465. A palavra gigante OBRIGADA foi igualada em peso e espaçamento ao PROSPERAR da referência, contínua entre L3 e L4. L6: os dois cards foram trocados. Esquerda: abraço de frente do Tiago com o Marcos (IMG_4718). Direita: abraço de alunos A_3J6A4236. Média 94,3%; L3, L4 e L7 com 95%. Nada agendado."
     }
   ],
-  "rev": "v5f"
+  "rev": "v5h"
 }
