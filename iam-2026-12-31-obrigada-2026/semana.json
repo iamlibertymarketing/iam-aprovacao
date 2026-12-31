@@ -1,7 +1,7 @@
 {
  "meta": {
   "slug": "iam-2026-12-31-obrigada-2026",
-  "rev": "v1",
+  "rev": "v2",
   "conta": "@iamtreinamentos",
   "titulo": "IAM · Carrossel Obrigada 2026 · collab @marcosfiel",
   "periodo": "Qui 31/12/2026 · 18:00 (horário de Brasília) · collab com @marcosfiel",
@@ -25,22 +25,22 @@
    "titulo": "Carrossel · Obrigada 2026 · collab @iamtreinamentos + @marcosfiel · 31/12 18:00",
    "capas": [
     {
-     "v": "v1",
-     "src": "m/OB_l1.jpg?v=v1",
+     "v": "v2",
+     "src": "m/OB_l1.jpg?v=v2",
      "label": "Lâmina 1 · capa"
     }
    ],
    "slides": [
-    "m/OB_l2.jpg?v=v1",
-    "m/OB_l3.jpg?v=v1",
-    "m/OB_l4.jpg?v=v1",
-    "m/OB_l5.jpg?v=v1",
-    "m/OB_l6.jpg?v=v1",
-    "m/OB_l7.jpg?v=v1"
+    "m/OB_l2.jpg?v=v2",
+    "m/OB_l3.jpg?v=v2",
+    "m/OB_l4.jpg?v=v2",
+    "m/OB_l5.jpg?v=v2",
+    "m/OB_l6.jpg?v=v2",
+    "m/OB_l7.jpg?v=v2"
    ],
    "legenda": "O propósito que Deus colocou no nosso coração não se cumpre sozinho.\nEm 2026, muita gente chegou até nós porque acreditou no que a gente acredita. E foi junto nessa missão: alunos, time, mentorados, família IAM.\nObrigado por cada sala cheia, cada conversa e cada decisão que vocês tomaram com a gente.\nQue 2027 seja de mais empresas fortes e mais propósito cumprido.\nFaça um excelente dia.",
    "status": "Aguardando decisão"
   }
  ],
- "rev": "v1"
+ "rev": "v2"
 }
