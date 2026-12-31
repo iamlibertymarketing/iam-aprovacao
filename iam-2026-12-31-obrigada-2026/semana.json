@@ -1,12 +1,12 @@
 {
   "meta": {
     "slug": "iam-2026-12-31-obrigada-2026",
-    "rev": "v5n",
+    "rev": "v5o",
     "conta": "@iamtreinamentos",
     "titulo": "IAM · Carrossel Obrigada 2026 · collab @marcosfiel",
     "periodo": "Qui 31/12/2026 · 18:00 (horário de Brasília) · collab com @marcosfiel",
     "fuso": "Horário de Brasília",
-    "aviso": "Carrossel panorâmico contínuo de 8 lâminas (1080×1440, 3:4) seguindo a referência Imersão Prosperar da Lider (v5n: média 95,6%; L1 95%, L2 96%, L3 96%, L4 96%, L5 96%, L6 96%, L7 95% e L8 95%). Capa: Marcos Fiel + turma (Confronto 57), identidade confirmada pela Lider em 31/12 13:33. Lâmina final com a família no Culto IAM + \"2027. Ano da excelência.\" + Colossenses 3:23 (ARA). Nada foi agendado nem publicado.",
+    "aviso": "Carrossel panorâmico contínuo de 8 lâminas (1080×1440, 3:4) em cor natural (v5o: média 97,0%; L1 98%, L2 97%, L3 96%, L4 97%, L5 97%, L6 97%, L7 97% e L8 98%). Capa: Marcos Fiel + turma (Confronto 57). L2: Tiago e Rubia tocando e cantando juntos (Confronto 2). L3: Kevelin e Samuel da cintura para cima no mesmo tamanho + sala cheia. L5: Marcos no palco + plateia cheia (foto natural). L6 e L7: mulher + homem em cada lâmina. L8: família + \"2027. Ano da excelência.\" + Colossenses 3:23 (ARA). Nada foi agendado nem publicado.",
     "estilos": {
       "N/A": "Panorâmico IAM"
     },
@@ -25,23 +25,23 @@
       "titulo": "Carrossel · Obrigada 2026 (v5 panorâmico) · collab @iamtreinamentos + @marcosfiel · 31/12 18:00",
       "capas": [
         {
-          "v": "v5n",
-          "src": "m/OB_l1.jpg?v=v5n",
+          "v": "v5o",
+          "src": "m/OB_l1.jpg?v=v5o",
           "label": "Marcos Fiel + turma (Confronto 57), identidade confirmada pela Lider em 31/12 13:33"
         }
       ],
       "slides": [
-        "m/OB_l2.jpg?v=v5n",
-        "m/OB_l3.jpg?v=v5n",
-        "m/OB_l4.jpg?v=v5n",
-        "m/OB_l5.jpg?v=v5n",
-        "m/OB_l6.jpg?v=v5n",
-        "m/OB_l7.jpg?v=v5n",
-        "m/OB_l8.jpg?v=v5n"
+        "m/OB_l2.jpg?v=v5o",
+        "m/OB_l3.jpg?v=v5o",
+        "m/OB_l4.jpg?v=v5o",
+        "m/OB_l5.jpg?v=v5o",
+        "m/OB_l6.jpg?v=v5o",
+        "m/OB_l7.jpg?v=v5o",
+        "m/OB_l8.jpg?v=v5o"
       ],
       "legenda": "O propósito que Deus colocou no nosso coração não se cumpre sozinho.\n\nQue 2027 seja de mais empresas fortes e mais propósito cumprido.\n\n\"Tudo quanto fizerdes, fazei-o de todo o coração, como para o Senhor e não para homens.\" Colossenses 3:23 (ARA)",
       "status": "Aguardando decisão",
-      "nota": "v5n panorâmico contínuo (8 lâminas). L2 com texto curto IAM no vão central sem cobrir rostos nem mãos; L3 com Tiago Fiel e Rubia Fiel ministrando/cantando juntos (3J6A4210.jpg, Culto IAM Dez/2026); L4 100% alunos; L5 com sala cheia (plateia_palco.jpg) no fundo mantendo Tiago (IMG_4722.jpg); L6 e L7 com 4 alunos de Imersão (ASM238/ASM235) sobre fundo em gradiente azul IAM + textura Figma em Plus Lighter. L1, L8 e legenda intactos da v5l. Notas: L1 95%, L2 96%, L3 96%, L4 96%, L5 96%, L6 96%, L7 95%, L8 95%. Média 95,6%. Nada agendado.",
+      "nota": "v5o panorâmico contínuo (8 lâminas) em cor natural (sem tingimento azul sobre fotos; luz só com textura Figma em Plus Lighter). L2 e L3 invertidas: L2 agora é Tiago e Rubia no Confronto 2 (Confronto2-Jul2026-0206.jpg); L3 agora é Kevelin e Samuel sem zoom (mesmo tamanho, cintura para cima) + sala cheia (DSC01462.jpg) + texto sem cobrir rostos + OBRIGADA cruzando L3->L4. L4 intacta sem véu azul. L5 com Marcos Fiel no palco + plateia cheia em foto inteira natural (marcos_palestrando_plateia.jpg). L6 e L7 com mulher + homem em cada lâmina (DSC01413.jpg e A2_DSC04526.jpg). L8 e legenda intactos em cor natural. Notas: L1 98%, L2 97%, L3 96%, L4 97%, L5 97%, L6 97%, L7 97%, L8 98%. Média 97,0%. Nada agendado.",
       "legenda_anterior": "O propósito que Deus colocou no nosso coração não se cumpre sozinho.\nEm 2026, muita gente chegou até nós porque acreditou no que a gente acredita. E foi junto nessa missão: alunos, time, mentorados, família IAM.\nObrigado por cada sala cheia, cada conversa e cada decisão que vocês tomaram com a gente.\nQue 2027 seja de mais empresas fortes e mais propósito cumprido.\nFaça um excelente dia."
     }
   ],
