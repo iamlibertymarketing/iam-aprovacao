@@ -1,12 +1,12 @@
 {
   "meta": {
     "slug": "iam-2026-12-31-obrigada-2026",
-    "rev": "v5b",
+    "rev": "v5c",
     "conta": "@iamtreinamentos",
     "titulo": "IAM · Carrossel Obrigada 2026 · collab @marcosfiel",
     "periodo": "Qui 31/12/2026 · 18:00 (horário de Brasília) · collab com @marcosfiel",
     "fuso": "Horário de Brasília",
-    "aviso": "Carrossel panorâmico contínuo de 8 lâminas (1080×1440, 3:4) seguindo a referência Imersão Prosperar da Lider (compatibilidade média 95,5%; todas as lâminas com 95% ou mais). Capa com Marcos Fiel + turma do Confronto 57 (\"OBRIGADA 2026\"), lâminas do meio com Marcos, Tiago, Rubia, Gislaine e alunos, e lâmina final com a família no Culto IAM + \"2027. Ano da excelência.\" + Colossenses 3:23 (ARA). Nada foi agendado nem publicado.",
+    "aviso": "Carrossel panorâmico contínuo de 8 lâminas (1080×1440, 3:4) seguindo a referência Imersão Prosperar da Lider (v5c: média 94,0%; L3 e L7 com 95% ou mais). Capa com a turma do Confronto 57 (\"OBRIGADA 2026\"), identidade do palestrante pendente de confirmação da Lider. Lâmina final com a família no Culto IAM + \"2027. Ano da excelência.\" + Colossenses 3:23 (ARA). Nada foi agendado nem publicado.",
     "estilos": {
       "N/A": "Panorâmico IAM"
     },
@@ -25,24 +25,24 @@
       "titulo": "Carrossel · Obrigada 2026 (v5 panorâmico) · collab @iamtreinamentos + @marcosfiel · 31/12 18:00",
       "capas": [
         {
-          "v": "v5b",
-          "src": "m/OB_l1.jpg?v=v5b",
-          "label": "Lâmina 1 · capa (Marcos + turma)"
+          "v": "v5c",
+          "src": "m/OB_l1.jpg?v=v5c",
+          "label": "Lâmina 1 · capa (palestrante + turma, identidade a confirmar)"
         }
       ],
       "slides": [
-        "m/OB_l2.jpg?v=v5b",
-        "m/OB_l3.jpg?v=v5b",
-        "m/OB_l4.jpg?v=v5b",
-        "m/OB_l5.jpg?v=v5b",
-        "m/OB_l6.jpg?v=v5b",
-        "m/OB_l7.jpg?v=v5b",
-        "m/OB_l8.jpg?v=v5b"
+        "m/OB_l2.jpg?v=v5c",
+        "m/OB_l3.jpg?v=v5c",
+        "m/OB_l4.jpg?v=v5c",
+        "m/OB_l5.jpg?v=v5c",
+        "m/OB_l6.jpg?v=v5c",
+        "m/OB_l7.jpg?v=v5c",
+        "m/OB_l8.jpg?v=v5c"
       ],
       "legenda": "O propósito que Deus colocou no nosso coração não se cumpre sozinho.\nEm 2026, muita gente chegou até nós porque acreditou no que a gente acredita. E foi junto nessa missão: alunos, time, mentorados, família IAM.\nObrigado por cada sala cheia, cada conversa e cada decisão que vocês tomaram com a gente.\nQue 2027 seja de mais empresas fortes e mais propósito cumprido.\nFaça um excelente dia.",
       "status": "Aguardando decisão",
-      "nota": "v5 panorâmico contínuo (8 lâminas). Nova capa com Marcos Fiel e a turma do Confronto 57 (Confronto-57-0537); alternativa Confronto-58-1004 em m/OB_l1_alt.jpg?v=v5b. Cordões com identificação de outro treinamento limpos na L2 e L6. Foto da família na L8 (3J6A4501.jpg, já usada no C2 de 21/12) mantida a pedido da Lider com Colossenses 3:23 (ARA)."
+      "nota": "v5c panorâmico contínuo (8 lâminas). Capa mantida: Confronto-57-0537, com recorte sem as costas do primeiro plano, logo IAM e seta no pé. Correções da Ni: L2 sem blusa rosa e sem abraço de costas; L4 sem a foto repetida; L6 sem costas e sem jaqueta de couro; L7 com Gislaine (arquivo nomeado) e Marcos de camisa social (IMG_4322). Foto da família na L8 (3J6A4501) mantida, com Colossenses 3:23 (ARA)."
     }
   ],
-  "rev": "v5b"
+  "rev": "v5c"
 }
