@@ -166,6 +166,7 @@ function render(){
   ${i.nota?`<div class="nota">${esc(i.nota)}</div>`:''}
   <label class="l">Legenda${s.legenda!=null&&s.legenda!==baseLeg?'<span class="edited">editada</span>':''}</label>
   <textarea class="leg">${esc(leg)}</textarea>
+${i.legenda_anterior?`<details class="legenda-anterior" open style="margin-top:12px"><summary>Legenda anterior (para comparação)</summary><div style="white-space:pre-wrap;margin-top:8px;opacity:.85">${esc(i.legenda_anterior)}</div></details>`:''}
   <div class="cm"><label class="l">O que ajustar / por quê</label><textarea class="com" rows="3" placeholder="Escreva aqui o ajuste">${esc(s.comentario||'')}</textarea></div>
   <div class="acts"><button class="a ${s.status==='aprovado'?'on':''}" data-s="aprovado">Aprovar</button><button class="j ${s.status==='ajustar'?'on':''}" data-s="ajustar">Ajustar</button><button class="r ${s.status==='reprovado'?'on':''}" data-s="reprovado">Reprovar</button></div>
   </section>`});
